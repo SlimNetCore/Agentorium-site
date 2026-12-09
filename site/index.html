@@ -16,7 +16,8 @@
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html" aria-label="Agentorium, accueil"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#2B2D6E"/><path d="M28 98V56a32 32 0 0 1 64 0v42" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M60 54 45 82h30Z" fill="none" stroke="#F2B544" stroke-width="4"/><g fill="#F2B544"><circle cx="60" cy="54" r="8"/><circle cx="45" cy="82" r="8"/><circle cx="75" cy="82" r="8"/></g></svg>Agentorium</a>
-  <nav class="nav" id="nav" aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="equipe.html">Mode équipe</a><a href="securite.html">Sécurité</a><a href="docs/">Documentation</a></nav>
+  <nav class="nav" id="nav" aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="equipe.html">Mode équipe</a><a href="securite.html">Sécurité</a><a href="docs/">Documentation</a><a href="contact.html">Contact</a></nav>
+  <a class="btn primary sm hdr-cta" href="contact.html?sujet=demo">Demander une démonstration</a>
   <button class="icon-btn" id="theme-btn" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
   <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
 </div></header>
@@ -28,7 +29,7 @@
    <span class="eyebrow">Plateforme de pipelines d'agents IA</span>
    <h1>Orchestrez des équipes d'agents. Pas des prompts.</h1>
    <p class="lead">Dessinez vos agents sur un canevas, reliez-les par délégation, revue, boucle ou approbation humaine, choisissez le modèle de chacun, puis suivez chaque exécution en direct.</p>
-   <div class="cta"><a class="btn" href="fonctionnalites.html">Découvrir les fonctionnalités</a></div>
+   <div class="cta"><a class="btn primary" href="contact.html?sujet=demo">Demander une démonstration</a><a class="btn" href="fonctionnalites.html">Découvrir les fonctionnalités</a></div>
    <div class="badges"><span class="badge">Windows · Linux · macOS</span><span class="badge">OpenAI · Anthropic · Gemini · Ollama</span><span class="badge">Rust + Tauri</span></div>
   </div>
   <div><svg class="graph" viewBox="0 0 580 400" role="img" aria-label="Schéma d'un pipeline : Alice délègue à Dev Rust et, en parallèle, à QA ; Dev Rust est relu par Reviewer ; QA attend une approbation humaine.">
@@ -57,6 +58,16 @@
   <div class="stat reveal"><b>3</b><span>systèmes : Windows, Linux, macOS</span></div>
   <div class="stat reveal"><b>0</b><span>clé API écrite en base ou dans un export</span></div>
  </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">Comment ça marche</span><h2>De l’idée au résultat, en trois gestes.</h2><p>Pas besoin d’écrire du code d’orchestration : vous décrivez l’équipe, Agentorium la fait travailler et garde la trace de tout.</p></div>
+ <div class="steps">
+  <div class="step reveal"><h3>Décrivez l’équipe</h3><p>Posez des agents sur le canevas, ou demandez à l’assistant de les créer pour vous. Chaque agent a un rôle, un modèle, des outils et des skills.</p></div>
+  <div class="step reveal"><h3>Reliez et cadrez</h3><p>Tirez des liens : délégation, parallèle, revue, boucle, approbation humaine. Fixez le budget, les garde-fous et les déclencheurs automatiques.</p></div>
+  <div class="step reveal"><h3>Lancez et suivez</h3><p>Chaque exécution est tracée en direct : qui fait quoi, ce que ça coûte, où l’humain doit trancher. Vous pouvez la rejouer et l’améliorer.</p></div>
+ </div>
+ <div style="margin-top:36px"><div class="diagram-wrap reveal"><svg class="diagram" viewBox="0 0 900 220" role="img" aria-label="Cycle d’une exécution : une entrée est traitée par l’équipe d’agents, passe par une validation humaine si nécessaire, puis produit un résultat accompagné de sa trace et de ses coûts."><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="var(--muted-fg)"/></marker></defs><rect class="box" x="10" y="70" width="150" height="80" rx="12"/><text class="t" x="85.0" y="108.0" text-anchor="middle">Votre demande</text><text class="s" x="85.0" y="127.0" text-anchor="middle">Entrée à traiter</text><path class="arrow" d="M160 110 L205 110"/><rect class="box" x="205" y="50" width="230" height="120" rx="12" style="stroke:var(--blue)"/><text class="t" x="320.0" y="108.0" text-anchor="middle">Équipe d’agents</text><text class="s" x="320.0" y="127.0" text-anchor="middle">délégation · revue · boucle</text><path class="arrow" d="M435 110 L480 110"/><rect class="box" x="480" y="70" width="160" height="80" rx="12" style="stroke:var(--rose)"/><text class="t" x="560.0" y="108.0" text-anchor="middle">Validation humaine</text><text class="s" x="560.0" y="127.0" text-anchor="middle">si le garde-fou l’exige</text><path class="arrow" d="M640 110 L685 110"/><rect class="box" x="685" y="70" width="205" height="80" rx="12" style="stroke:var(--teal)"/><text class="t" x="787.5" y="108.0" text-anchor="middle">Résultat</text><text class="s" x="787.5" y="127.0" text-anchor="middle">livré avec sa trace</text><path class="ln cv" d="M320 170 C320 205, 790 205, 790 150" stroke-dasharray="5 5"/><text class="s" x="555" y="208" text-anchor="middle">Suivi en direct : frise, journal, coûts et jetons de chaque étape</text></svg></div></div>
 </div></section>
 
 <section><div class="wrap">
@@ -103,11 +114,16 @@
  </div>
  <p style="margin-top:1.5rem"><a href="equipe.html">En savoir plus sur le mode équipe →</a></p>
 </div></section>
-<section class="cta-band band"><div class="wrap"><h2>Prêt à construire votre première équipe ?</h2><p class="muted">Installez l'application de bureau ou ouvrez un espace d'équipe. Gratuit, sous licence MIT.</p><div class="cta"><a class="btn" href="docs/">Lire le guide</a></div></div></section>
+<section><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">Un tour du produit</span><h2>Voyez ce que vous manipulerez au quotidien.</h2><p>Des captures réelles de l’application, avec ce qu’elles montrent.</p></div>
+<div class="gallery"><figure class="shot reveal"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/shots/studio-modeles.webp" alt="Des pipelines prêts à l’emploi : capture d’écran d’Agentorium." width="1600" height="900" loading="lazy"><figcaption><b>Des pipelines prêts à l’emploi</b>Livre illustré, du ticket à la merge request, revue de code croisée : chaque modèle crée ses agents, leurs outils autorisés et leurs liens. Tout reste modifiable ensuite dans le Studio.</figcaption></figure><figure class="shot reveal"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/shots/studio-lancer.webp" alt="Lancer une exécution : capture d’écran d’Agentorium." width="1600" height="900" loading="lazy"><figcaption><b>Lancer une exécution</b>Un titre, l’entrée à traiter et, si vous le souhaitez, le mode « pas à pas » pour valider chaque étape avant de passer à la suivante.</figcaption></figure><figure class="shot reveal"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/shots/validations.webp" alt="Validations humaines : capture d’écran d’Agentorium." width="1600" height="900" loading="lazy"><figcaption><b>Validations humaines</b>Accord avant une action sensible, validation de la sortie d’un agent, question posée par un agent, skill appris à valider : tout arrive dans une seule boîte.</figcaption></figure><figure class="shot reveal"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/shots/skill-editeur.webp" alt="Éditeur de skill : capture d’écran d’Agentorium." width="1600" height="1000" loading="lazy"><figcaption><b>Éditeur de skill</b>Liste des skills, éditeur avec sections prêtes à insérer, vérifications, agents qui l’utilisent et aperçu exact de ce que lit l’agent.</figcaption></figure></div>
+ <p style="margin-top:2rem"><a href="fonctionnalites.html#en-images">Voir toutes les captures →</a></p>
+</div></section>
+<section class="cta-band band"><div class="wrap"><h2>Prêt à construire votre première équipe ?</h2><p class="muted">Nous vous montrons le Studio, le suivi et le mode équipe sur vos propres cas d’usage, en 30 minutes.</p><div class="cta"><a class="btn primary" href="contact.html?sujet=demo">Demander une démonstration</a><a class="btn" href="docs/">Lire le guide</a></div></div></section>
 </main>
 <footer><div class="wrap">
-  <div><strong style="color:var(--fg)">Agentorium</strong><br>Des équipes d'agents IA, dessinées, pilotées, suivies.<br>Licence MIT.<br>© 2026 BOURAHLA Slimane. Tous droits réservés.</div>
-  <nav aria-label="Pied de page"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="equipe.html">Mode équipe</a><a href="securite.html">Sécurité</a><a href="docs/">Documentation</a></nav>
+  <div><strong style="color:var(--fg)">Agentorium</strong><br>Des équipes d'agents IA, dessinées, pilotées, suivies.<br>© 2026 BOURAHLA Slimane. Tous droits réservés.</div>
+  <nav aria-label="Pied de page"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="equipe.html">Mode équipe</a><a href="securite.html">Sécurité</a><a href="docs/">Documentation</a><a href="contact.html">Contact</a></nav>
 </div></footer>
 <script src="js/site.js" defer></script>
 </body>

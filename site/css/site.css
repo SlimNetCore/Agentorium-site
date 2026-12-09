@@ -195,3 +195,44 @@ footer a{text-decoration:none}footer a:hover{color:var(--fg);text-decoration:und
 
 .split>*,.grid>*,.hero-grid>*{min-width:0}
 pre{max-width:100%}
+
+/* ---- Ajouts : démonstration, contact, galeries, schémas ---- */
+.hdr-cta{white-space:nowrap}
+@media (max-width:960px){.hdr-cta{display:none}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--primary);color:var(--primary-fg);font-weight:650;margin-bottom:14px}
+.step p{color:var(--muted-fg);margin:0;font-size:.97rem}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.gallery figure{margin:0}
+.gallery figcaption,.shot-cap{padding:14px 18px 18px;border-top:1px solid var(--border);font-size:.95rem;color:var(--muted-fg)}
+.gallery figcaption b,.shot-cap b{display:block;color:var(--fg);font-size:1.02rem;margin-bottom:.2rem}
+.diagram{width:100%;height:auto;display:block;margin:0 auto}
+.diagram .box{fill:var(--card);stroke:var(--border);stroke-width:1.5}
+.diagram .t{fill:var(--fg);font:600 15px var(--font)}
+.diagram .s{fill:var(--muted-fg);font:13px var(--font)}
+.diagram .arrow{fill:none;stroke:var(--muted-fg);stroke-width:2;marker-end:url(#ah)}
+.diagram .ln{fill:none;stroke-width:2}
+.diagram .cb{stroke:var(--blue)}.diagram .cv{stroke:var(--violet)}.diagram .ct{stroke:var(--teal)}.diagram .ca{stroke:var(--amber)}.diagram .cr{stroke:var(--rose)}.diagram .co{stroke:var(--orange)}
+.diagram-wrap{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.diagram-wrap + p,.diagram-note{color:var(--muted-fg);font-size:.95rem;margin-top:1rem}
+.contact-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+.form{display:grid;gap:18px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px}
+.form label{display:grid;gap:6px;font-weight:550;font-size:.95rem}
+.form label span.opt{font-weight:400;color:var(--muted-fg)}
+.form input,.form select,.form textarea{font:inherit;font-weight:400;color:var(--fg);background:var(--bg);border:1px solid var(--border);
+  border-radius:10px;padding:.7rem .85rem;width:100%}
+.form textarea{min-height:150px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--blue);outline-offset:1px}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form .consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.9rem;color:var(--muted-fg)}
+.form .consent input{width:auto;margin-top:.3rem}
+.form button{cursor:pointer;justify-self:start}
+.form button[disabled]{opacity:.6;cursor:progress}
+.form-msg{padding:.8rem 1rem;border-radius:10px;font-size:.95rem;display:none}
+.form-msg.ok{display:block;background:color-mix(in oklab,var(--teal) 14%,transparent);border:1px solid var(--teal)}
+.form-msg.err{display:block;background:color-mix(in oklab,var(--rose) 14%,transparent);border:1px solid var(--rose)}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+@media (max-width:960px){.contact-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+@media (max-width:520px){.form .two{grid-template-columns:1fr}}

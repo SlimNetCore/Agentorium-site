@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact et démonstration — Agentorium</title>
+<meta name="description" content="Demandez une démonstration d’Agentorium ou posez-nous une question.">
+<meta name="theme-color" content="#111111">
+<meta property="og:title" content="Contact — Agentorium"><meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>try{var t=localStorage.getItem('ag-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Agentorium, accueil"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#2B2D6E"/><path d="M28 98V56a32 32 0 0 1 64 0v42" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M60 54 45 82h30Z" fill="none" stroke="#F2B544" stroke-width="4"/><g fill="#F2B544"><circle cx="60" cy="54" r="8"/><circle cx="45" cy="82" r="8"/><circle cx="75" cy="82" r="8"/></g></svg>Agentorium</a>
+  <nav class="nav" id="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="equipe.html">Mode équipe</a><a href="securite.html">Sécurité</a><a href="docs/">Documentation</a><a href="contact.html" aria-current="page">Contact</a></nav>
+  <a class="btn primary sm hdr-cta" href="contact.html?sujet=demo">Demander une démonstration</a>
+  <button class="icon-btn" id="theme-btn" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div></header>
+<main id="main">
+<div class="page-head"><div class="wrap"><span class="eyebrow">Contact</span><h1>Parlons de votre équipe d’agents.</h1><p>Demandez une démonstration ou posez une question. Nous répondons par e-mail.</p></div></div>
+<section><div class="wrap"><div class="contact-grid">
+ <form class="form reveal" id="contact-form" novalidate>
+  <input type="hidden" name="access_key" value="VOTRE_CLE_WEB3FORMS">
+  <input type="hidden" name="from_name" value="Site Agentorium">
+  <div class="hp" aria-hidden="true"><label>Ne pas remplir<input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
+  <label>Votre demande
+   <select name="sujet" required>
+    <option value="demo">Demander une démonstration</option>
+    <option value="question">Poser une question</option>
+    <option value="equipe">Mettre en place le mode équipe</option>
+    <option value="autre">Autre</option>
+   </select></label>
+  <div class="two">
+   <label>Nom<input type="text" name="name" required autocomplete="name"></label>
+   <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+  </div>
+  <label>Organisation <span class="opt">(facultatif)</span><input type="text" name="organisation" autocomplete="organization"></label>
+  <label>Message<textarea name="message" required placeholder="Votre contexte, ce que vous aimeriez automatiser, vos disponibilités pour une démonstration…"></textarea></label>
+  <label class="consent"><input type="checkbox" name="consent" required><span>J’accepte que ces informations servent à répondre à ma demande. Elles transitent par le service de formulaire Web3Forms avant d’arriver par e-mail.</span></label>
+  <button class="btn primary" type="submit">Envoyer</button>
+  <div id="form-msg" class="form-msg" role="status" aria-live="polite"></div>
+ </form>
+ <aside>
+  <div class="card c-blue reveal"><h3>Une démonstration, c’est quoi ?</h3><p>Une session d’environ 30 minutes : nous construisons avec vous une petite équipe d’agents sur un cas qui vous parle, puis nous regardons le suivi, les coûts et les garde-fous.</p></div>
+  <div class="card c-teal reveal" style="margin-top:18px"><h3>Ce que nous faisons de vos données</h3><p>Uniquement vous répondre. Aucune inscription, aucun suivi publicitaire sur ce site.</p></div>
+ </aside>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+  <div><strong style="color:var(--fg)">Agentorium</strong><br>Des équipes d'agents IA, dessinées, pilotées, suivies.<br>© 2026 BOURAHLA Slimane. Tous droits réservés.</div>
+  <nav aria-label="Pied de page"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="equipe.html">Mode équipe</a><a href="securite.html">Sécurité</a><a href="docs/">Documentation</a><a href="contact.html">Contact</a></nav>
+</div></footer>
+<script src="js/site.js" defer></script>
+<script src="js/contact.js" defer></script>
+</body>
+</html>
