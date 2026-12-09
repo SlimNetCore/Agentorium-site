@@ -1,0 +1,18 @@
+[book]
+title = "Agentorium — Guide de la plateforme"
+description = "Créer, paramétrer et suivre des équipes d'agents IA : concepts, tutoriels et exemples."
+authors = ["L'équipe Agentorium"]
+language = "fr"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/SlimNetCore/Agentorium"
+edit-url-template = "https://github.com/SlimNetCore/Agentorium/edit/main/docs/{path}"
+additional-css = ["theme/agentorium.css"]
+additional-js = ["theme/agentorium.js"]
+no-section-label = false
