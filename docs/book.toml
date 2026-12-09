@@ -11,8 +11,6 @@ build-dir = "book"
 [output.html]
 default-theme = "light"
 preferred-dark-theme = "navy"
-git-repository-url = "https://github.com/SlimNetCore/Agentorium"
-edit-url-template = "https://github.com/SlimNetCore/Agentorium/edit/main/docs/{path}"
 additional-css = ["theme/agentorium.css"]
 additional-js = ["theme/agentorium.js"]
 no-section-label = false
