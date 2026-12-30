@@ -283,3 +283,6 @@ main p a:not(.btn),main li a,td a{color:var(--link)}
 .shot .bar i:first-child{background:#f2a53a}
 .shot .bar i:nth-child(2){background:#3f58d8}
 .form-msg.err{background:color-mix(in oklab,var(--danger) 14%,transparent);border-color:var(--danger)}
+
+/* Un lien de plus dans la barre (règles métier) : liens un peu resserrés tant que la barre est affichée. */
+@media (min-width:1041px){.top .wrap{gap:12px}.nav{gap:2px}.nav a{padding:.45rem .55rem}}

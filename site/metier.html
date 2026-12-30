@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Règles métier — Agentorium</title>
+<meta name="description" content="Le moteur de règles métier intégré à Agentorium : écrire les règles en français, les essayer, les publier, et les faire appliquer par les agents, les pipelines et l'application exportée.">
+<meta name="theme-color" content="#2b2d6e">
+<meta property="og:title" content="Règles métier — Agentorium"><meta property="og:description" content="Le moteur de règles métier intégré à Agentorium : écrire les règles en français, les essayer, les publier, et les faire appliquer par les agents, les pipelines et l'application exportée."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="en/metier.html">
+<link rel="alternate" hreflang="fr" href="metier.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>try{var t=localStorage.getItem('ag-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Agentorium, accueil"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#2B2D6E"/><path d="M28 98V56a32 32 0 0 1 64 0v42" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M60 54 45 82h30Z" fill="none" stroke="#F2B544" stroke-width="4"/><g fill="#F2B544"><circle cx="60" cy="54" r="8"/><circle cx="45" cy="82" r="8"/><circle cx="75" cy="82" r="8"/></g></svg>Agentorium</a>
+  <nav class="nav" id="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="metier.html" aria-current="page">Règles métier</a><a href="equipe.html">Mode équipe</a><a href="securite.html">Sécurité</a><a href="docs/">Documentation</a><a href="contact.html">Contact</a><a href="en/metier.html" lang="en" hreflang="en">English</a></nav>
+  <a class="btn primary sm hdr-cta" href="contact.html?sujet=demo">Demander une démonstration</a>
+  <button class="icon-btn" id="theme-btn" type="button" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div></header>
+<main id="main">
+
+<div class="page-head"><div class="wrap"><span class="eyebrow">Règles métier · moteur intégré (BRMS)</span><h1>Vos règles décident. Pas le modèle de langage.</h1><p>Agentorium embarque un moteur de règles métier. Vous écrivez qui accepte une dépense, à partir de quel montant il faut un accord, quelle remise s'applique ; vos agents et vos pipelines appliquent ces règles, sur votre machine, et disent pourquoi.</p></div></div>
+<section><div class="wrap">
+ <figure class="shot reveal" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="img/metier-regles-light.webp" alt="Le menu Métier : le graphe de règles « Notes de frais » et, en dessous, les quatre règles redites en français." width="1800" height="1125" loading="lazy"><img class="theme-dark" src="img/metier-regles-dark.webp" alt="Le menu Métier : le graphe de règles « Notes de frais » et, en dessous, les quatre règles redites en français." width="1800" height="1125" loading="lazy"></figure>
+</div></section>
+
+<section class="band" id="avantages"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">Avantages</span><h2>Ce que des règles apportent à une IA.</h2><p>Une base de connaissance donne des données à un agent : ce qui est. Les règles disent ce qu'il faut faire, et ne laissent pas un modèle l'improviser.</p></div>
+ <div class="grid g3">
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div><h3>Des décisions fiables</h3><p>La décision vient d'un calcul, pas d'une rédaction : aux mêmes informations, la même réponse. Si deux lignes correspondent, la première gagne, et le rejeu vous montre les contradictions.</p></div>
+  <div class="card c-amber reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 .5c0 1.700-2.500 2-2.500 3.500M12 17h.01"/></svg></div><h3>Jamais de choix par défaut</h3><p>Une information manque ou est mal formée, aucune ligne ne s'applique ? La réponse est « à examiner », avec la raison. Le moteur ne devine pas.</p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2.500-3A8 8 0 1 1 21 12z"/><path d="M9 10h8M9 14h5"/></svg></div><h3>Des décisions expliquées</h3><p>La décision, la ligne appliquée, le motif, la version et les valeurs lues. En discussion, ce bloc est écrit par le programme, pas par le modèle.</p></div>
+  <div class="card c-violet reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div><h3>Des décisions traçables</h3><p>Chaque décision réelle est inscrite au journal, exportable en CSV. Chaque enregistrement et chaque publication est une version, avec son auteur.</p></div>
+  <div class="card c-rose reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.500 3.500a2.100 2.100 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div><h3>Modifiables sans programmer</h3><p>Une table à remplir, redite en français ligne par ligne. Vous pouvez aussi dicter la règle à l’Assistant ou la tirer d’un document.</p></div>
+  <div class="card c-orange reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Vérifiées avant de s’appliquer</h3><p>Publier demande au moins un essai, tous réussis, et revient à un administrateur. Modifier le brouillon ne change rien pour les agents.</p></div>
+ </div>
+</div></section>
+
+<section id="ecrire"><div class="wrap">
+ <div class="sec-head" style="margin:0"><span class="eyebrow">Écrire</span><h2>Comme on les dit.</h2><p>Déclarez les informations reçues et les décisions possibles, puis remplissez une table ou un graphe de règles. Le programme redit chaque ligne en clair : c'est ce que la personne du métier relit.</p><ul class="checks"><li>À la main, dans la table</li><li>Avec l'Assistant, au clavier, à la voix ou avec un fichier joint : il prépare un brouillon et des essais</li><li>Depuis un texte ou un document d'une base de connaissance : chaque règle proposée porte sa citation, que le programme vérifie mot pour mot ; vous acceptez, corrigez ou rejetez</li><li>Aucun de ces chemins ne publie à votre place</li></ul></div>
+ <figure class="shot reveal" style="margin:2.5rem 0 0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="img/metier-table-light.webp" alt="La table de règles « Notes de frais » ouverte, avec ses colonnes d’entrée, la décision et le motif." width="1402" height="985" loading="lazy"><img class="theme-dark" src="img/metier-table-dark.webp" alt="La table de règles « Notes de frais » ouverte, avec ses colonnes d’entrée, la décision et le motif." width="1402" height="985" loading="lazy"></figure>
+</div></section>
+
+<section class="band" id="exemple"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">Exemple</span><h2>Des notes de frais.</h2><p>Trois informations reçues (montant, justificatif fourni, catégorie), trois décisions possibles, quatre lignes. Les lignes se lisent dans l'ordre : la première qui correspond gagne.</p></div>
+ <div class="table-wrap reveal"><table><thead><tr><th scope="col">Si</th><th scope="col">Alors</th><th scope="col">Motif</th></tr></thead><tbody><tr><td>Justificatif fourni = non</td><td>refusé</td><td>Justificatif manquant</td></tr><tr><td>Montant &gt; 500</td><td>accord du responsable</td><td>Au-delà de 500 €</td></tr><tr><td>Montant &gt; 50 et catégorie = repas</td><td>accord du responsable</td><td>Repas au-delà de 50 €</td></tr><tr><td>Sinon</td><td>accepté</td><td>Dans le barème</td></tr></tbody></table></div>
+ <h3 style="margin-top:2.5rem">Ce que le moteur répond</h3>
+ <div class="table-wrap reveal"><table><thead><tr><th scope="col">Cas</th><th scope="col">Décision</th><th scope="col">Pourquoi</th></tr></thead><tbody><tr><td>Taxi à 32 €, avec justificatif</td><td>accepté</td><td>ligne 4</td></tr><tr><td>Écran à 620 €, avec justificatif</td><td>accord du responsable</td><td>ligne 2</td></tr><tr><td>Dîner à 80 €, avec justificatif</td><td>accord du responsable</td><td>ligne 3</td></tr><tr><td>Repas à 20 €, sans justificatif</td><td>refusé</td><td>ligne 1</td></tr><tr><td>Repas dont le montant manque</td><td><strong>à examiner</strong></td><td>« Montant » est obligatoire</td></tr></tbody></table></div>
+ <div class="split rev" style="margin-top:3rem">
+  <div class="txt"><h3>Essayer, et garder les essais</h3><p>Soumettez un cas : la décision s'affiche avec la ligne et le motif. Gardez les cas importants avec la décision attendue ; ils sont rejoués avant chaque publication.</p></div>
+  <figure class="shot reveal" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="img/metier-cas-light.webp" alt="L’onglet Essais : un cas à 620 € donne « accord du responsable », ligne 2, et cinq essais sur cinq sont conformes." width="1147" height="913" loading="lazy"><img class="theme-dark" src="img/metier-cas-dark.webp" alt="L’onglet Essais : un cas à 620 € donne « accord du responsable », ligne 2, et cinq essais sur cinq sont conformes." width="1147" height="913" loading="lazy"></figure>
+ </div>
+</div></section>
+
+<section id="rejouer"><div class="wrap">
+ <div class="sec-head" style="margin:0"><span class="eyebrow">Avant de publier</span><h2>Mesurez sur vos cas passés.</h2><p>Rejouez les règles sur un fichier CSV ou une table de base de données, lue sans rien y écrire. Vous voyez les accords et les désaccords avec ce qui avait été décidé, les cas à examiner, les contradictions et ce que le brouillon changerait par rapport à la version publiée.</p><ul class="checks"><li>Les colonnes qui portent le nom d'une information sont reconnues</li><li>Jusqu'à 5 000 cas rejoués</li></ul></div>
+ <figure class="shot reveal" style="margin:2.5rem 0 0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="img/metier-rejouer-light.webp" alt="L’onglet Rejouer : huit cas passés, sept accords et un désaccord, avec la ligne en cause." width="1402" height="590" loading="lazy"><img class="theme-dark" src="img/metier-rejouer-dark.webp" alt="L’onglet Rejouer : huit cas passés, sept accords et un désaccord, avec la ligne en cause." width="1402" height="590" loading="lazy"></figure>
+</div></section>
+
+<section class="band" id="appliquer"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">Appliquer</span><h2>Qui se sert des règles.</h2><p>Un jeu publié s'affecte à un agent, à toute l'équipe d'un pipeline, ou se place comme une étape.</p></div>
+ <div class="grid g3">
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 14h.01M15 14h.01"/></svg></div><h3>Un agent qui discute</h3><p>Il reçoit les règles publiées en clair : il les lit pour les expliquer et passe par le moteur pour décider. S’il n’y a pas de bloc « Décision des règles » sous la réponse, rien n’a été décidé. Un modèle local doit savoir appeler des outils, sinon il explique sans décider.</p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="6" height="6" rx="1.500"/><rect x="15" y="9" width="6" height="6" rx="1.500"/><path d="M9 12h6"/></svg></div><h3>Une étape de pipeline</h3><p>L’étape « Règles » n’appelle aucun modèle. Elle rend la décision, le motif, la ligne et la version : les étapes suivantes les testent, par exemple pour demander un accord humain. C’est la voie quand la décision doit être garantie.</p></div>
+  <div class="card c-violet reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>Une application exportée</h3><p>Elle emporte les jeux de règles qu’elle emploie, à leur version publiée, et les applique de la même façon. La page de chat montre le bloc de décision, et l’API le renvoie.</p></div>
+ </div>
+ <div class="split" style="margin-top:4rem">
+  <div class="txt"><h3>Dans un pipeline</h3><p>Ici un premier agent lit la demande, l'étape « Règles » décide sans modèle, puis deux agents rédigent la réponse et vérifient les cas à examiner. Avec <strong>Faits prouvés</strong>, chaque information tirée d'un message vient avec sa citation, vérifiée par un programme ; un fait non prouvé est tenu pour absent. La citation prouve que c'est écrit, pas que la phrase a été comprise.</p></div>
+  <figure class="shot reveal" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="img/metier-studio-light.webp" alt="Le Studio : un agent Lecteur, une étape de règles sans modèle, puis un Rédacteur et un Contrôleur." width="1110" height="400" loading="lazy"><img class="theme-dark" src="img/metier-studio-dark.webp" alt="Le Studio : un agent Lecteur, une étape de règles sans modèle, puis un Rédacteur et un Contrôleur." width="1110" height="400" loading="lazy"></figure>
+ </div>
+ <div class="sec-head" style="margin:4rem 0 0"><h3>Et après : le journal</h3><p>Date, version, décision, ligne appliquée, valeurs lues, agent et origine. Les essais n'y sont pas inscrits. Un administrateur peut effacer les anciennes décisions ; rien n'est effacé tout seul.</p></div>
+ <figure class="shot reveal" style="margin:2.5rem 0 0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="img/metier-journal-light.webp" alt="Le journal des décisions : six décisions, dont une « à examiner », avec la ligne appliquée et les valeurs lues." width="1402" height="470" loading="lazy"><img class="theme-dark" src="img/metier-journal-dark.webp" alt="Le journal des décisions : six décisions, dont une « à examiner », avec la ligne appliquée et les valeurs lues." width="1402" height="470" loading="lazy"></figure>
+</div></section>
+
+<section id="a-savoir"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">En toute clarté</span><h2>Ce qu'il faut savoir.</h2></div>
+ <ul class="checks"><li>En discussion, seul le bloc « Décision des règles » fait foi : une phrase du modèle peut mal lire une règle.</li><li>Toute personne qui discute avec un agent peut obtenir toutes les règles, seuils compris. Un jeu confidentiel s'utilise comme étape de pipeline.</li><li>Lecteur et opérateur consultent et essaient ; l'éditeur écrit le brouillon ; l'administrateur publie et peut revenir à une version.</li><li>L'éditeur de table vient du moteur <a href="https://gorules.io/" rel="noopener">GoRules ZEN</a> : ses boutons sont en anglais.</li></ul>
+ <p style="margin-top:2rem"><a class="btn" href="docs/metier.html">Le guide du menu Métier</a></p>
+</div></section>
+<section class="cta-band band"><div class="wrap"><h2>Prêt à construire votre première équipe ?</h2><p class="muted">Nous vous montrons le Studio, le suivi et le mode équipe sur vos propres cas d’usage, en 30 minutes.</p><div class="cta"><a class="btn primary" href="contact.html?sujet=demo">Demander une démonstration</a><a class="btn" href="docs/">Lire le guide</a></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div><strong style="color:var(--fg)">Agentorium</strong><br>Des équipes d'agents IA, dessinées, pilotées, suivies.<br>© 2026 BOURAHLA Slimane. Tous droits réservés.</div>
+  <nav aria-label="Pied de page"><a href="index.html">Accueil</a><a href="fonctionnalites.html">Fonctionnalités</a><a href="metier.html">Règles métier</a><a href="equipe.html">Mode équipe</a><a href="securite.html">Sécurité</a><a href="docs/">Documentation</a><a href="contact.html">Contact</a></nav>
+</div></footer>
+<script src="js/site.js" defer></script>
+</body>
+</html>
