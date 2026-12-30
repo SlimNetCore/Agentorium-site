@@ -43,6 +43,7 @@ The engine answers **"to be reviewed"**, with the reason, when a piece of inform
 - **Publishing** requires at least one test, all passing, and is done by an **administrator**. Agents and pipelines only use the published version: editing the draft changes nothing for them.
 - **Versions** compares an older version with the draft and can restore it.
 - A rule set can be downloaded and imported in JDM format. Nodes that run code ("Function" and custom ones) are refused.
+- To move **all** rule sets to another computer, use **Export rules**, then **Import** over there. They arrive as drafts (an administrator may publish right away those that were published), nothing is overwritten, and agents and pipelines are linked again by name, so import your pipelines first. The decision log, the version history and pending proposals do not travel.
 
 ## Giving the rules to an agent
 

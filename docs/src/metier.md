@@ -45,6 +45,17 @@ Le moteur répond **« à examiner »**, avec la raison, quand une information m
 - **Versions** compare une ancienne version au brouillon et permet d'y revenir.
 - Un jeu se télécharge et s'importe au format JDM. Les nœuds qui exécutent du code (« Function » et personnalisés) sont refusés.
 
+## Emporter les règles sur un autre poste
+
+1. Sur le poste d'origine, menu **Métier** : **Exporter les règles** crée le fichier `regles-metier.json`, avec tous les jeux non archivés.
+2. Sur l'autre poste, menu **Métier** : **Importer**, puis choisissez ce fichier.
+
+Les jeux arrivent **en brouillon**. Un administrateur peut cocher « Publier tout de suite ceux qui étaient publiés » : leurs essais doivent réussir, comme pour toute publication. Rien n'est écrasé : un jeu identique est reconnu, et un jeu différent portant le même nom arrive à côté, avec « (2) ».
+
+Les agents et les pipelines qui appliquaient un jeu sont **reliés par leur nom**. Importez donc les pipelines d'abord ; un nom introuvable ou porté par deux personnes est signalé, à relier à la main.
+
+Ne voyagent pas : le journal des décisions, l'historique des versions (sauf la version publiée) et les propositions en attente, qui citent des documents.
+
 ## Donner les règles à un agent
 
 Dans l'onglet **Agents** (ou dans les connexions de l'agent, au Studio), affectez le jeu à un agent ou à toute l'équipe d'un pipeline. L'agent reçoit les règles publiées en clair et trois outils : il **lit** les règles pour les expliquer et **passe par le moteur** pour décider.
