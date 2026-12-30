@@ -4,7 +4,7 @@
 
 Carte **Mises à jour** (Connecteurs & Paramètres, groupe Application). Vous pouvez chercher une version plus récente, et demander que ce soit fait à chaque démarrage (éteint au départ). **Rien n'est installé sans votre clic**, et un paquet dont la signature n'est pas la bonne est refusé.
 
-La recherche lit le fichier `latest.json` de la dernière publication du projet. Elle ne fonctionne que si les publications sont signées (voir plus bas).
+**L'application n'a pas d'adresse de mise à jour d'origine** : tant que la carte n'en a pas, rien n'est cherché, et vous mettez à jour en installant la nouvelle version par-dessus l'ancienne (vos données sont conservées). Vous pouvez y saisir l'adresse `https` d'un fichier `latest.json` que vous hébergez, avec les paquets qu'il désigne, signés avec la clé de l'application (voir plus bas).
 
 ## Pour la personne qui publie
 

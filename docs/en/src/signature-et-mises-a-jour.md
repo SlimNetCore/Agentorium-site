@@ -4,7 +4,7 @@
 
 **Updates** card (Connectors & Settings, Application group). You can look for a newer version, and ask for it at each start (off by default). **Nothing is installed without your click**, and a package with a wrong signature is refused.
 
-The check reads the `latest.json` file of the project's latest release. It only works when releases are signed (below).
+**The application ships with no update address**: as long as the card has none, nothing is looked for, and you update by installing the new version over the old one (your data is kept). You can enter the `https` address of a `latest.json` file that you host, along with the packages it points to, signed with the application's key (below).
 
 ## For whoever publishes {#pour-la-personne-qui-publie}
 
