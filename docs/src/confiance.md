@@ -1,0 +1,133 @@
+# Confiance : prouver ce que les agents ont fait
+
+Un agent peut se tromper sans le dire : inventer un chiffre, annoncer un fichier qu'il n'a pas écrit, agir sans qu'on sache plus tard qui l'a permis. Cette page décrit cinq fonctions qui répondent à ce problème. Elles ont un point commun : **c'est le programme qui contrôle, jamais un modèle d'IA.**
+
+Les réglages sont dans **Connecteurs & Paramètres**, groupe **Confiance**.
+
+| Fonction | Ce qu'elle apporte | Qui la règle |
+|---|---|---|
+| Chiffres prouvés | chaque chiffre d'une réponse est cherché dans les résultats d'outils | administrateur |
+| Contrat de livraison | ce qu'un agent doit avoir rendu est contrôlé avant de continuer | qui modifie le pipeline |
+| Dossier de preuve | un registre scellé de chaque exécution | administrateur |
+| Autonomie qui se gagne | une demande d'accord toujours acceptée peut être levée, puis remise | administrateur |
+| Registre des usages | un questionnaire et un dossier par pipeline (règlement européen sur l'IA) | qui modifie le pipeline |
+
+## Chiffres prouvés
+
+À la fin d'une exécution, la plateforme relit la réponse et relève ses chiffres : montants, pourcentages, quantités. Elle cherche chacun dans ce que **le modèle n'a pas écrit** :
+
+- les résultats des outils de l'exécution (fichier lu, requête, calcul, page web) ;
+- la demande de départ ;
+- les consignes des agents.
+
+Un chiffre trouvé est « prouvé », avec sa source. Un chiffre trouvé nulle part est « non prouvé ».
+
+**Ce qu'un agent écrit ne se prouve pas lui-même.** Un chiffre que l'agent a écrit le premier reste « non prouvé » quand il lui revient tel quel : il relit le fichier qu'il vient d'écrire, il cherche dans son dossier, il passe le chiffre à un outil qui le répète, il l'enregistre dans une base puis le relit. En revanche, s'il refait le calcul avec un outil ou retrouve le chiffre dans la source d'origine, le chiffre devient prouvé, même après coup.
+
+**Où le voir.** Dans **Suivi des agents**, ouvrez une exécution terminée : le bouton **Chiffres** dit combien de chiffres sont prouvés ; un clic liste chacun, avec l'outil d'où il vient. Quand il reste des chiffres non prouvés, le bouton passe en orange et l'étape « Chiffres non prouvés » apparaît dans le fil de l'exécution.
+
+**Les réglages** (carte « Chiffres prouvés ») :
+
+- **Contrôler les chiffres des réponses** : allumé au départ.
+- **Petits décomptes ignorés jusqu'à** (10 au départ) : « 3 étapes » ou « 10 agents » ne sont pas des affirmations chiffrées. Un pourcentage ou un montant est toujours contrôlé.
+- **Contrôler aussi les années seules** : éteint au départ. Une date complète n'est jamais contrôlée.
+- **Renvois au travail** et **S'il reste des chiffres non prouvés** : voir ci-dessous.
+
+**Renvoyer l'agent au travail.** Dans le **Studio**, comportement d'un agent, cochez **Chiffres prouvés**. Si sa réponse contient un chiffre non prouvé, la plateforme la lui rend avec la liste : il doit retrouver le chiffre avec un outil, ou le retirer. Le nombre de renvois (un au départ) et la suite — garder la réponse en signalant les chiffres, ou faire échouer l'agent — se règlent dans la carte.
+
+**Limites à connaître :**
+
+- le contrôle dit qu'un chiffre **figure** dans une source, pas qu'il est attribué au bon sujet ;
+- un chiffre écrit en lettres (« douze ») n'est pas lu ;
+- dans le doute, le contrôle préfère signaler : un chiffre juste, mais que l'agent avait d'abord écrit dans un programme puis affiché en le lançant, est « non prouvé » ;
+- un chiffre calculé de tête par le modèle (une somme, une moyenne) est « non prouvé », même juste : demandez à l'agent de calculer avec un outil ;
+- les réponses du chat et les fichiers écrits par les agents ne sont pas relus.
+
+## Contrat de livraison
+
+Un agent peut répondre « c'est fait » sans avoir rien livré. Le contrat de livraison dit ce qu'il **doit avoir rendu** ; la plateforme le vérifie elle-même avant de passer à l'agent suivant.
+
+**Studio** → un agent → **Comportement** → **Contrat de livraison**. Chaque ligne est une pièce attendue :
+
+| Pièce | Ce qui se contrôle |
+|---|---|
+| Un fichier | son chemin dans le dossier de travail (`rapports/*.pdf` ; `*` remplace une suite de caractères, `**` traverse les sous-dossiers), une taille minimale, un nombre minimal de lignes (texte, CSV) ou de pages (PDF), un texte qui doit s'y trouver |
+| La réponse | une longueur minimale, un texte qui doit s'y trouver |
+
+Seuls comptent les fichiers **écrits pendant l'exécution**, dans le dossier de travail : un vieux fichier resté là ne remplit pas le contrat.
+
+S'il manque quelque chose, l'agent est renvoyé au travail avec la liste de ce qui manque, deux fois au plus. Si le contrat n'est toujours pas rempli, l'agent échoue, et la raison est écrite dans le suivi. Chaque renvoi se paie : si le budget de l'exécution est déjà atteint, aucun n'est lancé.
+
+Le contrat, le contrôle des chiffres et le format de sortie portent sur ce que rend **l'agent**. Ses sous-agents n'y sont pas soumis : ils lui remettent un résultat de travail, et c'est lui qui répond de ce qui est livré.
+
+## Dossier de preuve
+
+À la fin de chaque exécution, la plateforme écrit une ligne dans un **registre scellé** :
+
+- qui a lancé l'exécution, quand, et comment elle s'est terminée ;
+- quels modèles et quels outils ont servi ;
+- ce qui est sorti de la machine (envois vers un modèle, masquages) ;
+- quels accords ont été demandés, et qui les a donnés ou refusés.
+
+Le registre ne garde **aucun contenu** : seulement des faits et des empreintes.
+
+**Pourquoi « scellé ».** Chaque ligne porte l'empreinte de la précédente (SHA-256) et la signature de la plateforme (Ed25519). Une ligne modifiée, retirée ou refaite casse la suite, et cela se voit. La clé qui signe est gardée dans le coffre de secrets ; la **clé publique**, affichée dans la carte, suffit à vérifier un dossier, même sans la plateforme.
+
+**Où le voir.**
+
+- **Suivi des agents** → une exécution terminée → bouton **Preuve** : le dossier de cette exécution, à télécharger.
+- **Paramètres** → **Dossier de preuve** (administrateur) : les derniers scellés, la clé publique, et le bouton **Vérifier tout le registre**, qui relit toute la suite.
+
+**Couper le registre.** Seul un administrateur le peut, et l'Assistant ne le peut pas. La décision de couper ou de rétablir est elle-même scellée, avec le nom de son auteur : une période sans scellés se voit donc dans le registre.
+
+**Quand un scellé manque ou se perd :**
+
+- **Le coffre de secrets ne répond pas**, ou l'application se ferme juste après une exécution : rien n'est écrit sans signature. Le scellé est fait plus tard, un peu après le démarrage suivant ou dans l'heure.
+- **La fin du registre a disparu de la base** : la suite du registre le dit, pour toujours, et la vérification le signale en rouge.
+- **Une sauvegarde est restaurée** depuis l'application, ou par la commande `restaurer` d'un serveur : les scellés écrits depuis cette sauvegarde disparaissent aussi, mais le registre dit pourquoi et par qui, dès le démarrage suivant. La vérification affiche « Registre à lire », en orange, et non une alerte. Un fichier de base remplacé à la main se voit, lui, comme une perte : notez-en la date et la raison.
+- **Une ligne est signée par une clé que ce coffre ne connaît pas** (base venue d'une autre installation, coffre recréé) : « Registre à lire » aussi.
+
+**Limites à connaître :**
+
+- le registre prouve que les lignes n'ont pas changé **depuis leur écriture** ; il ne prouve pas ce qui s'est passé sur une machine dont un administrateur a la maîtrise complète ;
+- chaque base a son registre. Si la base est remplacée par une neuve, ou si sa table des scellés et le réglage qui s'en souvient sont effacés ensemble, un nouveau registre commence : la date « depuis le … », affichée par la vérification, est alors le seul indice. Téléchargez de temps en temps un dossier de preuve et gardez-le ailleurs ;
+- quand plusieurs serveurs partagent une base et que chacun a son coffre, une restauration n'est expliquée que sur celui qui l'a faite : les autres la signalent comme une perte ;
+- une exécution reprise a plusieurs scellés : seul le dernier est comparé au contenu d'aujourd'hui ;
+- si la clé de signature est remplacée (nouvelle installation, coffre restauré), les anciennes lignes apparaissent « signées par une autre clé » ;
+- les journaux d'audit et des sorties se purgent selon leur durée de conservation : le scellé reste, mais la comparaison ligne à ligne n'est plus possible.
+
+## Autonomie qui se gagne
+
+Un outil soumis à accord interrompt l'exécution à chaque usage ([La validation humaine](securite.md#la-validation-humaine)). Quand la réponse est toujours « oui », la demande finit par être approuvée sans être lue.
+
+La plateforme compte, pour chaque outil soumis à accord dans chaque pipeline, **les accords donnés de suite par une personne**. Arrivé au seuil (40 au départ, réglable de 5 à 1000), elle **propose** de lever la demande. Elle ne décide rien : un administrateur accepte ou non.
+
+**Paramètres** → **Autonomie qui se gagne** (administrateur) :
+
+- **Proposer de lever un accord toujours donné** : allumé au départ. Éteint, la plateforme ne propose plus rien ; elle ne lève jamais un accord d'elle-même ;
+- **Accords de suite avant une proposition** : le seuil ;
+- **Remettre l'accord après un avis négatif** : dès qu'une exécution où l'outil est passé sans demande est jugée « pas utile » (pouce du suivi), la demande d'accord revient ;
+- **Outils dont l'accord ne se lève jamais** (par exemple `shell_run`, `email_send`) ;
+- la liste des outils suivis, avec leur compte, et les boutons **Lever l'accord** et **Remettre l'accord**.
+
+Un refus remet le compte à zéro. Un accord donné par une règle automatique ne compte pas : seuls comptent ceux d'une personne.
+
+## Registre des usages
+
+Le règlement européen sur l'IA demande de savoir **à quoi sert** chaque système et à quel niveau de risque il se range. La plateforme tient ce registre : **un usage = un pipeline**.
+
+**Paramètres** → **Registre des usages**. Pour chaque pipeline :
+
+1. **Décrivez l'usage** : à quoi il sert, qui est concerné par ses résultats, qui en répond, s'il est remis à d'autres organisations (application exportée, API).
+2. **Répondez au questionnaire**, par oui ou par non. Chaque question reprend une disposition du règlement, citée à côté : les pratiques interdites (article 5), les domaines à haut risque (annexe III, article 6), les obligations de transparence (article 50).
+3. La plateforme affiche un **niveau indicatif** : pratique interdite, haut risque, risque limité, risque minimal. Il découle des réponses par des règles écrites dans le programme ; aucun modèle n'intervient.
+4. Elle liste **ce que le règlement demande** pour ce niveau, et où vous en êtes : ce qu'elle a relevé elle-même dans vos réglages (mention IA, demandes d'accord, modèles utilisés, registre scellé) et ce qui reste à votre charge.
+5. Les boutons **Télécharger le dossier** et **Imprimer le dossier** donnent un document à joindre à votre dossier de conformité.
+
+Quand le pipeline change après les réponses, la fiche passe **à revoir**.
+
+**Ce qu'il faut retenir :**
+
+- le questionnaire est rempli **par une personne** ; l'Assistant ne peut ni le remplir ni le modifier ;
+- le niveau est **indicatif** : la plateforme ne vérifie pas vos réponses, et le dossier **n'est pas un avis juridique** ;
+- le dossier ne donne pas les dates d'entrée en application du règlement : vérifiez-les auprès d'une source officielle.

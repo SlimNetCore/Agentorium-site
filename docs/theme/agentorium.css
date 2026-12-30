@@ -32,3 +32,7 @@
 .ag-parcours a small { opacity: .75; }
 .ag-parcours a.fini { border-color: #16a34a; }
 .ag-parcours a.fini b::after { content: " ✓"; color: #16a34a; }
+
+/* Lien vers l'autre langue, dans la barre du haut. */
+.ag-lang { align-self: center; margin: 0 10px; font-size: 1.4rem; text-decoration: none; }
+.ag-lang:hover { text-decoration: underline; }

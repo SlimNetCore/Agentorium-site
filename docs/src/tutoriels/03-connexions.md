@@ -18,14 +18,14 @@ Par défaut, un agent ne connaît que le texte que vous lui donnez. Une **connex
 ## Étape 1 : déclarer la connexion (une fois pour toutes)
 
 1. Ouvrez **Connecteurs & Paramètres**.
-2. Dans la carte **Connexions des agents**, ajoutez par exemple un *Dossier local* `Brouillons` pointant vers un dossier de votre disque. Pour GitHub ou Jira, collez un jeton d'accès : il est rangé dans le trousseau du système, jamais dans la base ni dans les exports.
+2. Dans le groupe **Connexions**, rubrique **Connexions des agents**, ajoutez par exemple un *Dossier local* `Brouillons` pointant vers un dossier de votre disque. Pour GitHub ou Jira, collez un jeton d'accès : il est rangé dans le trousseau du système, jamais dans la base ni dans les exports.
 3. Utilisez le bouton **Tester la connexion** avant d'enregistrer.
 
 <div class="ag-fig">
 
 ![Connecteurs et paramètres](../images/parametres.png)
 
-*L'écran des paramètres : clés des modèles, connexions, serveurs MCP, budget, sauvegardes.*
+*L'écran des réglages, rangé en cinq groupes : Modèles d'IA, Connexions, Agents, Espace, Application.*
 </div>
 
 ## Étape 2 : l'attribuer à un agent
@@ -72,9 +72,9 @@ Pour que vos agents répondent d'après *vos* documents (règlements, procédure
 
 #### À savoir
 
-- Le dossier de travail est **confiné** : l'agent ne peut pas sortir du dossier choisi.
+- Le dossier de travail est **confiné** : l'agent ne peut pas sortir du dossier choisi. S'il a besoin de lire ailleurs, il le **demande**, et vous répondez « Toujours », « Cette session » ou « Refuser » ; l'accès est en lecture seule.
 - Vous pouvez demander une **confirmation** avant chaque action sensible (écrire un fichier, publier) : réglage *Actions à faire confirmer* dans la fiche de l'agent.
-- Les [Garde-fous](../studio.md) du pipeline permettent aussi d'interdire certains outils pour toute l'équipe.
+- Les [Garde-fous](../securite.md) du pipeline permettent aussi d'interdire certains outils pour toute l'équipe.
 </div>
 
 <div class="ag-box exo">

@@ -1,0 +1,133 @@
+# Trust: prove what the agents did {#confiance--prouver-ce-que-les-agents-ont-fait}
+
+An agent can be wrong without saying so: make up a figure, announce a file it did not write, act without anyone knowing later who allowed it. This page describes five features that address this problem. They have one thing in common: **the program does the checking, never an AI model.**
+
+The settings are in **Connectors & Settings**, **Trust** group.
+
+| Feature | What it brings | Who sets it |
+|---|---|---|
+| Proven figures | each figure in an answer is looked up in the tool results | administrator |
+| Delivery contract | what an agent must have delivered is checked before moving on | whoever edits the pipeline |
+| Proof record | a sealed ledger of each run | administrator |
+| Earned autonomy | an approval request that is always accepted can be lifted, then restored | administrator |
+| Register of uses | a questionnaire and a record per pipeline (European AI Act) | whoever edits the pipeline |
+
+## Proven figures {#chiffres-prouvés}
+
+At the end of a run, the platform rereads the answer and picks out its figures: amounts, percentages, quantities. It looks for each one in what **the model did not write**:
+
+- the results of the run's tools (file read, query, calculation, web page);
+- the starting request;
+- the agents' instructions.
+
+A figure that is found is "proven", with its source. A figure found nowhere is "unproven".
+
+**What an agent writes does not prove itself.** A figure that the agent wrote first remains "unproven" when it comes back to it unchanged: it rereads the file it just wrote, it searches its folder, it passes the figure to a tool that repeats it, it saves it in a database and then reads it back. However, if it redoes the calculation with a tool or finds the figure in the original source, the figure becomes proven, even after the fact.
+
+**Where to see it.** In **Agent monitoring**, open a finished run: the **Figures** button says how many figures are proven; a click lists each one, with the tool it comes from. When unproven figures remain, the button turns orange and the "Unproven figures" step appears in the run's thread.
+
+**The settings** ("Proven figures" card):
+
+- **Check the figures in answers**: on by default.
+- **Small counts ignored up to** (10 by default): "3 steps" or "10 agents" are not numerical claims. A percentage or an amount is always checked.
+- **Also check years on their own**: off by default. A full date is never checked.
+- **Send-backs** and **If unproven figures remain**: see below.
+
+**Send the agent back to work.** In the **Studio**, in an agent's behavior, check **Proven figures**. If its answer contains an unproven figure, the platform hands it back with the list: the agent must find the figure with a tool, or remove it. The number of send-backs (one by default) and what happens next — keep the answer and flag the figures, or make the agent fail — are set in the card.
+
+**Limits to know:**
+
+- the check says that a figure **appears** in a source, not that it is attributed to the right subject;
+- a figure written in words ("twelve") is not read;
+- when in doubt, the check prefers to flag: a correct figure that the agent had first written into a program and then displayed by running it is "unproven";
+- a figure worked out in its head by the model (a sum, an average) is "unproven", even if correct: ask the agent to calculate with a tool;
+- chat answers and files written by agents are not reread.
+
+## Delivery contract {#contrat-de-livraison}
+
+An agent can answer "done" without having delivered anything. The delivery contract says what it **must have delivered**; the platform checks it itself before moving on to the next agent.
+
+**Studio** → an agent → **Behavior** → **Delivery contract**. Each line is an expected item:
+
+| Item | What is checked |
+|---|---|
+| A file | its path in the working folder (`rapports/*.pdf`; `*` stands for a run of characters, `**` crosses subfolders), a minimum size, a minimum number of lines (text, CSV) or pages (PDF), a text that must be in it |
+| The answer | a minimum length, a text that must be in it |
+
+Only files **written during the run**, in the working folder, count: an old file left there does not fulfill the contract.
+
+If something is missing, the agent is sent back to work with the list of what is missing, twice at most. If the contract is still not fulfilled, the agent fails, and the reason is written in the monitoring. Each send-back costs money: if the run's budget is already reached, none is started.
+
+The contract, the figure check and the output format apply to what **the agent** delivers. Its sub-agents are not subject to them: they hand it a piece of work, and it is the agent that answers for what is delivered.
+
+## Proof record {#dossier-de-preuve}
+
+At the end of each run, the platform writes a line in a **sealed ledger**:
+
+- who started the run, when, and how it ended;
+- which models and which tools were used;
+- what left the machine (sends to a model, maskings);
+- which approvals were requested, and who gave or refused them.
+
+The ledger keeps **no content**: only facts and fingerprints.
+
+**Why "sealed".** Each line carries the fingerprint of the previous one (SHA-256) and the platform's signature (Ed25519). A line that is changed, removed or redone breaks the chain, and it shows. The signing key is kept in the secrets vault; the **public key**, displayed in the card, is enough to verify a record, even without the platform.
+
+**Where to see it.**
+
+- **Agent monitoring** → a finished run → **Proof** button: that run's record, to download.
+- **Settings** → **Proof record** (administrator): the latest seals, the public key, and the **Verify the whole ledger** button, which rereads the whole chain.
+
+**Turn off the ledger.** Only an administrator can, and the Assistant cannot. The decision to turn it off or back on is itself sealed, with the name of the person who made it: a period without seals therefore shows in the ledger.
+
+**When a seal is missing or lost:**
+
+- **The secrets vault does not respond**, or the application closes right after a run: nothing is written without a signature. The seal is made later, shortly after the next startup or within the hour.
+- **The end of the ledger has disappeared from the database**: the rest of the ledger says so, forever, and verification flags it in red.
+- **A backup is restored** from the application, or with a server's `restaurer` command: the seals written since that backup disappear too, but the ledger says why and by whom, from the next startup. Verification shows "Ledger to read", in orange, not an alert. A database file replaced by hand, on the other hand, shows as a loss: note the date and the reason.
+- **A line is signed with a key this vault does not know** (database from another installation, recreated vault): "Ledger to read" too.
+
+**Limits to know:**
+
+- the ledger proves that the lines have not changed **since they were written**; it does not prove what happened on a machine that an administrator fully controls;
+- each database has its own ledger. If the database is replaced with a new one, or if its seals table and the setting that remembers it are erased together, a new ledger begins: the "since …" date shown by verification is then the only clue. Download a proof record from time to time and keep it elsewhere;
+- when several servers share a database and each has its own vault, a restore is explained only on the one that did it: the others flag it as a loss;
+- a resumed run has several seals: only the last one is compared with today's content;
+- if the signing key is replaced (new installation, restored vault), the old lines appear "signed by another key";
+- the audit and outputs logs are purged according to their retention period: the seal remains, but line-by-line comparison is no longer possible.
+
+## Earned autonomy {#autonomie-qui-se-gagne}
+
+A tool that needs approval interrupts the run every time it is used ([Human approval](securite.md#la-validation-humaine)). When the answer is always "yes", the request ends up being approved without being read.
+
+For each tool needing approval in each pipeline, the platform counts **the approvals a person has given in a row**. Once the threshold is reached (40 by default, adjustable from 5 to 1000), it **suggests** lifting the request. It decides nothing: an administrator accepts or not.
+
+**Settings** → **Earned autonomy** (administrator):
+
+- **Suggest lifting an approval that is always given**: on by default. When off, the platform no longer suggests anything; it never lifts an approval on its own;
+- **Approvals in a row before a suggestion**: the threshold;
+- **Restore the approval after a negative rating**: as soon as a run where the tool went through without asking is rated "not useful" (monitoring thumb), the approval request comes back;
+- **Tools whose approval is never lifted** (for example `shell_run`, `email_send`);
+- the list of tracked tools, with their count, and the **Lift the approval** and **Restore the approval** buttons.
+
+A refusal resets the count to zero. An approval given by an automatic rule does not count: only a person's approvals count.
+
+## Register of uses {#registre-des-usages}
+
+The European AI Act requires knowing **what** each system **is used for** and what risk level it falls into. The platform keeps this register: **one use = one pipeline**.
+
+**Settings** → **Register of uses**. For each pipeline:
+
+1. **Describe the use**: what it is for, who is affected by its results, who is responsible for it, whether it is handed to other organizations (exported application, API).
+2. **Answer the questionnaire**, with yes or no. Each question reflects a provision of the regulation, cited next to it: prohibited practices (article 5), high-risk areas (annex III, article 6), transparency obligations (article 50).
+3. The platform displays an **indicative level**: prohibited practice, high risk, limited risk, minimal risk. It follows from the answers through rules written in the program; no model is involved.
+4. It lists **what the regulation requires** for this level, and where you stand: what it found itself in your settings (AI notice, approval requests, models used, sealed ledger) and what remains your responsibility.
+5. The **Download the record** and **Print the dossier** buttons give a document to attach to your compliance file.
+
+When the pipeline changes after the answers, the entry becomes **to review**.
+
+**What to remember:**
+
+- the questionnaire is filled in **by a person**; the Assistant can neither fill it in nor change it;
+- the level is **indicative**: the platform does not verify your answers, and the record **is not legal advice**;
+- the record does not give the dates on which the regulation applies: check them with an official source.

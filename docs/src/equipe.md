@@ -5,7 +5,7 @@ Un **espace d'équipe** est un serveur Agentorium sur lequel plusieurs personnes
 On y accède de deux façons, au choix de chacun :
 
 - depuis un **navigateur**, à l'adresse de l'espace ;
-- depuis l'**application de bureau** : Paramètres → *Espace d'équipe* → saisir l'adresse → *Rejoindre*.
+- depuis l'**application de bureau** : Connecteurs & Paramètres → Espace → *Équipe* → saisir l'adresse → *Rejoindre*.
 
 Vos données locales ne sont jamais envoyées ni modifiées : l'application de bureau affiche soit vos données, soit celles de l'espace. *Revenir au mode local* vous ramène aux vôtres.
 
@@ -40,7 +40,7 @@ Ouvrez `https://agentorium.monequipe.fr` : l'écran *Créer l'espace d'équipe* 
 | `AGENTORIUM_API_KEY` | Clé de l'[API HTTP](serveur.md) pour les scripts et services ; elle agit avec les droits d'un opérateur. |
 | `AGENTORIUM_ALLOW_HOST_COMMANDS=1` | Autorise les agents à lancer des commandes directement sur le serveur (voir « Limites »). |
 
-Pour partir de vos pipelines existants, copiez votre `agentforge.db` dans `serveur-data/` **avant** le premier démarrage ([préparer les données](serveur.md)). Les clés des modèles se saisissent ensuite dans Paramètres.
+L'espace peut partir de zéro. Pour partir de vos pipelines existants, copiez votre `agentforge.db` dans `serveur-data/` **avant** le premier démarrage ([préparer les données](serveur.md)). Les clés des modèles se saisissent ensuite dans Paramètres.
 
 Pour un essai sur votre poste, sans Docker ni HTTPS :
 
@@ -52,7 +52,7 @@ puis ouvrez `http://127.0.0.1:8788` (après `npm run build` dans `ui/`).
 
 ## 2. Ajouter des membres
 
-Paramètres → *Espace d'équipe* → *Membres* (administrateurs seulement) : nom, e-mail, mot de passe provisoire, rôle. Transmettez à la personne l'adresse de l'espace, son e-mail et ce mot de passe ; elle le change au même endroit.
+Connecteurs & Paramètres → Espace → *Équipe* → *Membres* (administrateurs seulement) : nom, e-mail, mot de passe provisoire, rôle. Transmettez à la personne l'adresse de l'espace, son e-mail et ce mot de passe ; elle le change au même endroit.
 
 | Rôle | Peut |
 |---|---|
@@ -63,9 +63,27 @@ Paramètres → *Espace d'équipe* → *Membres* (administrateurs seulement) : n
 
 Désactiver un membre ou réinitialiser son mot de passe ferme aussitôt ses sessions. L'espace garde toujours au moins un administrateur actif.
 
+### Données personnelles (RGPD)
+
+Sur la ligne d'un membre, un administrateur dispose de deux boutons :
+
+- **Ses données** télécharge un fichier JSON avec tout ce que l'espace garde sur lui : compte, groupes, identités de connexion, sessions, actions au fil d'activité, exécutions lancées, budget. Jamais son mot de passe.
+- **Effacer** supprime son compte, ses sessions, ses groupes, ses identités de connexion et ses accès nominatifs. Ce qu'il a fait reste dans l'historique sous le nom « Membre effacé ». On ne s'efface pas soi-même, et le dernier administrateur ne peut pas l'être. L'effacement ne se défait pas, sauf à restaurer une sauvegarde ; les sauvegardes antérieures contiennent encore le compte jusqu'à leur remplacement.
+
+Ce que la plateforme garde, et combien de temps :
+
+| Donnée | Durée |
+|---|---|
+| Fil d'activité et journal d'audit des outils | 1 an (réglage `journals` : `{"days": n}`, 30 jours au moins) |
+| Exécutions et leurs traces | sans limite par défaut ; Connecteurs & Paramètres → Espace → *Fichiers* règle une durée |
+| Journal des envois vers les modèles | 30 jours ; les textes d'origine, chiffrés, 7 jours |
+| Sessions | 7 jours sans usage (réglage `sessions` : `{"idle_days": n}`, 0 pour désactiver), 30 jours au plus depuis la connexion |
+
+Les connexions refusées figurent au fil d'activité, avec le compte visé quand il existe et l'adresse d'où vient l'essai.
+
 ### Inviter par un lien
 
-Paramètres → *Espace d'équipe* → *Invitations par lien* : choisissez le rôle (éditeur, opérateur ou lecteur — jamais administrateur : on le nomme depuis la liste des membres) et la durée (1, 7 ou 30 jours), puis *Créer un lien*.
+Connecteurs & Paramètres → Espace → *Équipe* → *Invitations par lien* : choisissez le rôle (éditeur, opérateur ou lecteur — jamais administrateur : on le nomme depuis la liste des membres) et la durée (1, 7 ou 30 jours), puis *Créer un lien*.
 
 - **Ouvrez l'espace par son adresse publique** (celle en HTTPS de votre nom de domaine, pas `localhost`) avant de créer le lien : il reprend l'adresse par laquelle vous êtes connecté. Le jeton est dans la partie après le `#`, que le navigateur n'envoie pas avec la page ; pour le vérifier, l'application le poste dans le corps d'une requête (jamais dans l'adresse), donc il n'apparaît pas dans les journaux d'un proxy.
 - **Copiez le lien tout de suite** : il n'est affiché qu'une fois. Le serveur n'en garde qu'une empreinte et ne peut pas le retrouver.
@@ -85,8 +103,14 @@ Paramètres → *Espace d'équipe* → *Invitations par lien* : choisissez le r�
 - **Même agent, à deux** : chacun enregistre ses champs. Si vous modifiez le nom pendant qu'un collègue enregistre les instructions, les deux sont conservés, et ses instructions s'affichent chez vous sans toucher à votre saisie. Si vous modifiez tous les deux le même champ, un bandeau vous le dit (« Amine vient de modifier le nom… ») : *Garder ma version* ou *Prendre la sienne*. Rien n'est écrasé en silence.
 - **Pipelines** : si deux personnes modifient les réglages du même pipeline, la seconde à enregistrer est prévenue et choisit de recharger ou d'enregistrer quand même.
 - **Coupure de réseau** : l'indicateur à côté de votre nom passe à « Hors ligne… » ; la liaison reprend seule et l'affichage se remet à jour.
-- **Activité** : la vue *Activité* (menu de gauche) liste en direct qui a fait quoi — « Sara a lancé le pipeline « Support » », « Amine a modifié l'agent « Dev » »… — avec *Charger plus* pour remonter. Seules les actions sont gardées (2000 au plus), jamais le contenu des échanges, des instructions ni des réglages. Dans le détail d'une exécution, « Lancée par Sara » dit qui l'a démarrée.
-- **Session** : 30 jours. Passé ce délai, ou si un administrateur ferme votre session, l'écran de connexion revient sans que la page soit rechargée.
+- **Activité** : la vue *Activité* (menu de gauche) liste en direct qui a fait quoi — « Sara a lancé le pipeline « Support » », « Amine a modifié l'agent « Dev » »… — avec *Charger plus* pour remonter. Seules les actions sont gardées (pendant un an), jamais le contenu des échanges, des instructions ni des réglages. Dans le détail d'une exécution, « Lancée par Sara » dit qui l'a démarrée.
+- **Session** : elle s'arrête après 7 jours sans usage, et 30 jours au plus après la connexion ; s'en servir repousse sa fin. Passé ce délai, ou si un administrateur ferme votre session, l'écran de connexion revient sans que la page soit rechargée.
+
+### Commentaires sur un pipeline
+
+*Studio → Actions → Commentaires.* Chacun laisse une remarque sur le pipeline entier ou sur un de ses agents ; le
+bouton affiche combien restent à traiter. Un commentaire se marque « traité » (il reste consultable) et se supprime
+par son auteur ou par un administrateur. Le rôle Lecteur lit les commentaires sans en écrire.
 
 ## Réserver un pipeline à certains membres
 
@@ -99,7 +123,7 @@ Dans le Studio, un administrateur ouvre *Accès* sur un pipeline et coche les me
 
 ## Publier un pipeline local vers l'espace
 
-Vous avez construit un pipeline sur votre machine et voulez le donner à l'équipe : dans l'application de bureau, en mode local, Paramètres → *Espace d'équipe* → *Publier un pipeline vers un espace*. Choisissez le pipeline, saisissez l'adresse de l'espace, votre e-mail et votre mot de passe (non conservés : la connexion ne dure que le temps de l'envoi).
+Vous avez construit un pipeline sur votre machine et voulez le donner à l'équipe : dans l'application de bureau, en mode local, Connecteurs & Paramètres → Espace → *Équipe* → *Publier un pipeline vers un espace*. Choisissez le pipeline, saisissez l'adresse de l'espace, votre e-mail et votre mot de passe (non conservés : la connexion ne dure que le temps de l'envoi).
 
 - L'espace reçoit une **copie** (pipeline, agents, compétences, liens, réglages du pipeline) sous de nouveaux identifiants. Votre pipeline local ne bouge pas. Si le nom existe déjà dans l'espace, la copie s'appelle « Support (2) » : rien n'est jamais écrasé.
 - **Tout ou rien** : si l'envoi échoue en route, rien n'est resté dans l'espace.
@@ -121,8 +145,28 @@ Chaque membre peut faire tourner ses exécutions avec **son** abonnement Claude,
 
 - **Claude Code (abonnement)** : voir « Votre propre abonnement Claude » ci-dessus. Hors pipelines lancés par un membre (test d'agent, Assistant, chat de connaissance, déclencheurs), utilisez un fournisseur avec clé d'API.
 - **Les clés ne sont jamais réaffichées** : un administrateur peut les remplacer ou les supprimer, pas les relire.
-- **Commandes sur le serveur** : l'outil `shell_run` et les nœuds *script* sont refusés, car ils s'exécuteraient sur la machine partagée. Un administrateur du serveur peut les rouvrir avec `AGENTORIUM_ALLOW_HOST_COMMANDS=1`.
-- **Fichiers** : import/export de paquets, export en application, restauration d'une sauvegarde et « ouvrir dans l'explorateur » n'existent qu'en mode local pour l'instant. Les dossiers des bases de connaissance sont pris dans l'espace de travail du serveur. Pour donner un pipeline à l'équipe, utilisez plutôt « Publier un pipeline vers un espace » (ci-dessus).
+- **Commandes sur le serveur** : l'outil `shell_run` et les nœuds *script* sont refusés, car ils s'exécuteraient sur la machine partagée. Un administrateur du serveur peut les rouvrir avec `AGENTORIUM_ALLOW_HOST_COMMANDS=1`. Autre voie pour `shell_run`, sans rien rouvrir : allumer **Commandes dans un conteneur** (Paramètres → Programmes et Docker). Les commandes de build et de test tournent alors dans un conteneur Docker jetable limité au dossier de travail ; `git` et `gh`, qui tourneraient sur le serveur, restent refusés.
+- **Fichiers** : import/export de paquets, restauration d'une sauvegarde depuis l'interface et « ouvrir dans l'explorateur » n'existent qu'en mode local. Sur PostgreSQL, une sauvegarde se restaure [sur le serveur](serveur.md#sqlite-ou-postgresql).
+- **Export en application** : un administrateur exporte un pipeline ou un chat comme d'habitude. L'application est créée sur le serveur, dans `applications/` de son dossier de données, puis se télécharge en `.zip`. Le programme livré est celui du serveur : exportée depuis un serveur Linux, elle se lance sur une machine Linux. Les clés ne sont jamais dans l'archive.
+- **Dossiers des bases de connaissance** : ils sont pris dans l'espace de travail du serveur. Pour donner un pipeline à l'équipe, utilisez plutôt « Publier un pipeline vers un espace » (ci-dessus).
 - **Dossiers surveillés** : le dossier d'un déclencheur « dossier » se trouve dans l'espace de travail du serveur, comme ceux des bases de connaissance.
 - **API HTTP** : dès que l'espace a des comptes, les routes `/api/…` du [mode serveur](serveur.md) demandent la clé d'API ou le jeton de session d'un membre.
 - **Sécurité** : exposez toujours l'espace en HTTPS (profil `https` fourni). Cinq échecs de connexion depuis une même provenance bloquent ce compte pour elle pendant un quart d'heure.
+
+- Une base de connaissance à source « table » ou à stockage PostgreSQL, le test d'un stockage PostgreSQL et l'estimation d'une table sont réservés aux administrateurs : voir [Grandes bases dans PostgreSQL](grandes-bases.md#espace-déquipe).
+
+## Annuaire, budgets et règles de l'espace
+
+**Connexion d'entreprise (SSO).** Dans la carte « Espace d'équipe », OpenID Connect : « Adresse du fournisseur », « Identifiant d'application (client) », « Secret de l'application », « Adresse publique de ce serveur ». Adresse de retour à déclarer chez le fournisseur : `<adresse>/api/team/sso/callback`. Seuls les membres et les invités peuvent entrer, sauf si l'annuaire crée les comptes. Un membre déjà existant confirme son mot de passe une fois.
+
+**Annuaire d'entreprise.** « Groupes de l'annuaire » fait correspondre un groupe de l'annuaire à un rôle, à un groupe Agentorium, ou aux deux ; le rôle le plus large l'emporte, et le dernier administrateur garde le sien. Options : créer le compte à la première connexion, réserver le SSO aux groupes listés.
+
+**Comptes tenus par l'annuaire (SCIM).** « Activer et créer le jeton » (affiché une seule fois), « Rôle des comptes créés ». L'annuaire crée et désactive les comptes ; il ne les supprime jamais.
+
+**Instances réservées.** Le bouton **Accès**, avec une instance affichée, la cache aux autres avec ses exécutions, sa mémoire et ses fichiers. Les administrateurs voient tout. Supprimer un groupe est refusé s'il est le seul accès d'un pipeline.
+
+**Budgets du mois.** Connecteurs & Paramètres → Agents → **Politique de l'espace** → « Budgets du mois, par membre et par groupe » : un budget en dollars par membre et un seuil d'alerte. Budget épuisé, les exécutions sont refusées ; remise à zéro le 1er du mois. Les exécutions lancées par un déclencheur ou par la clé d'API ne sont imputées à personne.
+
+**Règles de l'espace.** La même carte fixe les modèles autorisés, les outils interdits partout et ceux soumis à accord. Le **journal d'audit** peut être envoyé à un outil de sécurité. Voir [Sécurité et confidentialité](securite.md).
+
+**Abonnement Claude d'un membre.** Chaque appel au modèle relayé par l'application de bureau du membre a 15 minutes au plus pour répondre.

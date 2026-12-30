@@ -236,3 +236,13 @@ pre{max-width:100%}
 .hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
 @media (max-width:960px){.contact-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
 @media (max-width:520px){.form .two{grid-template-columns:1fr}}
+
+/* Lien de langue : la barre ne doit ni passer à la ligne ni déborder ; sous 900 px, elle devient un menu. */
+.nav a{white-space:nowrap}
+@media (max-width:1180px){.hdr-cta{display:none}}
+@media (max-width:900px){
+  .menu-btn{display:grid;margin-left:auto}
+  .nav{position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--border);padding:12px 24px 18px;display:none;margin:0}
+  .nav.open{display:flex}
+  .nav a{padding:.8rem}
+}

@@ -5,25 +5,26 @@
 - **Canevas animé** : statut de chaque agent et **chronomètre** par nœud.
 - **Flux en direct** : le texte généré s'affiche au fil de l'eau.
 - **Suivi des agents** : liste des agents actifs et de leurs dernières actions.
-- **Approbations humaines** : une relation *Approbation* ou une demande de l'agent apparaît dans le Dashboard ; vous pouvez valider, refuser, ou **modifier le texte** avant de continuer.
+- **Approbations humaines** : une relation *Validation* ou une demande de l'agent apparaît dans **Validations** (menu de gauche) et dans le détail de l'exécution ; vous pouvez valider, refuser, ou **modifier le texte** avant de continuer.
 
 ## Dashboard
 
-Historique des tâches (statut, durée, coût), détail étape par étape, **reprise** d'une tâche échouée, annulation, statistiques journalières. Chaque pipeline a une carte d'**usage et de tendance** (nombre d'exécutions, coût moyen, évolution).
+Le **Dashboard** montre les « Tâches récentes » (les 30 dernières), les coûts et l'activité. L'historique complet est dans **Suivi des agents** : 300 exécutions, recherche, filtres par état et par pipeline, détail étape par étape, **reprise** d'une exécution échouée, arrêt. La carte « Coût et activité par pipeline » donne, par pipeline, le nombre d'exécutions, le coût moyen et la tendance.
 
 ## Budget et quotas
 
-Le **budget** (Paramètres) fixe un plafond de dépense et de jetons par période ; la **jauge** du Studio montre la consommation. Les quotas empêchent un pipeline qui boucle de dépenser sans limite. Pensez-y pour les relations de **boucle** et le **harnais** : réglez toujours un nombre de tours maximal.
+Le **budget** est **par exécution** : un plafond de coût et de jetons, dans Connecteurs & Paramètres → Agents → **Quotas et autonomie** ; un pipeline peut avoir le sien, dans sa fenêtre **Mode**. La **jauge** ne s'affiche que si un plafond existe : elle prévient à 80 % et passe au rouge à 100 %, où l'exécution s'arrête au prochain contrôle. Sur un espace d'équipe, s'y ajoutent des budgets **mensuels** par membre et par groupe, dans **Politique de l'espace**. Les quotas empêchent un pipeline qui boucle de dépenser sans limite. Pensez-y pour les relations de **boucle** et le **harnais** : réglez toujours un nombre de tours maximal.
 
 ## Évaluation
 
 - **Évaluer** (pipeline) : jeux de cas avec critères ; note chaque exécution, compare des versions.
+  La campagne tourne sur le serveur (ou dans l'application de bureau) : vous pouvez fermer la fenêtre, puis la rouvrir pour suivre l'avancement ou lire le résultat. Une seule campagne à la fois par pipeline ; ses exécutions comptent dans le budget de la personne qui l'a lancée. Dans l'application de bureau, quitter l'application l'arrête.
 - **Banc d'essai** (agent) : plusieurs **jeux d'entrées**, plusieurs modèles côte à côte, pour choisir le meilleur rapport qualité/prix.
 - **Historique des versions** : revenez à une version antérieure d'un pipeline.
 
 ## Observabilité (OpenTelemetry)
 
-Paramètres → *Observabilité* : Agentorium peut envoyer chaque exécution terminée à votre outil de supervision (Jaeger, Grafana Tempo, Honeycomb, Datadog, Langfuse…) au format **OTLP sur HTTP**.
+Connecteurs & Paramètres → Espace → **Télémétrie** (carte « Observabilité (OpenTelemetry) ») : Agentorium peut envoyer chaque exécution terminée à votre outil de supervision (Jaeger, Grafana Tempo, Honeycomb, Datadog, Langfuse…) au format **OTLP sur HTTP**.
 
 - **Une trace par exécution** ; un span par passage d'agent (ou de nœud) et un span par appel d'outil, avec durées et erreurs.
 - **Attributs** : nom et version du pipeline, modèle et fournisseur (`gen_ai.request.model`, `gen_ai.provider.name`), jetons (`gen_ai.usage.input_tokens`, `gen_ai.usage.output_tokens`) et coût (`agentorium.cost_usd`).
@@ -87,3 +88,61 @@ L'entrée **Validations** du menu rassemble tout ce qui attend votre réponse, t
 Chaque ligne indique l'agent, l'exécution, le pipeline et depuis quand la demande attend ; les plus anciennes sont en tête. La flèche ouvre l'exécution dans le suivi.
 
 Quand une demande arrive, le message à l'écran et la notification système (si la fenêtre n'est pas au premier plan) disent qui demande quoi et pour quelle exécution. Le bouton **Répondre** du message ouvre la boîte. Les notifications système se désactivent dans les paramètres.
+
+## Le détail d'une exécution
+
+Dans **Suivi des agents**, une exécution s'ouvre sur ces onglets :
+
+| Onglet | Contenu |
+|---|---|
+| **Suivi des agents** | chaque passage de chaque agent, avec son entrée, sa sortie, ses étapes |
+| **Frise** | le déroulé dans le temps |
+| **Cascade** | « Où part le temps », « Où part l'argent », une ligne par passage |
+| **Journal**, **Erreurs**, **Échanges** | les messages, ce qui a échoué, les échanges entre agents |
+| **Sorties** | ce qui est parti vers les modèles et ce qui a été masqué |
+| **Changements**, **Fichiers** | ce que l'exécution a modifié et produit |
+| **Résultat** | la réponse finale |
+
+**Dans la Cascade.** Dépliez une ligne pour voir le **détail des outils** : nombre d'appels, temps cumulé et moyen, coût, échecs. Les [sous-agents](sous-agents.md) sont décalés sous leur agent (« Dev · sous-agent 2 »). L'en-tête dit « Coût mesuré » ou « Coût (≈ estimé) » : le signe ≈ marque un passage dont les appels au modèle ne sont pas détaillés, ou un modèle sans tarif réglé.
+
+**Boutons.** Arrêter, **Reprendre**, **Relancer à l'identique**, **Réparer avec l'Assistant** (exécution en échec), **Relancer à partir d'ici** sur un passage, **Comparer** deux exécutions, **Imprimer le rapport**, **Exporter en Markdown**, **Rejouer sur le canevas**. Voir [Lancer un pipeline](lancer.md#arrêter-reprendre-relancer).
+
+**Sorties**, au-dessus de la liste des exécutions, ouvre le journal des envois de toute la plateforme : « Envois » et « Récapitulatif des masquages ». Voir [Sécurité et confidentialité](securite.md#voir-ce-qui-a-été-masqué).
+
+## Dire si une exécution a été utile
+
+Sur une exécution terminée, deux pouces : **utile** ou **pas utile**, avec un mot pour dire ce qui n'allait pas. Un
+seul avis par exécution, le dernier donné ; recliquer le retire. Le Dashboard a un bloc **Avis sur les exécutions** :
+le total, le décompte par pipeline (le moins bien noté d'abord) et les dernières exécutions jugées pas utiles, avec
+leur mot. C'est le signal qui manque aux chiffres : une exécution peut réussir et rendre une réponse à côté.
+
+## Être prévenu quand un pipeline se dégrade
+
+*Paramètres → Slack, Teams, webhook → Prévenir quand un pipeline échoue trop souvent.* Vous choisissez un seuil (par
+exemple 30 %) et sur combien des dernières exécutions terminées le calculer (par exemple 10). Un message part vers
+votre canal quand un pipeline passe le seuil, une seule fois tant qu'il n'est pas redescendu. Les exécutions arrêtées
+à la main ne comptent pas.
+
+## Les cartes du Dashboard
+
+Le bouton **Personnaliser** masque ou réordonne les blocs ; le choix est gardé sur le poste.
+
+| Carte | Ce qu'elle montre |
+|---|---|
+| **Coûts et activité** | coût ou jetons par jour, taux de réussite par pipeline, agents les plus chers, économies |
+| **Statistiques par agent** | passages, jetons, coût par agent |
+| **Optimiseur de pipeline** | des corrections proposées ; « Appliquer la correction », « Optimiser maintenant », « Analyser avec l'IA » (consomme des jetons). Il ne change jamais seul les droits ni les modèles |
+| **Efficacité des exécutions** | jetons, jetons « perdus en échecs et arrêts », relectures de fichiers, niveau par rapport à la médiane |
+| **Modèles, coûts et empreinte par agent** | coût, énergie et CO2 estimés ; « Intensité carbone de l'électricité », 380 g/kWh au départ |
+| **Décisions autonomes des agents** | ce que les agents ont décidé seuls en mode autonome |
+
+Les chiffres d'énergie et de CO2 sont des ordres de grandeur : voir [Conformité](conformite.md).
+
+## Évaluer un pipeline
+
+Dans le Studio, bouton **Évaluer** : un jeu de cas, un modèle juge, un **seuil de conformité** sur 10. Pour chaque cas, des « Termes attendus dans la sortie » et des « Critères pour le juge ». **Lancer l'évaluation** note chaque cas ; **Comparer à** met la campagne en regard d'une précédente.
+
+- Une **régression** est un cas qui perd au moins un point, ou qui échoue alors qu'il réussissait.
+- Les campagnes tournent côté serveur : fermer la fenêtre ne les arrête pas.
+- Un lien **Validation** dans le pipeline bloque l'évaluation, puisqu'il attend une personne.
+- Une [instance](instances.md) a son propre jeu d'essais.

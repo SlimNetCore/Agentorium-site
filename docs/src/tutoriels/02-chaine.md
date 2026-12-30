@@ -31,14 +31,14 @@ Les trois agents s'exécutent **simultanément** ; Synthèse reçoit les trois a
 ## C. Aiguillage par condition
 
 1. Un agent **Tri** répond par `URGENT` ou `NORMAL` à la première ligne.
-2. Reliez **Tri → Traitement rapide** avec la condition `contains:URGENT`, et **Tri → File standard** avec `contains:NORMAL`.
+2. Reliez **Tri → Traitement rapide** avec la condition « Si la sortie contient… » `URGENT`, et **Tri → File standard** avec « Si la sortie contient… » `NORMAL`.
 
 Seule la branche dont la condition est vraie s'exécute.
 
-## D. Traiter une liste avec *Map*
+## D. Traiter une liste avec *Pour chaque élément*
 
 1. **Extracteur** produit une liste (un élément par ligne) d'adresses, de tickets…
-2. Lien **Map** vers **Analyseur** : l'Analyseur s'exécute **une fois par élément**, en parallèle.
+2. Lien **Pour chaque élément** vers **Analyseur** : l'Analyseur s'exécute **une fois par élément**, en parallèle (50 éléments au plus).
 3. Lien vers **Rapport** : réunit tous les résultats.
 
 ## À retenir

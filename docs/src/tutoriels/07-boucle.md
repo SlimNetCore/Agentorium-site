@@ -15,7 +15,7 @@ Tu écris une fonction Python correspondant à la demande, avec ses tests pytest
 Si tu reçois le résultat d'une exécution de tests, corrige le code en conséquence et renvoie le code complet.
 ```
 
-**Testeur** (avec l'outil d'exécution de commandes de l'espace de travail activé) :
+**Testeur** (avec les outils de fichiers et l'outil de commandes `shell_run` ; le programme `pytest` doit figurer dans **Connecteurs & Paramètres → Agents → Programmes et Docker**) :
 
 ```text
 Tu reçois du code et ses tests. Écris-les dans l'espace de travail, lance pytest.
@@ -36,7 +36,7 @@ Dev  → code v2 (corrigé avec le retour)
 Test → TESTS OK        ← arrêt
 ```
 
-Si la limite de 5 est atteinte sans `TESTS OK`, le pipeline **continue avec le dernier code** (sans échec) ; ajoutez ensuite un agent qui signale le résultat incomplet, ou une *Approbation* humaine.
+Si la limite de 5 est atteinte sans `TESTS OK`, le pipeline **continue avec le dernier code** (sans échec) ; ajoutez ensuite un agent qui signale le résultat incomplet, ou une *Validation* humaine.
 
 ## Variante : boucle de rédaction
 

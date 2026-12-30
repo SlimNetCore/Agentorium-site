@@ -1,6 +1,9 @@
 // Éléments interactifs : agrandissement des captures, avancement des tutoriels, assistant « quel lien ? ».
 (function () {
   var KEY = 'agentorium-docs-v1';
+  // Le guide existe en français et en anglais : mêmes pages, mêmes noms de fichiers, sous /en/ pour l'anglais.
+  var EN = document.documentElement.lang === 'en';
+  function tr(fr, en) { return EN ? en : fr; }
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
 
@@ -35,7 +38,7 @@
     document.querySelectorAll('.ag-done').forEach(function (d) {
       var k = 'done-' + d.getAttribute('data-tuto');
       var b = document.createElement('button'); var t = document.createElement('span');
-      function draw() { b.className = s[k] ? 'ok' : ''; b.textContent = s[k] ? '✓ Tutoriel terminé' : 'Marquer ce tutoriel comme terminé'; t.textContent = s[k] ? 'Bravo, passez au suivant.' : 'Votre avancement est gardé dans ce navigateur.'; }
+      function draw() { b.className = s[k] ? 'ok' : ''; b.textContent = s[k] ? tr('✓ Tutoriel terminé', '✓ Tutorial completed') : tr('Marquer ce tutoriel comme terminé', 'Mark this tutorial as completed'); t.textContent = s[k] ? tr('Bravo, passez au suivant.', 'Well done, move on to the next one.') : tr('Votre avancement est gardé dans ce navigateur.', 'Your progress is kept in this browser.'); }
       b.addEventListener('click', function () { s = load(); s[k] = !s[k]; save(s); draw(); });
       draw(); d.appendChild(b); d.appendChild(t);
     });
@@ -47,17 +50,17 @@
     var n = 0;
     links.forEach(function (a) { if (s['done-' + a.getAttribute('data-tuto')]) { a.classList.add('fini'); n++; } });
     var bar = document.querySelector('.ag-progress span'); if (bar) bar.style.width = Math.round(100 * n / links.length) + '%';
-    var txt = document.querySelector('.ag-progress-text'); if (txt) txt.textContent = n + ' tutoriel(s) terminé(s) sur ' + links.length;
+    var txt = document.querySelector('.ag-progress-text'); if (txt) txt.textContent = EN ? n + ' of ' + links.length + ' tutorial(s) completed' : n + ' tutoriel(s) terminé(s) sur ' + links.length;
   }
 
   // Assistant « quel type de lien ? » : <div class="ag-chooser" data-kind="relation"></div>
-  var TREE = {
+  var TREE_FR = {
     q: 'Que voulez-vous obtenir entre les deux agents ?',
     o: [
       { t: 'B travaille après A, une seule fois', r: ['Délégation', 'Le lien par défaut : B reçoit le résultat de A et continue.'] },
       { t: 'Plusieurs agents travaillent en même temps', r: ['Parallèle', 'A confie la même entrée à B, C, D… qui travaillent simultanément ; leurs résultats sont réunis.'] },
-      { t: 'Traiter chaque élément d’une liste', r: ['Map', 'A produit une liste, B s’exécute une fois par élément, puis les résultats sont réunis.'] },
-      { t: 'Un humain doit valider avant la suite', r: ['Approbation', 'Une demande apparaît dans les Validations ; B ne démarre qu’après votre accord.'] },
+      { t: 'Traiter chaque élément d’une liste', r: ['Pour chaque élément', 'A produit une liste, B s’exécute une fois par élément, puis les résultats sont réunis.'] },
+      { t: 'Un humain doit valider avant la suite', r: ['Validation', 'Une demande apparaît dans les Validations ; B ne démarre qu’après votre accord.'] },
       { t: 'Reprendre un travail tant que ce n’est pas bon', q: 'Comment sait-on que c’est bon ?', o: [
         { t: 'C’est une question de qualité (style, justesse…)', r: ['Revue', 'B relit A ; tant que B ne répond pas APPROVED, A corrige. Dépasser la limite de tours fait échouer l’étape.'] },
         { t: 'C’est un fait vérifiable (tests, JSON valide…)', r: ['Boucle jusqu’à condition', 'B vérifie ; A recommence tant que la réponse de B ne contient pas le mot d’arrêt (ex. TESTS OK).'] } ] },
@@ -65,6 +68,21 @@
       { t: 'Suivre une branche seulement dans certains cas', r: ['Délégation avec condition', 'Ajoutez sur le lien une condition contains:MOT ou not_contains:MOT : la branche n’est suivie que si la sortie de A la satisfait.'] }
     ]
   };
+  var TREE_EN = {
+    q: 'What do you want between the two agents?',
+    o: [
+      { t: 'B works after A, once', r: ['Delegation', 'The default link: B receives A’s result and carries on.'] },
+      { t: 'Several agents work at the same time', r: ['Parallel', 'A gives the same input to B, C, D… which work simultaneously; their results are gathered.'] },
+      { t: 'Process each item of a list', r: ['For each item', 'A produces a list, B runs once per item, then the results are gathered.'] },
+      { t: 'A person must approve before the rest', r: ['Approval', 'A request appears in Approvals; B starts only after your agreement.'] },
+      { t: 'Redo a piece of work until it is good', q: 'How do you know it is good?', o: [
+        { t: 'It is a matter of quality (style, accuracy…)', r: ['Review', 'B reviews A; as long as B does not answer APPROVED, A corrects. Going past the turn limit makes the step fail.'] },
+        { t: 'It is a checkable fact (tests, valid JSON…)', r: ['Loop until a condition', 'B checks; A starts again as long as B’s answer does not contain the stop word (e.g. TESTS OK).'] } ] },
+      { t: 'Two agents must discuss, negotiate or co-write', r: ['Dialogue', 'A and B write to each other in turn until the stop word or the turn limit; the result is the whole conversation.'] },
+      { t: 'Follow a branch only in some cases', r: ['Delegation with a condition', 'Add a condition contains:WORD or not_contains:WORD on the link: the branch is followed only if A’s output satisfies it.'] }
+    ]
+  };
+  var TREE = EN ? TREE_EN : TREE_FR;
   function chooser() {
     document.querySelectorAll('.ag-chooser[data-kind="relation"]').forEach(function (box) {
       function ask(node) {
@@ -78,7 +96,7 @@
         });
       }
       function result(opt) {
-        box.innerHTML = '<div class="res">Utilisez un lien de type <b></b>.<br><span></span></div><p><button>Recommencer</button></p>';
+        box.innerHTML = EN ? '<div class="res">Use a link of type <b></b>.<br><span></span></div><p><button>Start again</button></p>' : '<div class="res">Utilisez un lien de type <b></b>.<br><span></span></div><p><button>Recommencer</button></p>';
         box.querySelector('b').textContent = opt.r[0]; box.querySelector('span').textContent = opt.r[1];
         box.querySelector('button').addEventListener('click', function () { ask(TREE); });
       }
@@ -86,6 +104,20 @@
     });
   }
 
-  function init() { lightbox(); checks(); done(); parcours(); chooser(); }
+  // Lien vers la même page dans l'autre langue, dans la barre du haut.
+  function language() {
+    var bar = document.querySelector('.right-buttons'); if (!bar) return;
+    var page = location.pathname.split('/').pop() || 'index.html';
+    var inTuto = /\/tutoriels\/[^/]*$/.test(location.pathname);
+    var up = inTuto ? '../' : '';
+    var a = document.createElement('a');
+    a.className = 'ag-lang'; a.textContent = EN ? 'Français' : 'English';
+    a.lang = EN ? 'fr' : 'en'; a.hreflang = a.lang;
+    a.title = EN ? 'Lire cette page en français' : 'Read this page in English';
+    a.href = (EN ? up + '../' : up + 'en/') + (inTuto ? 'tutoriels/' : '') + page + location.hash;
+    bar.insertBefore(a, bar.firstChild);
+  }
+
+  function init() { lightbox(); checks(); done(); parcours(); chooser(); language(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

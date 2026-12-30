@@ -10,7 +10,7 @@
                        ┌────────────── Parallèle ──────────────┐
  Ticket ─► Product  ─►│ Architecte   Sécurité   Expérience UX │─► Planificateur
            Owner      └───────────────────────────────────────┘        │
-                                                                       ▼ Map (1 tâche / sous-tâche)
+                                                                       ▼ Pour chaque élément       
                                                                  ┌───────────┐
                                                                  │ Développeur│◄── Boucle « TESTS OK » ──► Testeur
                                                                  └─────┬─────┘
@@ -18,7 +18,7 @@
                                                   Relecteur ◄── Revue (APPROVED, 3 tours) ── Développeur senior
                                                                        │
                                                                        ▼
-                                                       Documentaliste ─► Approbation humaine ─► Livraison
+                                                       Documentaliste ─► Validation humaine ─► Livraison 
 ```
 
 ## Les agents
@@ -40,13 +40,13 @@
 |---|---|---|
 | Product Owner → Architecte, Sécurité, UX | **Parallèle** | — |
 | (les trois) → Planificateur | Délégation | — |
-| Planificateur → Développeur | **Map** | une exécution par sous-tâche |
+| Planificateur → Développeur | **Pour chaque élément** | une exécution par sous-tâche |
 | Développeur ↔ Testeur | **Boucle jusqu'à condition** | max 5, arrêt `TESTS OK` |
 | Développeur → Développeur senior | Délégation | réunit les résultats |
 | Développeur senior → Relecteur | **Revue** | max 3 |
 | Architecte ↔ Sécurité | **Dialogue** (optionnel) | max 4, arrêt `ACCORD` : concilient avant le planning |
 | Relecteur → Documentaliste | Délégation | — |
-| Documentaliste → Livraison | **Approbation** | validation humaine avant publication |
+| Documentaliste → Livraison | **Validation** | validation humaine avant publication |
 
 ## Ce qui rend l'équipe efficace
 
@@ -55,7 +55,7 @@
 | **Connexions** ([3](03-connexions.md)) | Le Développeur a le *dossier du projet* (modifiable) ; l'Architecte le *dépôt en lecture seule* ; le Testeur seul peut lancer des commandes |
 | **Mémoire** ([4](04-memoire.md)) | Mémoire partagée : « la branche principale est protégée, tout passe par une MR », « les tests d'intégration exigent Docker » |
 | **Skills** ([5](05-skills.md)) | Développeur : `conventions_code` + `ecriture_tests` ; Relecteur : `revue_securite` + `checklist_relecture` ; Documentaliste : `style_maison` |
-| **Approbation** | Personne ne publie sans un feu vert humain |
+| **Validation** | Personne ne publie sans un feu vert humain |
 
 <div class="ag-fig">
 
@@ -73,13 +73,13 @@
 ## Avant de lancer
 
 1. Activez l'**espace de travail** (dossier du projet) et l'outil de commande pour **Testeur** uniquement.
-2. Fixez un **budget** : une exécution complète appelle beaucoup de modèles (parallèle × map × boucles).
-3. Cliquez **Analyser** : estimation des jetons et conseils (modèles plus petits pour Documentaliste et Testeur, MCP inutiles).
+2. Fixez un **budget** dans la fenêtre **Mode** du pipeline : une exécution complète appelle beaucoup de modèles (parallèle × liste × boucles).
+3. Cliquez **Conseils** : estimation des jetons et pistes d'économie (modèles plus petits pour Documentaliste et Testeur, serveurs MCP inutiles).
 4. Lancez d'abord sur un **ticket simple** pour valider la chaîne.
 
-## L'approbation humaine, pas à pas
+## La validation humaine, pas à pas
 
-Quand l'exécution atteint le lien **Approbation**, elle se **met en pause** et une demande apparaît dans **Validations** (pastille orange dans le menu) et dans le Dashboard.
+Quand l'exécution atteint le lien **Validation**, elle se **met en pause** et une demande apparaît dans **Validations** (pastille dans le menu) et sur le canevas.
 
 <div class="ag-fig">
 
@@ -89,7 +89,7 @@ Quand l'exécution atteint le lien **Approbation**, elle se **met en pause** et 
 </div>
 
 - **Approuver** laisse la suite démarrer ; vous pouvez d'abord modifier le résumé.
-- **Refuser** arrête la branche, avec la raison que vous donnez.
+- **Rejeter et faire corriger** renvoie l'agent au travail avec vos remarques, puis redemande.
 - Pour limiter les risques, réglez aussi les **Garde-fous** du pipeline : outils interdits, accords obligatoires, masquage des secrets, journal d'audit.
 
 <div class="ag-fig">
@@ -102,8 +102,8 @@ Quand l'exécution atteint le lien **Approbation**, elle se **met en pause** et 
 ## Pendant et après
 
 - Suivez le canevas : les chronomètres montrent où le temps passe (souvent la boucle Développeur ↔ Testeur).
-- À l'**Approbation**, relisez le résumé, modifiez-le si besoin, validez.
-- Dans le **Dashboard**, comparez coût et durée avec les précédentes exécutions ; utilisez **Évaluer** avec 5–10 tickets types pour mesurer l'effet d'un changement de modèle.
+- À la **Validation**, relisez le résumé, modifiez-le si besoin, validez.
+- Dans **Suivi des agents**, l'onglet **Cascade** montre où partent le temps et l'argent ; **Comparer** met deux exécutions côte à côte ; utilisez **Évaluer** avec 5–10 tickets types pour mesurer l'effet d'un changement de modèle.
 - Satisfait ? **Exportez le paquet** pour le partager ou le sauvegarder.
 
 ## Variantes
@@ -116,10 +116,10 @@ Quand l'exécution atteint le lien **Approbation**, elle se **met en pause** et 
 
 #### Exercice
 
-<label><input type="checkbox" data-ag="t10-a"> Construisez la version **réduite** : Product Owner → Développeur ↔ Testeur (boucle) → Relecteur (revue) → Approbation.</label>
+<label><input type="checkbox" data-ag="t10-a"> Construisez la version **réduite** : Product Owner → Développeur ↔ Testeur (boucle) → Relecteur (revue) → Validation.</label>
 <label><input type="checkbox" data-ag="t10-b"> Ajoutez une mémoire partagée de trois règles de votre projet, puis un skill pour le Relecteur.</label>
 <label><input type="checkbox" data-ag="t10-c"> Lancez sur un ticket simple, approuvez à la validation, puis comparez coût et durée dans le <strong>Dashboard</strong>.</label>
-<label><input type="checkbox" data-ag="t10-d"> Cliquez <strong>Analyser</strong> et appliquez une économie proposée (modèle plus petit pour le Testeur).</label>
+<label><input type="checkbox" data-ag="t10-d"> Cliquez <strong>Conseils</strong> et appliquez une économie proposée (modèle plus petit pour le Testeur).</label>
 
 <details><summary>Mon équipe boucle trop longtemps</summary>
 
@@ -129,4 +129,4 @@ Réduisez la limite de tours des liens de boucle (3 à 5), fixez un **budget** s
 
 <div class="ag-done" data-tuto="t10"></div>
 
-Bravo, vous maîtrisez l'essentiel. Pour aller plus loin : [Exemples prêts à l'emploi](../exemples.md), [Le mode harnais autonome](../harness.md), [L'espace d'équipe](../equipe.md).
+Bravo, vous maîtrisez l'essentiel. Suite : [11. Un pipeline, plusieurs instances](11-instances.md). Pour aller plus loin : [Exemples prêts à l'emploi](../exemples.md), [Le mode harnais autonome](../harness.md), [L'espace d'équipe](../equipe.md).

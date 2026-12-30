@@ -38,6 +38,8 @@ L'Assistant répond aussi comme un assistant de développement :
 - Soyez **précis sur les liens** (qui relit qui, quand s'arrêter) : c'est ce qui fait la qualité de la structure.
 - Pour un travail ouvert, demandez un pipeline en **mode harnais**.
 - Vérifiez toujours le résultat dans le Studio avant un lancement coûteux.
+- Vous pouvez **joindre des fichiers** (trombone, ou glisser-déposer) : un cahier des charges, une capture d'écran.
+- L'Assistant sait aussi **lancer** un pipeline et **réparer** une exécution en échec ; il demande toujours votre accord avant de lancer.
 
 <div class="ag-box exo">
 

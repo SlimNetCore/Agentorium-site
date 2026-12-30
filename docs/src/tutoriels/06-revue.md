@@ -15,7 +15,7 @@ Quand tu reçois des remarques d'un relecteur, tu les appliques toutes et tu ren
 
 ```text
 Tu relis l'article : exactitude, clarté, structure, orthographe.
-Si l'article est prêt à publier, réponds exactement : APPROVED
+Si l'article est prêt à publier, commence ta réponse par : APPROVED
 Sinon, liste précisément les corrections à faire (numérotées).
 ```
 
@@ -25,7 +25,7 @@ Tirez **Rédacteur → Relecteur**, puis dans l'inspecteur choisissez le type **
 
 ## Exécution
 
-Lancez avec « Les avantages du télétravail ». Dans le suivi, vous voyez des tours successifs : version 1 → remarques → version 2 → … → `APPROVED`. La sortie du pipeline est la **dernière version approuvée**.
+Lancez avec « Les avantages du télétravail ». Sur le canevas, l'agent qui travaille s'allume à chaque tour. Dans le suivi, vous voyez des tours successifs : version 1 → remarques → version 2 → … → `APPROVED`. La sortie du pipeline est la **dernière version approuvée**.
 
 ## Points d'attention
 

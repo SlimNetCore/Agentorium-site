@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agentorium — AI agent teams, designed and steered</title>
+<meta name="description" content="Agentorium: visually design teams of AI agents, connect them, follow every run live and keep proof of what they did. Desktop app and team workspace.">
+<meta name="theme-color" content="#111111">
+<meta property="og:title" content="Agentorium — AI agent teams, designed and steered"><meta property="og:description" content="Agentorium: visually design teams of AI agents, connect them, follow every run live. Desktop app and team workspace."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="fr" href="../index.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<script>try{var t=localStorage.getItem('ag-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Agentorium, home"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#2B2D6E"/><path d="M28 98V56a32 32 0 0 1 64 0v42" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M60 54 45 82h30Z" fill="none" stroke="#F2B544" stroke-width="4"/><g fill="#F2B544"><circle cx="60" cy="54" r="8"/><circle cx="45" cy="82" r="8"/><circle cx="75" cy="82" r="8"/></g></svg>Agentorium</a>
+  <nav class="nav" id="nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="fonctionnalites.html">Features</a><a href="equipe.html">Team mode</a><a href="securite.html">Security</a><a href="../docs/en/">Documentation</a><a href="../contact.html">Contact</a><a href="../index.html" lang="fr" hreflang="fr">Français</a></nav>
+  <a class="btn primary sm hdr-cta" href="../contact.html?sujet=demo">Request a demo</a>
+  <button class="icon-btn" id="theme-btn" type="button" aria-label="Change theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div></header>
+<main id="main">
+
+<section class="hero"><div class="wrap">
+ <div class="hero-grid">
+  <div>
+   <span class="eyebrow">Platform for AI agent pipelines</span>
+   <h1>Orchestrate teams of agents. Not prompts.</h1>
+   <p class="lead">Draw your agents on a canvas, connect them with delegation, review, loop or human approval, choose a model for each one, then follow every run live.</p>
+   <div class="cta"><a class="btn primary" href="../contact.html?sujet=demo">Request a demo</a><a class="btn" href="fonctionnalites.html">Explore the features</a></div>
+   <div class="badges"><span class="badge">Windows · Linux · macOS</span><span class="badge">OpenAI · Anthropic · Gemini · Ollama</span><span class="badge">French · English · Arabic</span><span class="badge">Rust + Tauri</span></div>
+  </div>
+  <div><svg class="graph" viewBox="0 0 580 400" role="img" aria-label="Pipeline diagram: Alice delegates to Dev Rust and, in parallel, to QA; Dev Rust is reviewed by Reviewer; QA waits for human approval.">
+<path class="edge c-blue" d="M160 200 C 200 200, 190 100, 230 100"/>
+<path class="edge c-violet" d="M160 200 C 200 200, 190 300, 230 300"/>
+<path class="edge c-amber" d="M380 100 L430 100"/>
+<path class="edge c-rose" d="M380 300 L430 300"/>
+<g class="pill c-blue"><rect x="150" y="136" width="76" height="22" rx="11"/><text x="188" y="151" text-anchor="middle">delegation</text></g>
+<g class="pill c-violet"><rect x="150" y="242" width="76" height="22" rx="11"/><text x="188" y="257" text-anchor="middle">parallel</text></g>
+<g class="pill c-amber"><rect x="379" y="68" width="52" height="22" rx="11"/><text x="405" y="83" text-anchor="middle">review</text></g>
+<g class="node"><rect x="10" y="160" width="150" height="80" rx="14"/><text x="26" y="193">Alice</text><text class="sub" x="26" y="212">Product Owner</text><text class="sub" x="26" y="229" style="fill:var(--blue)">claude-sonnet</text></g>
+<g class="node"><rect x="230" y="60" width="150" height="80" rx="14"/><text x="246" y="93">Dev Rust</text><text class="sub" x="246" y="112">Developer</text><text class="sub" x="246" y="129" style="fill:var(--orange)">ollama · qwen2.5</text></g>
+<g class="node"><rect x="230" y="260" width="150" height="80" rx="14"/><text x="246" y="293">QA</text><text class="sub" x="246" y="312">QA engineer</text><text class="sub" x="246" y="329" style="fill:var(--orange)">ollama · qwen2.5</text></g>
+<g class="node"><rect x="430" y="60" width="140" height="80" rx="14"/><text x="446" y="93">Reviewer</text><text class="sub" x="446" y="112">Security</text><circle class="pulse" cx="550" cy="80" r="5" fill="var(--teal)"/></g>
+<g class="node"><rect x="430" y="260" width="140" height="80" rx="14" style="stroke:var(--rose)"/><text x="446" y="293">Human</text><text class="sub" x="446" y="312">Approval</text><circle class="pulse" cx="550" cy="280" r="5" fill="var(--amber)"/></g>
+</svg></div>
+ </div>
+ <div class="hero-shot"><figure class="shot reveal" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="../img/studio-light.webp" alt="The Agentorium Studio: a pipeline of four agents connected by delegation, parallel and review relations." width="1800" height="1125" loading="lazy"><img class="theme-dark" src="../img/studio-dark.webp" alt="The Agentorium Studio: a pipeline of four agents connected by delegation, parallel and review relations." width="1800" height="1125" loading="lazy"></figure></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <div class="stats">
+  <div class="stat reveal"><b>7</b><span>types of relations between agents</span></div>
+  <div class="stat reveal"><b>8</b><span>model providers, including local models with Ollama</span></div>
+  <div class="stat reveal"><b>3</b><span>systems: Windows, Linux, macOS</span></div>
+  <div class="stat reveal"><b>0</b><span>API keys written to the database or to an export</span></div>
+ </div>
+</div></section>
+
+<section id="particularites"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">What sets it apart</span><h2>What sets Agentorium apart.</h2><p>A model proposes; the program checks, decides by your rules and keeps the trace.</p></div>
+ <div class="grid g3">
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div><h3>The program checks, not the model</h3><p>A figure with no source is flagged, a promised file is verified, every run leaves a sealed record. It does not stop a model from being wrong: it helps you see it.</p><p><a href="fonctionnalites.html#confiance">Trust →</a></p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><h3>Rules that decide without a model</h3><p>Your business rules, published after tests, are applied by an engine on your machine. Not enough information: “to be reviewed”.</p><p><a href="fonctionnalites.html#metier">The Business menu →</a></p></div>
+  <div class="card c-violet reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v5h5"/><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="m9 15 2 2 4-4"/></svg></div><h3>Write to your applications without duplicates</h3><p>A step marked “writes” writes the same key only once, can ask for approval first, or run dry and send nothing.</p><p><a href="fonctionnalites.html#ecritures">Controlled writes →</a></p></div>
+  <div class="card c-rose reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Your data is filtered before it leaves</h3><p>Secrets masked before anything goes to a model, personal data as an option, and a log of what left. Detection follows patterns: a help, not a guarantee.</p><p><a href="securite.html">Security →</a></p></div>
+  <div class="card c-amber reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>An application you can hand over</h3><p>A pipeline exports as a folder that runs without Agentorium: a page, an API, its business rules, keys entered by whoever receives it.</p><p><a href="../docs/en/application-pipeline.html">Exporting an application →</a></p></div>
+  <div class="card c-orange reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Down to a small local model</h3><p>With Ollama, models run on your machine, and the Assistant sends them a shorter request, sized for their small context.</p><p><a href="../docs/en/assistant.html">The Assistant →</a></p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">How it works</span><h2>From idea to result, in three moves.</h2><p>No orchestration code to write: you describe the team, Agentorium puts it to work and keeps a trace of everything.</p></div>
+ <div class="steps">
+  <div class="step reveal"><h3>Describe the team</h3><p>Place agents on the canvas, or ask the assistant to create them for you. Each agent has a role, a model, tools and skills.</p></div>
+  <div class="step reveal"><h3>Connect and frame</h3><p>Draw links: delegation, parallel, review, loop, human approval. Set the budget, the guardrails and the automatic triggers.</p></div>
+  <div class="step reveal"><h3>Run and follow</h3><p>Every run is traced live: who does what, what it costs, where a human has to decide. You can replay it and improve it.</p></div>
+ </div>
+ <div style="margin-top:36px"><div class="diagram-wrap reveal"><svg class="diagram" viewBox="0 0 900 220" role="img" aria-label="Life of a run: an input is handled by the agent team, goes through human validation if needed, then produces a result with its trace and costs."><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="var(--muted-fg)"/></marker></defs><rect class="box" x="10" y="70" width="150" height="80" rx="12"/><text class="t" x="85.0" y="108.0" text-anchor="middle">Your request</text><text class="s" x="85.0" y="127.0" text-anchor="middle">Input to process</text><path class="arrow" d="M160 110 L205 110"/><rect class="box" x="205" y="50" width="230" height="120" rx="12" style="stroke:var(--blue)"/><text class="t" x="320.0" y="108.0" text-anchor="middle">Agent team</text><text class="s" x="320.0" y="127.0" text-anchor="middle">delegation · review · loop</text><path class="arrow" d="M435 110 L480 110"/><rect class="box" x="480" y="70" width="160" height="80" rx="12" style="stroke:var(--rose)"/><text class="t" x="560.0" y="108.0" text-anchor="middle">Human validation</text><text class="s" x="560.0" y="127.0" text-anchor="middle">if a guardrail requires it</text><path class="arrow" d="M640 110 L685 110"/><rect class="box" x="685" y="70" width="205" height="80" rx="12" style="stroke:var(--teal)"/><text class="t" x="787.5" y="108.0" text-anchor="middle">Result</text><text class="s" x="787.5" y="127.0" text-anchor="middle">delivered with its trace</text><path class="ln cv" d="M320 170 C320 205, 790 205, 790 150" stroke-dasharray="5 5"/><text class="s" x="555" y="208" text-anchor="middle">Live monitoring: timeline, log, costs and tokens of each step</text></svg></div></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">From drawing to running</span><h2>Everything to make several agents work together.</h2><p>A single tool to design, launch, monitor and improve your agent teams.</p></div>
+ <div class="grid g3">
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v6"/><circle cx="6" cy="3" r="1.5"/><circle cx="18" cy="21" r="1.5"/></svg></div><h3>Visual Studio</h3><p>A canvas to place agents, draw links, and set models, skills and guardrails. Automatic column layout, undo/redo, mini-map.</p></div>
+  <div class="card c-violet reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4V2m0 14v-2M8 9h2m10 0h2M17.8 6.2 19 5M12.2 11.8 11 13M17.8 11.8 19 13M3 21l9-9"/></svg></div><h3>An assistant that builds</h3><p>Describe the team in a chat: the assistant creates the agents, skills and links, then shows the pipeline in the Studio.</p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Live monitoring</h3><p>Timeline, waterfall, log, exchanges between agents, costs and tokens. Every run is traced and can be replayed.</p></div>
+  <div class="card c-orange reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5a3 3 0 1 0-5.9 1A4 4 0 0 0 4 12a4 4 0 0 0 2.5 3.7A3.5 3.5 0 0 0 12 18zm0 0a3 3 0 1 1 5.9 1A4 4 0 0 1 20 12a4 4 0 0 1-2.5 3.7A3.5 3.5 0 0 1 12 18zm0 0v4"/></svg></div><h3>Memory and skills</h3><p>Agents share one memory per pipeline and learn skills that you approve. A public catalog (Anthropic's official skills, the skills.sh directory) adds to your own.</p></div>
+  <div class="card c-amber reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V22h16v-5"/></svg></div><h3>Knowledge (RAG)</h3><p>Index your folders, GitHub repositories or Confluence pages. Answers cite their sources.</p></div>
+  <div class="card c-rose reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Guardrails</h3><p>Forbidden tools, required approvals, masking of secrets and personal data, audit log. Set for the whole platform, per pipeline or per instance.</p></div>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <div class="split">
+  <div class="txt"><span class="eyebrow">Relations</span><h2>Seven ways to make your agents collaborate.</h2><p>Each link has a meaning and a color. Delegate, run in parallel, request a review, loop until a condition, have two agents talk to each other or require a human's approval.</p><p><a href="fonctionnalites.html#relations">See the relations →</a></p></div>
+  <figure class="shot reveal" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="../img/suivi-light.webp" alt="Monitoring a run: a question asked by an agent and a pending human approval." width="1800" height="1125" loading="lazy"><img class="theme-dark" src="../img/suivi-dark.webp" alt="Monitoring a run: a question asked by an agent and a pending human approval." width="1800" height="1125" loading="lazy"></figure>
+ </div>
+ <div class="split rev">
+  <div class="txt"><span class="eyebrow">Control</span><h2>You stay in charge of costs and quality.</h2><p>The dashboard shows cost per day, success rate per pipeline, the most expensive agents and what the prompt cache saved.</p><ul class="checks"><li>Budget and quotas</li><li>Evaluation and test benches per agent</li><li>OpenTelemetry export</li></ul></div>
+  <figure class="shot reveal" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="../img/dashboard-light.webp" alt="The dashboard: active pipelines, recent tasks, cost per day and the most expensive agents." width="1800" height="1125" loading="lazy"><img class="theme-dark" src="../img/dashboard-dark.webp" alt="The dashboard: active pipelines, recent tasks, cost per day and the most expensive agents." width="1800" height="1125" loading="lazy"></figure>
+ </div>
+ <div class="split" id="optimiseur">
+  <div class="txt"><span class="eyebrow">Optimizer</span><h2>Pipelines that get fixed from one run to the next.</h2><p>After each run, Agentorium rereads the trace and spots what made agents waste turns: a refused command, a malformed tool call, a timeout, a file read over and over. For each cause, a fix that is ready to apply.</p><ul class="checks"><li>One "Apply fix" button, another one to undo</li><li>The effect is measured on the next run: before, after</li><li>Granting an additional permission remains an administrator's decision</li></ul><p><a href="fonctionnalites.html#optimiseur">See how it works →</a></p></div>
+  <figure class="shot reveal" style="margin:0" aria-label="Optimizer preview: proposed fixes and verified fixes"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="fix-demo">
+ <div class="fix-head"><b>Pipeline optimizer</b><span>3 proposed fixes</span></div>
+ <div class="fix"><div><b>The same file read over and over</b><p>The specification was read 92 times: each read is a turn that sends the whole history again.</p></div><span class="fix-btn">Apply fix</span></div>
+ <div class="fix"><div><b>Deletions through a refused command</b><p>8 attempts with <code>Remove-Item</code>, all refused. Proposed rule: use the delete tool.</p></div><span class="fix-btn">Apply fix</span></div>
+ <div class="fix warn"><div><b>Program <code>where.exe</code> refused</b><p>4 calls refused. Widens the agents' permissions: administrators only.</p></div><span class="fix-btn ghost">Allow</span></div>
+ <div class="fix done"><div><b>Chained commands refused</b><p class="ok">Verified on the next run: 5 before, 0 since.</p></div><span class="fix-btn ghost">Undo</span></div>
+</div></figure>
+ </div>
+ <div class="split rev" id="confiance">
+  <div class="txt"><span class="eyebrow">Trust</span><h2>What your agents did, proven by the program.</h2><p>A model can write "done" without having delivered anything, or quote a figure from memory. Agentorium checks for itself, without asking a model's opinion, and keeps a record.</p><ul class="checks"><li>Delivery contract: the expected file exists, has the right size and was written during the run</li><li>Proven figures: every figure in an answer is found in a tool result, or sent back to the agent</li><li>Sealed proof record: who launched it, which models, which tools, what left the machine</li></ul><p><a href="fonctionnalites.html#confiance">See what is proven →</a></p></div>
+  <figure class="shot reveal" style="margin:0" aria-label="Preview of the checks on a finished run: delivery contract, figures, proof record"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="fix-demo">
+ <div class="fix-head"><b>Run finished</b><span>checked by the program</span></div>
+ <div class="fix done"><div><b>Delivery contract</b><p class="ok">Met: <code>rapports/synthese.md</code>, written during the run, 14 lines.</p></div><span class="fix-btn ghost">Contract</span></div>
+ <div class="fix warn"><div><b>Figures</b><p>12 proven by a tool result, 1 without a source: sent back to the agent.</p></div><span class="fix-btn ghost">Figures</span></div>
+ <div class="fix done"><div><b>Proof record</b><p class="ok">Sealed and signed. No content is kept in it.</p></div><span class="fix-btn ghost">Proof</span></div>
+</div></figure>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">From prototype to operations</span><h2>What it takes to use it every day.</h2><p class="muted">A pipeline that works once is not enough: it has to serve several projects, handle the load, respect your data and leave the workshop.</p></div>
+ <div class="grid g2">
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="8" y="14" width="8" height="7" rx="1.5"/></svg></div><h3>Instances</h3><p>One pipeline for several clients, repositories or environments. Each instance has its own folder, memory, settings and trigger; an improvement to the pipeline benefits all of them.</p></div>
+  <div class="card c-violet reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="12" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v9M12 11H5v5.5M12 11h7v5.5"/></svg></div><h3>Sub-agents</h3><p>An agent hands the independent parts of a long task to copies of itself, which work at the same time. Set agent by agent, with limits on number and cost.</p></div>
+  <div class="card c-rose reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Confidential data</h3><p>Attached files and exchanges go through the same guardrails: masking or blocking before anything is sent to the model, and an "Outputs" tab that shows what actually left.</p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>Standalone app</h3><p>A pipeline exports to a folder that runs without Agentorium: a page to launch and follow runs, an API, keys entered by whoever receives it.</p></div>
+  <div class="card c-amber reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg></div><h3>Register of uses</h3><p>For the EU AI Act: for each pipeline, a questionnaire filled in by a person, an indicative risk level given by written rules, and a file to download.</p></div>
+  <div class="card c-orange reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div><h3>Tables: test data and prediction</h3><p>A fictitious table that keeps the shape of a real one, without any of its rows. And a model that answers yes or no, with its proof and reasons, computed on your computer.</p></div>
+ </div>
+ <p style="margin-top:1.5rem"><a href="../docs/en/parcours.html">Eighteen tutorials to get to grips with everything →</a> · <a href="../docs/en/nouveautes.html">What's new →</a></p>
+</div></section>
+<section class="band"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">Alone or together</span><h2>From the desktop app to the team workspace.</h2></div>
+ <div class="grid g2">
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></div><h3>Desktop app</h3><p>Your data stays on your machine. Keys go into the system keychain. Ideal for exploring and working on your own.</p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 21a7 7 0 0 1 14 0M16 4.5a3.5 3.5 0 0 1 0 7M22 21a7 7 0 0 0-4-6.3"/></svg></div><h3>Team workspace</h3><p>A shared server: accounts, roles, real-time Studio, comments, activity feed, invitations, budgets. Everyone with their own subscription.</p></div>
+ </div>
+ <p style="margin-top:1.5rem"><a href="equipe.html">Learn more about team mode →</a></p>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">A tour of the product</span><h2>See what you will work with every day.</h2><p>Real screenshots of the application, on demonstration data, in its French interface.</p></div>
+<div class="gallery"><figure class="shot reveal"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../img/shots/studio-modeles.webp" alt="Ready-made pipelines: Agentorium screenshot." width="1600" height="900" loading="lazy"><figcaption><b>Ready-made pipelines</b>Illustrated book, from ticket to merge request, cross code review: each template creates its agents, their allowed tools and their links. Everything can then be changed in the Studio.</figcaption></figure><figure class="shot reveal"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../img/shots/studio-lancer.webp" alt="Starting a run: Agentorium screenshot." width="1600" height="900" loading="lazy"><figcaption><b>Starting a run</b>A title, the input to process and, if you wish, step-by-step mode to approve each step before the next.</figcaption></figure><figure class="shot reveal"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../img/shots/validations.webp" alt="Human validations: Agentorium screenshot." width="1600" height="900" loading="lazy"><figcaption><b>Human validations</b>Approval before a sensitive action, validation of an agent's output, a question from an agent, a learned skill to approve: it all lands in one inbox.</figcaption></figure><figure class="shot reveal"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../img/shots/skill-editeur.webp" alt="Skill editor: Agentorium screenshot." width="1600" height="900" loading="lazy"><figcaption><b>Skill editor</b>List of skills, editor with ready-to-insert sections, checks, the agents that use it and an exact preview of what the agent reads.</figcaption></figure></div>
+ <p style="margin-top:2rem"><a href="fonctionnalites.html#en-images">See all screenshots →</a></p>
+</div></section>
+<section class="cta-band band"><div class="wrap"><h2>Ready to build your first team?</h2><p class="muted">We show you the Studio, monitoring and team mode on your own use cases, in 30 minutes.</p><div class="cta"><a class="btn primary" href="../contact.html?sujet=demo">Request a demo</a><a class="btn" href="../docs/en/">Read the guide</a></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div><strong style="color:var(--fg)">Agentorium</strong><br>Teams of AI agents, designed, steered, monitored.<br>© 2026 BOURAHLA Slimane. All rights reserved.</div>
+  <nav aria-label="Footer"><a href="index.html">Home</a><a href="fonctionnalites.html">Features</a><a href="equipe.html">Team mode</a><a href="securite.html">Security</a><a href="../docs/en/">Documentation</a><a href="../contact.html">Contact</a></nav>
+</div></footer>
+<script src="../js/site.js" defer></script>
+</body>
+</html>

@@ -24,6 +24,8 @@ Un **skill** est une fiche de savoir-faire (« comment rédiger un compte rendu 
      ```
 3. **Enregistrer**.
 
+Le nom et la description forment l'**en-tête** du skill, obligatoire : l'éditeur le range en tête du fichier et propose de l'ajouter s'il manque.
+
 <div class="ag-fig">
 
 ![L'éditeur de skill](../images/skill-editeur.png)
@@ -35,7 +37,7 @@ L'éditeur vous aide : il signale une description floue, un titre manquant ou un
 
 ## Étape 2 : attacher plusieurs skills à un agent
 
-Dans la fiche de l'agent, section **Compétences (skills)**, choisissez un ou plusieurs skills. L'agent les reçoit **tous**, et n'applique chacun que quand la situation s'y prête.
+Dans la fiche de l'agent, section **Compétences (skills)**, choisissez un ou plusieurs skills. L'agent les reçoit **tous**, et n'applique chacun que quand la situation s'y prête. Tant qu'ils tiennent en 16 000 caractères au total, ils sont écrits en entier dans sa consigne ; au-delà, il n'en reçoit que le nom et la description, et lit le reste au besoin.
 
 Exemple : l'agent **Rédacteur client** porte trois skills.
 
@@ -53,7 +55,7 @@ Attachez `style_maison` aussi à l'agent **Community manager** : les deux écriv
 
 ## Skills « appris »
 
-Après des exécutions réussies, la plateforme peut **proposer** un skill de sa propre initiative (par exemple une méthode qui a bien marché pour corriger une erreur récurrente). Il reste **en attente** : vous l'approuvez ou le rejetez depuis le **Dashboard**, les **Validations** ou l'onglet *Skills* (filtre *Appris*).
+Après des exécutions réussies, la plateforme peut **proposer** un skill de sa propre initiative (par exemple une méthode qui a bien marché pour corriger une erreur récurrente). Il reste **en attente** : vous l'approuvez ou le rejetez depuis les **Validations** ou l'onglet *Skills* (« À valider »).
 
 <div class="ag-fig">
 
@@ -64,7 +66,7 @@ Après des exécutions réussies, la plateforme peut **proposer** un skill de sa
 
 ## Limiter les outils d'un skill
 
-Un skill peut aussi **restreindre les outils** de l'agent pendant qu'il l'applique : « Outils autorisés » dans l'éditeur. C'est utile pour une revue de code qui ne doit pouvoir *que lire*. Sans restriction, l'agent garde tous ses outils.
+Un skill peut aussi **restreindre les outils** de l'agent pendant qu'il l'applique : « Outils autorisés » dans l'éditeur. C'est utile pour une revue de code qui ne doit pouvoir *que lire*. Attention : dès qu'un skill de l'agent déclare des outils autorisés, l'agent est limité à la réunion des outils de ses skills. Sans restriction, il garde tous ses outils.
 
 ## Mise en pratique : le Rédacteur à trois skills
 
@@ -84,7 +86,7 @@ Un skill peut aussi **restreindre les outils** de l'agent pendant qu'il l'appliq
 
 <details><summary>Combien de skills peut-on attacher ?</summary>
 
-Autant que nécessaire, mais chacun consomme des jetons dans le contexte. Gardez des skills **courts et ciblés** (une compétence = un skill) plutôt qu'un skill fourre-tout.
+Autant que nécessaire, mais chacun consomme des jetons dans le contexte. Gardez des skills **courts et ciblés** (une compétence = un skill) plutôt qu'un skill fourre-tout. Quand les skills d'un agent deviennent trop longs, le bouton **Conseils** du Studio propose une version courte.
 </details>
 </div>
 

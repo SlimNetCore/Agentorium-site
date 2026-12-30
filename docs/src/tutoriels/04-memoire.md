@@ -9,7 +9,7 @@ Sans mémoire, chaque exécution repart de zéro. Avec la mémoire, un agent **s
 | Mémoire | Qui la lit ? | Où la gérer ? |
 |---|---|---|
 | **Mémoire de l'agent** | Cet agent uniquement | Fiche de l'agent, section *Mémoire* |
-| **Mémoire partagée du pipeline** | Tous les agents du pipeline | Bouton **Mémoire** de la barre du Studio |
+| **Mémoire partagée du pipeline** | Tous les agents du pipeline | Bouton **Mémoire commune** du Studio |
 
 Dans les deux cas, les **40 notes les plus récentes** sont rappelées à l'agent au début de chaque exécution.
 
@@ -32,7 +32,7 @@ Il y a deux façons d'y ajouter des notes :
 
 ## La mémoire partagée du pipeline
 
-Le bouton **Mémoire** de la barre du Studio ouvre les notes communes à *tous* les agents du pipeline. Un agent en écrit une avec l'outil `share_memory`. Chaque note indique **qui** l'a écrite et **quand**.
+Le bouton **Mémoire commune** du Studio (panneau **Actions**) ouvre les notes communes à *tous* les agents du pipeline. Un agent en écrit une avec l'outil `share_memory`. Chaque note indique **qui** l'a écrite et **quand**. Quand le pipeline a des [instances](../instances.md), chaque instance a aussi sa mémoire, et lit la mémoire commune.
 
 <div class="ag-fig">
 

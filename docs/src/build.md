@@ -15,6 +15,8 @@ Déclenchement :
 - **Publier une version** : poussez un tag `v*` (ex. `git tag v0.2.0 && git push origin v0.2.0`) → un *brouillon de release* contenant les paquets est créé.
 - **À la demande** : onglet *Actions* → *Paquets* → *Run workflow* (les paquets sont alors disponibles comme artefacts du run).
 
+Dans les deux cas, les contrôles de `ci.yml` (tests, interface, failles connues des bibliothèques) passent d'abord : un échec arrête la fabrication. Une faille connue qui n'a pas encore de correctif utilisable, et qui ne touche pas la plateforme, se note avec sa raison dans `.cargo/audit.toml`.
+
 Les paquets ne sont pas signés par défaut ; les systèmes peuvent afficher un avertissement. Pour signer, ajoutez les secrets de signature de votre plateforme (voir la documentation de `tauri-action`).
 
 ## Documentation

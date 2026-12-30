@@ -4,7 +4,8 @@
   if (saved) root.dataset.theme = saved
   const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
   const tb = document.getElementById('theme-btn')
-  const sync = () => tb && tb.setAttribute('aria-label', isDark() ? 'Passer au thème clair' : 'Passer au thème sombre')
+  const en = root.lang === 'en'
+  const sync = () => tb && tb.setAttribute('aria-label', isDark() ? (en ? 'Switch to light theme' : 'Passer au thème clair') : (en ? 'Switch to dark theme' : 'Passer au thème sombre'))
   sync()
   tb && tb.addEventListener('click', () => {
     const next = isDark() ? 'light' : 'dark'

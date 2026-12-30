@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team mode — Agentorium</title>
+<meta name="description" content="An Agentorium team workspace: accounts, roles, real-time Studio, invitations, groups and restricted pipelines, on your own server.">
+<meta name="theme-color" content="#111111">
+<meta property="og:title" content="Team mode — Agentorium"><meta property="og:description" content="An Agentorium team workspace: accounts, roles, real-time Studio, invitations, groups and restricted pipelines, on your own server."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="equipe.html">
+<link rel="alternate" hreflang="fr" href="../equipe.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<script>try{var t=localStorage.getItem('ag-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Agentorium, home"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#2B2D6E"/><path d="M28 98V56a32 32 0 0 1 64 0v42" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M60 54 45 82h30Z" fill="none" stroke="#F2B544" stroke-width="4"/><g fill="#F2B544"><circle cx="60" cy="54" r="8"/><circle cx="45" cy="82" r="8"/><circle cx="75" cy="82" r="8"/></g></svg>Agentorium</a>
+  <nav class="nav" id="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="fonctionnalites.html">Features</a><a href="equipe.html" aria-current="page">Team mode</a><a href="securite.html">Security</a><a href="../docs/en/">Documentation</a><a href="../contact.html">Contact</a><a href="../equipe.html" lang="fr" hreflang="fr">Français</a></nav>
+  <a class="btn primary sm hdr-cta" href="../contact.html?sujet=demo">Request a demo</a>
+  <button class="icon-btn" id="theme-btn" type="button" aria-label="Change theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div></header>
+<main id="main">
+
+<div class="page-head"><div class="wrap"><span class="eyebrow">Team mode</span><h1>The same agents, the same pipelines, for the whole team.</h1><p>A team workspace is an Agentorium server where everyone signs in with their own account. Runs execute on the server: all members watch them progress live.</p></div></div>
+<section><div class="wrap">
+ <div class="grid g3">
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 21a7 7 0 0 1 14 0M16 4.5a3.5 3.5 0 0 1 0 7M22 21a7 7 0 0 0-4-6.3"/></svg></div><h3>Accounts and roles</h3><p>The first account is the administrator. Invite by link, organize into groups, assign roles (editor, operator, reader). Enterprise sign-in (OpenID Connect) and directory (SCIM) available. Two-factor authentication with a six-digit code.</p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a3 3 0 0 0 3 3h6a3 3 0 0 1 3 3v6"/><circle cx="6" cy="3" r="1.5"/><circle cx="18" cy="21" r="1.5"/></svg></div><h3>Real-time Studio</h3><p>Several people open the same pipeline; runs and approvals appear for everyone.</p></div>
+  <div class="card c-violet reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Restricted pipelines</h3><p>Restrict a pipeline to certain members or groups. Agents, skills and knowledge bases remain shared.</p></div>
+  <div class="card c-amber reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h12a2 2 0 0 0 2-2v-2H10v2a2 2 0 0 1-4 0V5a2 2 0 0 0-2-2h14a2 2 0 0 1 2 2v12"/><path d="M15 8h-5M15 12h-5"/></svg></div><h3>Activity feed</h3><p>Who changed what, who launched what: a shared record of the life of the workspace.</p></div>
+  <div class="card c-orange reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9m-3 3 3 3"/></svg></div><h3>Your subscription</h3><p>Each member uses their own Claude subscription; the workspace secrets are encrypted with the master key.</p></div>
+  <div class="card c-rose reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></div><h3>Publish from local to the workspace</h3><p>Refine a pipeline locally, then publish it to the team workspace.</p></div>
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Comments</h3><p>Notes on a pipeline or on one of its agents, to be marked as handled. The button shows how many are still open.</p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M15 9.5c0-1.4-1.3-2-3-2s-3 .6-3 2 1.3 2 3 2.5 3 1 3 2.5-1.3 2-3 2-3-.6-3-2"/></svg></div><h3>Budgets</h3><p>A cap per run, and a monthly budget per member and per group. Budget used up: runs are refused.</p></div>
+  <div class="card c-violet reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></div><h3>Multiple servers</h3><p>With PostgreSQL, several servers share the same database: they split the runs between them, and one takes over those of a server that went down.</p></div>
+ </div>
+</div></section>
+<section class="band"><div class="wrap">
+ <div class="split">
+  <div class="txt"><span class="eyebrow">Getting started</span><h2>A small server is enough.</h2><p>Create a <code>.env</code>file, start Docker Compose with the HTTPS profile (Caddy obtains the certificate), then open the address: the "Create the team workspace" screen creates the first administrator account.</p><p>You then join the workspace from a browser or from the desktop app (<em>Settings → Team workspace</em>). Your local data is neither sent nor changed.</p><p><a href="../docs/en/equipe.html">Full team workspace guide →</a> · <a href="../docs/en/installation-serveur.html">Install the server step by step →</a></p></div>
+  <div class="reveal"><pre><span class="k"># .env</span>
+AGENTORIUM_SETUP_TOKEN=first-account-token
+AGENTORIUM_MASTER_KEY=key-that-encrypts-secrets
+AGENTORIUM_DOMAIN=agentorium.myteam.example
+
+<span class="k"># start</span>
+docker compose --profile https up -d --build</pre><p class="muted" style="font-size:.9rem">Example values: choose long random strings.</p></div>
+ </div>
+ <div class="split rev" style="margin-bottom:0">
+  <div class="txt"><span class="eyebrow">An API for the rest</span><h2>Launch a pipeline from another service.</h2><p>An HTTP API key and webhooks let your scripts and third-party tools trigger pipelines.</p></div>
+  <figure class="shot reveal" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="../img/dashboard-light.webp" alt="The dashboard, shared by the team." width="1800" height="1125" loading="lazy"><img class="theme-dark" src="../img/dashboard-dark.webp" alt="The dashboard, shared by the team." width="1800" height="1125" loading="lazy"></figure>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">How it is organised</span><h2>One server, several applications, a single workspace.</h2><p>Each member keeps their desktop app. The team server shares pipelines, accounts and activity; model calls use each person's own subscription.</p></div>
+<div class="diagram-wrap reveal"><svg class="diagram" viewBox="0 0 900 300" role="img" aria-label="Team mode diagram: several desktop apps connect to a shared team server, which calls model providers with each person's subscription."><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="var(--muted-fg)"/></marker></defs><rect class="box" x="10" y="20" width="200" height="70" rx="12" style="stroke:var(--blue)"/><text class="t" x="110.0" y="53.0" text-anchor="middle">Desktop app</text><text class="s" x="110.0" y="72.0" text-anchor="middle">Alice</text><rect class="box" x="10" y="115" width="200" height="70" rx="12" style="stroke:var(--blue)"/><text class="t" x="110.0" y="148.0" text-anchor="middle">Desktop app</text><text class="s" x="110.0" y="167.0" text-anchor="middle">Bruno</text><rect class="box" x="10" y="210" width="200" height="70" rx="12" style="stroke:var(--blue)"/><text class="t" x="110.0" y="243.0" text-anchor="middle">Desktop app</text><text class="s" x="110.0" y="262.0" text-anchor="middle">Camille</text><path class="arrow" d="M210 55 L300 135"/><path class="arrow" d="M210 150 L300 150"/><path class="arrow" d="M210 245 L300 165"/><rect class="box" x="300" y="70" width="300" height="160" rx="12" style="stroke:var(--teal)"/><text class="t" x="450.0" y="148.0" text-anchor="middle">Team server</text><text class="s" x="450.0" y="167.0" text-anchor="middle">accounts · roles · live Studio · activity feed · invites</text><path class="arrow" d="M600 150 L690 150"/><rect class="box" x="690" y="95" width="200" height="110" rx="12" style="stroke:var(--violet)"/><text class="t" x="790.0" y="148.0" text-anchor="middle">Model providers</text><text class="s" x="790.0" y="167.0" text-anchor="middle">each with their own subscription</text></svg></div>
+ <div class="grid g3" style="margin-top:28px">
+  <div class="card c-blue reveal"><h3>Accounts and roles</h3><p>Everyone has an account. Roles decide who can read, edit or administer.</p></div>
+  <div class="card c-teal reveal"><h3>Real-time Studio</h3><p>Several people watch the same canvas change and work without overwriting each other.</p></div>
+  <div class="card c-violet reveal"><h3>Activity feed</h3><p>Runs, validations and changes show up for the whole team.</p></div>
+ </div>
+</div></section>
+<section class="cta-band band"><div class="wrap"><h2>Open your team workspace.</h2><p class="muted">We show you the Studio, monitoring and team mode on your own use cases, in 30 minutes.</p><div class="cta"><a class="btn primary" href="../contact.html?sujet=demo">Request a demo</a><a class="btn" href="../docs/en/">Read the guide</a></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div><strong style="color:var(--fg)">Agentorium</strong><br>Teams of AI agents, designed, steered, monitored.<br>© 2026 BOURAHLA Slimane. All rights reserved.</div>
+  <nav aria-label="Footer"><a href="index.html">Home</a><a href="fonctionnalites.html">Features</a><a href="equipe.html">Team mode</a><a href="securite.html">Security</a><a href="../docs/en/">Documentation</a><a href="../contact.html">Contact</a></nav>
+</div></footer>
+<script src="../js/site.js" defer></script>
+</body>
+</html>

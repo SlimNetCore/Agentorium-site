@@ -26,14 +26,14 @@ Des idées de pipelines, du plus simple au plus riche. Pour chacun, vous pouvez 
 | **Code qui passe les tests** | Développeur ↔ Testeur | Boucle (`TESTS OK`) |
 | **Décision d'architecture** | PO ↔ Architecte, puis Greffier | Dialogue (`ACCORD`) |
 | **Traduction contrôlée** | Traducteur ↔ Vérificateur de glossaire, puis relecture finale | Boucle puis Revue |
-| **Audit de dépôt** | Cartographe → (Sécurité, Qualité, Dépendances) → Rapport, avec approbation | Parallèle + Approbation |
+| **Audit de dépôt** | Cartographe → (Sécurité, Qualité, Dépendances) → Rapport, avec approbation | Parallèle + Validation |
 
 ## Complexes
 
 | Exemple | Description |
 |---|---|
 | **Ticket → merge request** | Voir le [tutoriel 10](tutoriels/10-equipe-complexe.md) |
-| **Veille et publication** | Collecteurs parallèles (web, flux, MCP) → Analyste → Rédacteur ↔ Relecteur → Traducteur → Approbation → Publication |
+| **Veille et publication** | Collecteurs parallèles (web, flux, MCP) → Analyste → Rédacteur ↔ Relecteur → Traducteur → Validation → Publication |
 | **Migration de code** | Cartographe → Map (un module par exécution) → Développeur ↔ Testeur (Boucle) → Revue → Rapport de migration |
 
 ## Modèles de prompts

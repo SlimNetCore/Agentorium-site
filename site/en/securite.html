@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Security — Agentorium</title>
+<meta name="description" content="Keys in the system keychain, local data, guardrails, human approval, audit log and encryption of secrets: security in Agentorium.">
+<meta name="theme-color" content="#111111">
+<meta property="og:title" content="Security — Agentorium"><meta property="og:description" content="Keys in the system keychain, local data, guardrails, human approval, audit log and encryption of secrets: security in Agentorium."><meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="securite.html">
+<link rel="alternate" hreflang="fr" href="../securite.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<script>try{var t=localStorage.getItem('ag-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="Agentorium, home"><svg viewBox="0 0 120 120" aria-hidden="true"><rect width="120" height="120" rx="28" fill="#2B2D6E"/><path d="M28 98V56a32 32 0 0 1 64 0v42" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><path d="M60 54 45 82h30Z" fill="none" stroke="#F2B544" stroke-width="4"/><g fill="#F2B544"><circle cx="60" cy="54" r="8"/><circle cx="45" cy="82" r="8"/><circle cx="75" cy="82" r="8"/></g></svg>Agentorium</a>
+  <nav class="nav" id="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="fonctionnalites.html">Features</a><a href="equipe.html">Team mode</a><a href="securite.html" aria-current="page">Security</a><a href="../docs/en/">Documentation</a><a href="../contact.html">Contact</a><a href="../securite.html" lang="fr" hreflang="fr">Français</a></nav>
+  <a class="btn primary sm hdr-cta" href="../contact.html?sujet=demo">Request a demo</a>
+  <button class="icon-btn" id="theme-btn" type="button" aria-label="Change theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div></header>
+<main id="main">
+
+<div class="page-head"><div class="wrap"><span class="eyebrow">Security</span><h1>Powerful agents, under control.</h1><p>An agent must be able to act without you losing control of your secrets, your data or what gets executed.</p></div></div>
+<section><div class="wrap">
+ <div class="grid g2">
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9m-3 3 3 3"/></svg></div><h3>Keys in the system keychain</h3><p>Windows Credential Manager, Keychain or Secret Service. API keys never appear in the database, in exports or in logs.</p></div>
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Your data stays with you</h3><p>The desktop app keeps everything local. In team mode, the server is yours, over HTTPS behind Caddy, nginx or Traefik.</p></div>
+  <div class="card c-rose reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Three levels of guardrails</h3><p>For the whole platform, per pipeline, per instance: tools that are free, require approval or are forbidden, masking of secrets and personal data, patterns specific to your organization, a strict mode that blocks instead of masking.</p></div>
+  <div class="card c-amber reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v6m0 0V6a2 2 0 0 0-4 0v8l-1.6-1.6a2 2 0 0 0-2.8 2.8L8 21h8a4 4 0 0 0 4-4v-6a2 2 0 0 0-4 0"/></svg></div><h3>Human in the loop</h3><p>An approval relation pauses the flow: you review, edit the output, approve or reject with feedback.</p></div>
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>What leaves, with proof</h3><p>The "Outputs" tab of each run lists what was sent to the models and what was masked or blocked, without ever keeping the masked value.</p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg></div><h3>Controlled commands</h3><p>An agent only launches an allowed program, one command at a time. Tests can run in a disposable container, with no network.</p></div>
+  <div class="card c-violet reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h12a2 2 0 0 0 2-2v-2H10v2a2 2 0 0 1-4 0V5a2 2 0 0 0-2-2h14a2 2 0 0 1 2 2v12"/><path d="M15 8h-5M15 12h-5"/></svg></div><h3>Audit log</h3><p>Actions are traced and can be reviewed: runs, decisions, errors, exchanges between agents.</p></div>
+  <div class="card c-orange reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></div><h3>Encrypted team secrets</h3><p>In a team workspace, the keys you enter are encrypted with a master key that only you hold.</p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9m-3 3 3 3"/></svg></div><h3>Typed passwords, masked on screen</h3><p>In the Assistant and the knowledge chat, a password, key or token you type is replaced before it is shown, sent or saved, as long as “mask secrets” is on. Recognition follows patterns: it does not catch everything.</p></div>
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v5h5"/><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="m9 15 2 2 4-4"/></svg></div><h3>Writes under control</h3><p>A step that writes to your applications can ask for approval, run dry and write the same thing only once.</p></div>
+ </div>
+ <h3 style="margin-top:3rem">Enhanced protections</h3>
+ <p class="muted">All of them are set by an administrator and are off by default.</p>
+ <div class="grid g3" style="margin-top:1.2rem">
+  <div class="card c-rose reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Local detector</h3><p>A model installed on the computer reads what people write and spots what has no fixed format: names without a title, addresses, health, pay. You add your own categories.</p></div>
+  <div class="card c-violet reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><rect x="9" y="13" width="6" height="4" rx="1"/><path d="M10.5 13v-1a1.5 1.5 0 0 1 3 0v1"/></svg></div><h3>Confidential documents</h3><p>A marked document is no longer quoted: its passages are masked before sending, even when reworded. Only fingerprints are kept, never the text.</p></div>
+  <div class="card c-amber reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Folder labels</h3><p>A folder can be "Forbidden to agents" or "Local models only". The label applies to all its content and takes precedence over an approval already given.</p></div>
+  <div class="card c-teal reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v5M15 3v5M7 8h10v3a5 5 0 0 1-10 0zM12 16v5"/></svg></div><h3>Monitored MCP servers</h3><p>The fingerprint of a server's tools is recorded. If it later announces different ones, agents receive none of them until an administrator accepts.</p></div>
+  <div class="card c-blue reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></div><h3>Sealed proof record</h3><p>Each run leaves a sealed and signed record: who, which models, which tools, what left. A changed or removed line would show.</p></div>
+  <div class="card c-orange reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17h2"/></svg></div><h3>Two-factor authentication</h3><p>In a team workspace, a six-digit code in addition to the password. An administrator can remove it if a phone is lost.</p></div>
+ </div>
+</div></section>
+<section class="band"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">In practice</span><h2>Cautious choices by default.</h2></div>
+ <div class="table-wrap reveal"><table>
+  <thead><tr><th>Topic</th><th>Behavior</th></tr></thead>
+  <tbody>
+   <tr><td>Email inbox (IMAP)</td><td>Encrypted connection, read-only: nothing is marked as read, moved or deleted. Attachments are ignored.</td></tr>
+   <tr><td>Model API keys</td><td>System keychain; never in the database or in exports.</td></tr>
+   <tr><td>First account of a workspace</td><td>Protected by a setup token: nobody can take over an empty workspace.</td></tr>
+   <tr><td>Internet exposure</td><td>Through an encrypting proxy; the provided <code>docker-compose.yml</code> includes Caddy.</td></tr>
+  <tr><td>File attachments</td><td>Their text goes through the same guardrails as everything else before reaching the model. The file itself is copied as is into the working folder.</td></tr>
+ <tr><td>Data that must not leave</td><td>A knowledge base marked "sensitive" can only be queried by agents running on a local model.</td></tr>
+ <tr><td>Unattended runs</td><td>In autonomous mode and in an exported app, a tool that requires approval is approved automatically: to really forbid it, choose "Forbidden".</td></tr>
+ <tr><td>Detection of personal data</td><td>It relies on known formats: it is an aid, not a guarantee. Add your patterns, your dictionary or the local detector, measure on your own examples and review the outputs.</td></tr>
+ <tr><td>Agents on another platform</td><td>An agent only talks to agents registered by an administrator; what is sent goes through the guardrails and appears in the output log.</td></tr>
+ <tr><td>Applications on this computer</td><td>Off by default. Only allowed applications; never consoles or system tools; password fields are neither read nor filled in.</td></tr>
+ <tr><td>EU AI Act</td><td>The register of uses gives an indicative risk level and a file: this is not legal advice.</td></tr>
+ <tr><td>Installation packages</td><td>Signed only when a certificate is provided at publication; without it, Windows and macOS may show a warning on first launch.</td></tr>
+ <tr><td>Traffic</td><td>HTTPS built into the server, to turn on, or a proxy in front.</td></tr>
+ <tr><td>Database on disk</td><td>Encryption to turn on, with key renewal and a recovery key.</td></tr>
+ <tr><td>Company accounts</td><td>OpenID Connect, SAML 2.0 and LDAP. SAML and LDAP were tried with a simulated provider: test with yours.</td></tr>
+ <tr><td>Proven figures</td><td>The check flags a figure with no source; it does not stop a model from being wrong, or from attaching a figure to the wrong subject.</td></tr>
+ <tr><td>Voice</td><td>Off at first. With the local engine, sound stays on the machine that transcribes; live voice, a paid option, sends the sound as is to the provider. Not yet tried with real services.</td></tr>
+ </tbody></table></div>
+ <p style="margin-top:1.5rem"><a href="../docs/en/securite.html">Security and privacy in detail →</a> · <a href="../docs/en/confiance.html">Trust →</a> · <a href="../docs/en/conformite.html">Compliance →</a></p>
+ <p class="muted" style="margin-top:1.5rem">To report a vulnerability, write to us from the <a href="../contact.html">Contact</a> page.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <div class="sec-head"><span class="eyebrow">The path of an action</span><h2>Every agent action is checked, masked and logged.</h2><p>Rules are set pipeline by pipeline and apply whatever the prompts say.</p></div>
+<div class="diagram-wrap reveal"><svg class="diagram" viewBox="0 0 900 260" role="img" aria-label="Security diagram: an agent action goes through guardrails and secret masking, then into the audit log; keys stay in the system keychain."><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="var(--muted-fg)"/></marker></defs><rect class="box" x="10" y="80" width="150" height="80" rx="12"/><text class="t" x="85.0" y="118.0" text-anchor="middle">Agent action</text><text class="s" x="85.0" y="137.0" text-anchor="middle">tool, command, file</text><path class="arrow" d="M160 120 L205 120"/><rect class="box" x="205" y="60" width="170" height="120" rx="12" style="stroke:var(--rose)"/><text class="t" x="290.0" y="118.0" text-anchor="middle">Guardrails</text><text class="s" x="290.0" y="137.0" text-anchor="middle">blocked tools · approvals</text><path class="arrow" d="M375 120 L420 120"/><rect class="box" x="420" y="60" width="170" height="120" rx="12" style="stroke:var(--amber)"/><text class="t" x="505.0" y="118.0" text-anchor="middle">Masking</text><text class="s" x="505.0" y="137.0" text-anchor="middle">no secrets in traces</text><path class="arrow" d="M590 120 L635 120"/><rect class="box" x="635" y="60" width="255" height="120" rx="12" style="stroke:var(--teal)"/><text class="t" x="762.5" y="118.0" text-anchor="middle">Audit log</text><text class="s" x="762.5" y="137.0" text-anchor="middle">every decision is recorded</text><rect class="box" x="205" y="205" width="385" height="44" rx="12" style="stroke:var(--violet)"/><text class="t" x="397" y="232" text-anchor="middle">Model keys: system keychain, never in the database</text></svg></div>
+ <div style="margin-top:28px"><div class="gallery"><figure class="shot reveal"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../img/shots/studio-garde-fous.webp" alt="Guardrails per pipeline: Agentorium screenshot." width="1600" height="900" loading="lazy"><figcaption><b>Guardrails per pipeline</b>Forbidden tools, mandatory approvals, secret masking: the rules apply to the whole team, whatever the prompts say.</figcaption></figure><figure class="shot reveal"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="../img/shots/validations.webp" alt="Human validations: Agentorium screenshot." width="1600" height="900" loading="lazy"><figcaption><b>Human validations</b>Approval before a sensitive action, validation of an agent's output, a question from an agent, a learned skill to approve: it all lands in one inbox.</figcaption></figure></div></div>
+</div></section>
+<section class="cta-band band"><div class="wrap"><h2>Keep control, delegate the rest.</h2><p class="muted">We show you the Studio, monitoring and team mode on your own use cases, in 30 minutes.</p><div class="cta"><a class="btn primary" href="../contact.html?sujet=demo">Request a demo</a><a class="btn" href="../docs/en/">Read the guide</a></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div><strong style="color:var(--fg)">Agentorium</strong><br>Teams of AI agents, designed, steered, monitored.<br>© 2026 BOURAHLA Slimane. All rights reserved.</div>
+  <nav aria-label="Footer"><a href="index.html">Home</a><a href="fonctionnalites.html">Features</a><a href="equipe.html">Team mode</a><a href="securite.html">Security</a><a href="../docs/en/">Documentation</a><a href="../contact.html">Contact</a></nav>
+</div></footer>
+<script src="../js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[book]
+title = "Agentorium — Platform guide"
+description = "Build, configure and monitor teams of AI agents: concepts, tutorials and examples."
+authors = ["The Agentorium team"]
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+additional-css = ["theme/agentorium.css"]
+additional-js = ["theme/agentorium.js"]
+no-section-label = false
