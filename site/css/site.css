@@ -286,3 +286,8 @@ main p a:not(.btn),main li a,td a{color:var(--link)}
 
 /* Un lien de plus dans la barre (règles métier) : liens un peu resserrés tant que la barre est affichée. */
 @media (min-width:1041px){.top .wrap{gap:12px}.nav{gap:2px}.nav a{padding:.45rem .55rem}}
+/* ---- Vidéo de présentation ---- */
+.film{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#0a0a0d}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.film-note{color:var(--muted-fg);font-size:.95rem;margin:1rem 0 0}
+#video{scroll-margin-top:64px}

@@ -1,0 +1,101 @@
+WEBVTT
+
+00:00:00.900 --> 00:00:04.782
+Un agent d'intelligence artificielle peut écrire : « c'est fait ». Sans
+
+00:00:04.782 --> 00:00:05.657
+avoir rien fait.
+
+00:00:05.997 --> 00:00:10.648
+Agentorium est né de ce constat. Le modèle propose, le programme vérifie.
+
+00:00:11.950 --> 00:00:16.319
+Dessinez votre équipe d'agents sur un canevas, et reliez-les : délégation,
+
+00:00:16.319 --> 00:00:19.566
+travail en parallèle, relecture, accord d'une personne.
+
+00:00:19.906 --> 00:00:24.031
+Chaque agent a son propre modèle. En ligne, ou sur votre machine avec
+
+00:00:24.031 --> 00:00:24.450
+Ollama.
+
+00:00:25.750 --> 00:00:28.075
+Lancez, et suivez chaque étape en direct.
+
+00:00:29.383 --> 00:00:32.114
+Et voici ce qui rend Agentorium particulier.
+
+00:00:33.417 --> 00:00:37.721
+Des règles qui décident sans modèle. Vous les écrivez dans une table, et un
+
+00:00:37.721 --> 00:00:39.902
+moteur les applique sur votre machine.
+
+00:00:40.242 --> 00:00:43.933
+Un écran à six cent vingt euros ? Ligne deux : accord du responsable.
+
+00:00:44.273 --> 00:00:48.251
+Et s'il manque une information, le moteur répond : « à examiner ». Jamais
+
+00:00:48.251 --> 00:00:49.286
+un choix au hasard.
+
+00:00:50.583 --> 00:00:54.903
+Le résultat est contrôlé par le programme. Dites ce qui doit être livré :
+
+00:00:54.903 --> 00:00:57.389
+il vérifie que le fichier existe vraiment.
+
+00:00:57.729 --> 00:01:01.590
+Chaque chiffre est comparé aux sources. Un chiffre sans source est signalé.
+
+00:01:01.930 --> 00:01:05.406
+Et chaque exécution laisse un dossier scellé : qui l'a lancée, quels
+
+00:01:05.406 --> 00:01:07.605
+modèles, quels outils, et ce qui est sorti.
+
+00:01:08.917 --> 00:01:12.824
+Vos secrets sont masqués avant l'envoi au modèle. Les données personnelles
+
+00:01:12.824 --> 00:01:14.250
+aussi, si vous le demandez.
+
+00:01:14.590 --> 00:01:16.638
+Et un journal montre ce qui est sorti.
+
+00:01:17.950 --> 00:01:22.191
+Une étape peut écrire dans vos applications sans doublon. La même clé ne
+
+00:01:22.191 --> 00:01:24.606
+part qu'une fois, même après une reprise.
+
+00:01:24.946 --> 00:01:28.253
+Vous pouvez exiger un accord avant, ou faire un essai à blanc.
+
+00:01:29.550 --> 00:01:33.646
+Après chaque exécution, l'optimiseur repère les tours perdus, et propose
+
+00:01:33.646 --> 00:01:34.499
+une correction.
+
+00:01:34.839 --> 00:01:38.765
+Vous l'appliquez d'un clic, et l'effet est mesuré à l'exécution suivante.
+
+00:01:40.050 --> 00:01:44.225
+Et un pipeline peut partir en application : une page, une interface de
+
+00:01:44.225 --> 00:01:48.221
+programmation, et vos règles avec lui. Elle tourne sans Agentorium.
+
+00:01:49.517 --> 00:01:53.500
+Agentorium. Des équipes d'agents que vous dessinez, que vous suivez, et que
+
+00:01:53.500 --> 00:01:54.615
+vous pouvez vérifier.
+
+00:01:54.955 --> 00:01:57.494
+Gratuit, pour Windows, Linux et macOS.
+
