@@ -1,4 +1,5 @@
-/* Agentorium — site vitrine. Neutres et accents repris de ui/src/index.css. */
+/* Agentorium — site vitrine. Palette de la plateforme (ui/src/index.css) : bleu marine et orange ambré,
+   tirés de l'icône ; la nuit est noire et seules les touches de couleur viennent de la charte. */
 @font-face{font-family:"Geist";font-style:normal;font-weight:100 900;font-display:swap;
   src:url("../fonts/geist-latin-wght-normal.woff2") format("woff2");
   unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -7,27 +8,33 @@
   unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
 :root{
-  --bg:oklch(1 0 0);--fg:oklch(.145 0 0);--card:oklch(.985 0 0);--muted:oklch(.97 0 0);
-  --muted-fg:oklch(.44 0 0);--border:oklch(.9 0 0);--primary:oklch(.205 0 0);--primary-fg:oklch(.985 0 0);
-  --blue:#1a66c9;--orange:#c9531a;--teal:#007a63;--amber:#9a5800;--violet:#5b3fd1;--rose:#c4306f;
-  --glow:rgba(26,102,201,.10);--shadow:0 1px 2px rgba(0,0,0,.05),0 12px 32px -12px rgba(0,0,0,.18);
+  --bg:#f5f6fc;--fg:#181a47;--card:#ffffff;--muted:#eceefa;--muted-fg:#5d618f;
+  --border:rgb(226 140 30/.28);--primary:#f2a53a;--primary-fg:#181a47;
+  --blue:#3f58d8;--orange:#c9731b;--teal:#3f58d8;--amber:#c9731b;--violet:#2b2d6e;--rose:#c9731b;
+  --link:#3f58d8;--eyebrow:#3f58d8;--danger:oklch(0.577 0.245 27.325);
+  --brand-bg:#2b2d6e;--brand-fg:#ffffff;--brand-muted-fg:#cacbdb;--brand-card:#181a47;--brand-muted:#23277a;--brand-border:rgb(242 165 58/.36);--brand-pill:#181a47;
+  --glow:rgb(63 88 216/.10);--shadow:0 1px 2px rgba(24,26,71,.06),0 12px 32px -12px rgba(24,26,71,.22);
   --radius:14px;--max:1160px;
   --font:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:ui-monospace,"Cascadia Code","SF Mono",Consolas,monospace;
   color-scheme:light}
 :root[data-theme="dark"]{
-  --bg:oklch(.145 0 0);--fg:oklch(.985 0 0);--card:oklch(.19 0 0);--muted:oklch(.24 0 0);
-  --muted-fg:oklch(.74 0 0);--border:oklch(1 0 0/12%);--primary:oklch(.922 0 0);--primary-fg:oklch(.205 0 0);
-  --blue:#6cb0ff;--orange:#f47230;--teal:#00b894;--amber:#fbbf24;--violet:#9887ef;--rose:#ee7fac;
-  --glow:rgba(108,176,255,.12);--shadow:0 1px 2px rgba(0,0,0,.4),0 18px 40px -14px rgba(0,0,0,.7);
+  --bg:#0a0a0d;--fg:#ecedf7;--card:#121218;--muted:#1b1b25;--muted-fg:#9b9eb8;
+  --border:rgb(242 165 58/.3);--primary:#f2a53a;--primary-fg:#0a0a0d;
+  --blue:#6f86ff;--orange:#f2a53a;--teal:#6f86ff;--amber:#f2a53a;--violet:#8e93c9;--rose:#c9731b;
+  --link:#6f86ff;--eyebrow:#f2a53a;--danger:oklch(0.704 0.191 22.216);
+  --brand-bg:#0a0a0d;--brand-fg:#ecedf7;--brand-muted-fg:#9b9eb8;--brand-card:#121218;--brand-muted:#1b1b25;--brand-border:rgb(242 165 58/.3);--brand-pill:#07070a;
+  --glow:rgb(63 88 216/.22);--shadow:0 1px 2px rgba(0,0,0,.4),0 18px 40px -14px rgba(0,0,0,.7);
   color-scheme:dark}
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:oklch(.145 0 0);--fg:oklch(.985 0 0);--card:oklch(.19 0 0);--muted:oklch(.24 0 0);
-    --muted-fg:oklch(.74 0 0);--border:oklch(1 0 0/12%);--primary:oklch(.922 0 0);--primary-fg:oklch(.205 0 0);
-    --blue:#6cb0ff;--orange:#f47230;--teal:#00b894;--amber:#fbbf24;--violet:#9887ef;--rose:#ee7fac;
-    --glow:rgba(108,176,255,.12);--shadow:0 1px 2px rgba(0,0,0,.4),0 18px 40px -14px rgba(0,0,0,.7);
-    color-scheme:dark}}
+  --bg:#0a0a0d;--fg:#ecedf7;--card:#121218;--muted:#1b1b25;--muted-fg:#9b9eb8;
+  --border:rgb(242 165 58/.3);--primary:#f2a53a;--primary-fg:#0a0a0d;
+  --blue:#6f86ff;--orange:#f2a53a;--teal:#6f86ff;--amber:#f2a53a;--violet:#8e93c9;--rose:#c9731b;
+  --link:#6f86ff;--eyebrow:#f2a53a;--danger:oklch(0.704 0.191 22.216);
+  --brand-bg:#0a0a0d;--brand-fg:#ecedf7;--brand-muted-fg:#9b9eb8;--brand-card:#121218;--brand-muted:#1b1b25;--brand-border:rgb(242 165 58/.3);--brand-pill:#07070a;
+  --glow:rgb(63 88 216/.22);--shadow:0 1px 2px rgba(0,0,0,.4),0 18px 40px -14px rgba(0,0,0,.7);
+  color-scheme:dark}}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -120,7 +127,7 @@ section{padding:96px 0;position:relative}
   background:color-mix(in oklab,var(--c,var(--fg)) 14%,transparent);color:var(--c,var(--fg))}
 .card .ico svg{width:20px;height:20px}
 .rel{border-left:3px solid var(--c)}
-.rel h3{color:var(--c);font-size:1.05rem}
+.rel h3{font-size:1.05rem}
 .band .card{background:var(--bg)}
 
 /* Alternance texte / image */
@@ -237,12 +244,42 @@ pre{max-width:100%}
 @media (max-width:960px){.contact-grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
 @media (max-width:520px){.form .two{grid-template-columns:1fr}}
 
-/* Lien de langue : la barre ne doit ni passer à la ligne ni déborder ; sous 900 px, elle devient un menu. */
+/* Lien de langue : la barre ne doit ni passer à la ligne ni déborder ; sous 1040 px, elle devient un menu. */
 .nav a{white-space:nowrap}
-@media (max-width:1180px){.hdr-cta{display:none}}
-@media (max-width:900px){
+/* La barre est un peu plus large que le contenu pour loger le bouton ; en dessous de 1300 px, il est masqué. */
+.top .wrap{max-width:1280px}
+@media (max-width:1300px){.hdr-cta{display:none}}
+@media (max-width:1040px){
+  .top .wrap > .icon-btn:not(.menu-btn){margin-left:auto}
+  .top .wrap > .menu-btn{margin-left:0}
   .menu-btn{display:grid;margin-left:auto}
   .nav{position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--border);padding:12px 24px 18px;display:none;margin:0}
   .nav.open{display:flex}
   .nav a{padding:.8rem}
 }
+
+/* ---- Palette Agentorium : orange et bleu ---- */
+::selection{background:#f2a53a;color:#181a47}
+/* Zones de marque : marine le jour, noires la nuit. Les jetons y sont redéfinis. */
+.top,.hero,.page-head,.cta-band,footer{
+  --bg:var(--brand-bg);--fg:var(--brand-fg);--card:var(--brand-card);--muted:var(--brand-muted);
+  --muted-fg:var(--brand-muted-fg);--border:var(--brand-border);--blue:#6f86ff;--orange:#f2a53a;--amber:#f2a53a;
+  --teal:#8e93c9;--violet:#8e93c9;--rose:#cacbdb;--link:#f2a53a;--eyebrow:#f2a53a;--glow:rgb(242 165 58/.16);
+  color:var(--fg)}
+.hero,.page-head,.cta-band,footer{background:var(--bg)}
+.top{background:color-mix(in oklab,var(--bg) 96%,transparent);border-bottom:2px solid #f2a53a}
+.top .brand svg{border-radius:6px;box-shadow:0 0 0 1px rgb(255 255 255/.28)}
+.top .nav a[aria-current="page"]{color:#f2a53a}
+.hero{padding-bottom:64px}
+.page-head{padding:72px 0 40px;border-bottom:4px solid #f2a53a}
+.page-head p{margin-bottom:0}
+.cta-band{border-block:0;border-top:4px solid #f2a53a}
+footer{border-top:1px solid var(--border)}
+.graph .pill rect{fill:var(--brand-pill)}
+.eyebrow{color:var(--eyebrow)}
+.sec-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:#f2a53a;margin-top:16px}
+main p a:not(.btn),main li a,td a{color:var(--link)}
+#particularites .card{border-top:3px solid #f2a53a}
+.shot .bar i:first-child{background:#f2a53a}
+.shot .bar i:nth-child(2){background:#3f58d8}
+.form-msg.err{background:color-mix(in oklab,var(--danger) 14%,transparent);border-color:var(--danger)}
