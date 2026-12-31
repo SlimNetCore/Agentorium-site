@@ -12,9 +12,9 @@ Dix-huit tutoriels, du plus simple au plus complet. Les dix premiers apprennent 
 <a data-tuto="t4" href="tutoriels/04-memoire.html"><b>4. La mémoire</b><small>Notes d'un agent, notes partagées · 10 min</small></a>
 <a data-tuto="t5" href="tutoriels/05-skills.html"><b>5. Plusieurs skills</b><small>Des compétences réutilisables · 15 min</small></a>
 <a data-tuto="t6" href="tutoriels/06-revue.html"><b>6. Relecture en boucle</b><small>Un rédacteur, un relecteur · 10 min</small></a>
-<a data-tuto="t7" href="tutoriels/07-boucle.html"><b>7. Boucler jusqu'à une condition</b><small>Produire, tester, recommencer · 10 min</small></a>
+<a data-tuto="t7" href="tutoriels/07-boucle.html"><b>7. Boucler jusqu'à une condition</b><small>Produire, tester, recommencer · 15 min</small></a>
 <a data-tuto="t8" href="tutoriels/08-dialogue.html"><b>8. Un dialogue entre agents</b><small>Débattre, négocier · 10 min</small></a>
-<a data-tuto="t9" href="tutoriels/09-assistant.html"><b>9. Construire avec l'Assistant</b><small>Décrire, c'est créer · 10 min</small></a>
+<a data-tuto="t9" href="tutoriels/09-assistant.html"><b>9. Construire avec l'Assistant</b><small>Décrire, c'est créer · 5 min</small></a>
 <a data-tuto="t10" href="tutoriels/10-equipe-complexe.html"><b>10. Une équipe complète</b><small>Tout combiner, avec validation humaine · 30 min</small></a>
 <a data-tuto="t11" href="tutoriels/11-instances.html"><b>11. Un pipeline, plusieurs instances</b><small>Un dossier et des réglages par cible · 15 min</small></a>
 <a data-tuto="t12" href="tutoriels/12-sous-agents.html"><b>12. Découper avec des sous-agents</b><small>Traiter des parties en parallèle · 15 min</small></a>

@@ -141,12 +141,12 @@ Tout outil maison **activé et en lecture seule** est utilisable dans *Connaissa
 
 Un pipeline dont une étape ou la liste d'outils d'un agent nomme un outil maison **refuse de démarrer** si l'outil n'est pas activé ou si Docker ne répond pas, et dit quoi faire. Le **bilan de santé** (Connecteurs & Paramètres → Espace → Bilan de santé) a une ligne « Outils maison » : nombre d'outils actifs et réponse de Docker.
 
-- **Windows** : Agentorium utilise son propre moteur, sous WSL, sans Docker Desktop (bilan de santé → *Installer Docker*). Son disque est le fichier `moteur-docker\disque\ext4.vhdx` du dossier de données. Une fois par jour, après une commande Docker, la plateforme supprime :
-  - les images sans usage depuis 7 jours ; pour un outil, seule sa **dernière version construite** est toujours gardée, et une ancienne version effacée est reconstruite, à l'identique, si elle resert ;
+- **Windows** : Agentorium utilise son propre moteur, sous WSL, sans Docker Desktop (bilan de santé → *Installer Docker*). Son disque est le fichier `moteur-docker\disque\ext4.vhdx` du dossier de données. La plateforme tient elle-même sa place : toutes les six heures au plus, pendant qu’elle tourne, elle supprime :
+  - les images sans usage depuis 7 jours, et au bout d’**un jour** une version d’outil remplacée par une plus récente ; pour un outil qui existe, seule sa **dernière version construite** est toujours gardée, et une image effacée est reconstruite, à l’identique, si elle resert ;
   - les conteneurs arrêtés et les volumes sans nom ;
   - le cache de construction de plus d'une semaine, et au-delà de 2 Go.
 
-  Elle rend ensuite la place libérée à Windows. **Nettoyer le moteur** (Connecteurs & Paramètres → Espace → Espace disque) fait le même nettoyage tout de suite. Activer une nouvelle version d'un outil retire les images de ses anciennes versions ; supprimer un outil retire les siennes.
+  Elle rend ensuite la place libérée à Windows. S’il reste plus de 4 Go de place vide que Windows n’a pas reprise (libérée avant que le disque sache la rendre), elle tente de la reprendre en tâche de fond : elle remplit puis vide la place libre de la machine, sans jamais laisser moins de 5 Go libres sur `C:`, ce qui peut durer plusieurs dizaines de minutes et se fait au plus une fois par semaine. Le gain n’est pas toujours complet. Rien de ce que la machine contient n’est supprimé. **Nettoyer le moteur** (Connecteurs & Paramètres → Espace → Espace disque) fait le même nettoyage tout de suite. Activer une nouvelle version d'un outil retire les images de ses anciennes versions ; supprimer un outil retire les siennes.
 - **Linux** : le Docker de la machine, installé et démarré, utilisable par le compte qui lance Agentorium.
 - **Agentorium dans un conteneur** : voir [le mode serveur](serveur.md#les-outils-maison-sur-un-serveur).
 

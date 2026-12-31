@@ -79,7 +79,7 @@ See [Model providers](providers.md) for details.
 In addition to the above:
 
 - a server machine (Linux recommended) and a **domain name** if the server is reached from other machines;
-- a way to serve over **HTTPS**: the server itself only speaks HTTP; a Caddy proxy is provided and gets the certificate on its own;
+- a way to serve over **HTTPS**: the Caddy proxy provided, which gets the certificate on its own, your own proxy, or the [HTTPS built into the server](reseau-et-chiffrement.md#https), with your certificate or one created on the spot;
 - the choice of database: **SQLite** (default, nothing to install) or **PostgreSQL** with the `pgvector` extension for knowledge bases;
 - three secrets to generate: the installation token, the master key and, if the server is open to the network, the API key.
 

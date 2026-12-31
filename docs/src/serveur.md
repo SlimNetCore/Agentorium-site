@@ -242,6 +242,6 @@ L'appel direct ne crée pas d'exécution : **ni masquage, ni validation humaine*
 - **Serveurs MCP et scripts** : les commandes configurées doivent exister dans l'image (ajoutez-les à votre propre `Dockerfile` basé sur celui-ci).
 - **Bac à sable Docker des agents** : il demande l'accès au démon Docker de l'hôte ; il est inactif dans le conteneur par défaut (voir l'avertissement ci-dessus).
 - **Droits sur le volume** : dans le conteneur, le serveur tourne sous un compte sans privilèges (uid 10001). Sous Linux, donnez-lui le dossier monté : `sudo chown -R 10001 serveur-data`.
-- **HTTPS** : le serveur parle HTTP. Pour l'exposer, placez-le derrière un proxy qui chiffre (Caddy, nginx, Traefik) ; le `docker-compose.yml` fourni en contient un (profil `https`). Avec le vôtre, lisez d'abord [ce qu'il doit transmettre](installation-serveur.md#4-mettre-le-serveur-derrière-https).
+- **HTTPS** : éteint au départ. Allumez-le avec `--tls auto` ou avec votre certificat (voir [HTTPS](reseau-et-chiffrement.md#https)), ou placez le serveur derrière un proxy qui chiffre (Caddy, nginx, Traefik) ; le `docker-compose.yml` fourni en contient un (profil `https`). Avec le vôtre, lisez d'abord [ce qu'il doit transmettre](installation-serveur.md#4-mettre-le-serveur-derrière-https).
 - **À plusieurs** : le même serveur devient un [espace d'équipe](equipe.md) dès qu'on y crée des comptes.
 - **Avec SQLite, un seul programme par base** : ne faites pas tourner le serveur et l'application de bureau sur le même fichier `agentforge.db`.

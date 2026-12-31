@@ -10,6 +10,7 @@ Studio → **Export** → target tool **Standalone app (server, API, keys)**. Se
 |---|---|
 | **Application name**, **Port** | 8788 by default |
 | **Requests handled at the same time** | 4 by default, from 1 to 32 |
+| **Days of history kept** | empty: the duration set on the platform, otherwise everything is kept |
 | **MCP servers in the app** | those to take along |
 | **Companion pipelines** | other pipelines delivered in the same application |
 | **Bundled tools** | the custom tools to include |
@@ -22,6 +23,7 @@ What is taken along:
 - their approved skills and their memories;
 - their knowledge bases, already indexed;
 - the pipeline's links and settings (mode, objective, guardrails, parameters);
+- the platform's [masking](securite.md): general guardrails and confidential document fingerprints;
 - the MCP servers and connections (repositories, issues), **without their tokens**;
 - the pipeline's [custom tools](#outils-maison) and, if you choose, their data and companion pipelines.
 
@@ -54,7 +56,7 @@ The application has an interface (`http://localhost:<port>/`), in a light or dar
 - in the center, **Monitoring**: the agents arranged by stage, with what each one is doing right now, its duration and its obstacles;
 - on the right, the **Console**: every mission, tool, return, decision and error live. You can filter it by agent (or by clicking its card), by text or to errors only; a line opens with one click; it can be widened, copied and hidden;
 - **commands** (Docker, tests) appear there with their output: live while they run, then expanded under their return. When Docker downloads an image, the console gives its name, the bytes received out of the total, the percentage and each completed layer. The `start.bat` window also logs each command, its exit code and its duration;
-- a failed or stopped run **resumes where it stopped** (button under the request, or `POST /api/tasks/{id}/resume`): finished agents keep their result. A run cut off by closing the application is marked as failed on restart, and resumes the same way;
+- a failed or stopped run **resumes where it stopped** (button under the request, or `POST /api/tasks/{id}/resume`): finished agents keep their result. A run cut off or still waiting when the application closes [starts again by itself on restart](#after-a-restart);
 - at the end, the **Report**: outcome, duration, actions, tokens and cost, final result (and, when the API returns `result`, that JSON formatted with a **Copy** button), timeline, files produced, then for each agent its result, decisions, obstacles, actions and mission. You can download it as Markdown or HTML, and print it to PDF.
 
 You can do the same through the API:
@@ -216,6 +218,19 @@ An already exported app keeps its old interface: re-export it into the same fold
 ## Simultaneous requests {#demandes-simultanées}
 
 At export time, "Requests handled at the same time" sets how many runs run at once (4 by default, 32 at most); the others wait their turn. All the application's pipelines share these slots.
+
+## After a restart
+
+Runs that were waiting or cut off **start again by themselves**, under the same identifier: the caller keeps following the same address. Finished steps keep their result.
+
+One exception: if an interrupted step may **already have acted** (HTTP send not marked "This step writes to an application", script, sub-pipeline, tool with network access or writing its data, agent with tools), the run stays failed and names that step. Check, then "Resume". After three automatic resumes, a run is no longer restarted by itself.
+
+## Many requests
+
+- Send with `wait: false` (the default), follow the returned address, and retry after the given delay if you get `429`.
+- Choose "Days of history kept": without a duration, the database grows forever.
+- Mark sends "This step writes to an application": a given key is sent only once, even after a cut or a repeated request.
+- With a local model, keep it in memory (`OLLAMA_KEEP_ALIVE=-1` on the Ollama machine) and avoid a second local model, such as the one that rereads sends for confidentiality, pushing it out: every request would wait for it to load again.
 
 ## Rate and size limits {#plafonds-de-débit-et-de-taille}
 

@@ -1,12 +1,13 @@
 # Trust: prove what the agents did {#confiance--prouver-ce-que-les-agents-ont-fait}
 
-An agent can be wrong without saying so: make up a figure, announce a file it did not write, act without anyone knowing later who allowed it. This page describes five features that address this problem. They have one thing in common: **the program does the checking, never an AI model.**
+An agent can be wrong without saying so: make up a figure, announce a file it did not write, act without anyone knowing later who allowed it. This page describes six features that address this problem. They have one thing in common: **the program does the checking, never an AI model.**
 
 The settings are in **Connectors & Settings**, **Trust** group.
 
 | Feature | What it brings | Who sets it |
 |---|---|---|
 | Proven figures | each figure in an answer is looked up in the tool results | administrator |
+| Proven references | each link, file, identifier or date in an answer is looked up the same way | administrator |
 | Delivery contract | what an agent must have delivered is checked before moving on | whoever edits the pipeline |
 | Proof record | a sealed ledger of each run | administrator |
 | Earned autonomy | an approval request that is always accepted can be lifted, then restored | administrator |
@@ -30,7 +31,7 @@ A figure that is found is "proven", with its source. A figure found nowhere is "
 
 - **Check the figures in answers**: on by default.
 - **Small counts ignored up to** (10 by default): "3 steps" or "10 agents" are not numerical claims. A percentage or an amount is always checked.
-- **Also check years on their own**: off by default. A full date is never checked.
+- **Also check years on their own**: off by default. A full date is not checked here: it belongs to [Proven references](#références-prouvées).
 - **Send-backs** and **If unproven figures remain**: see below.
 
 **Send the agent back to work.** In the **Studio**, in an agent's behavior, check **Proven figures**. If its answer contains an unproven figure, the platform hands it back with the list: the agent must find the figure with a tool, or remove it. The number of send-backs (one by default) and what happens next — keep the answer and flag the figures, or make the agent fail — are set in the card.
@@ -42,6 +43,38 @@ A figure that is found is "proven", with its source. A figure found nowhere is "
 - when in doubt, the check prefers to flag: a correct figure that the agent had first written into a program and then displayed by running it is "unproven";
 - a figure worked out in its head by the model (a sum, an average) is "unproven", even if correct: ask the agent to calculate with a tool;
 - chat answers and files written by agents are not reread.
+
+## Proven references {#références-prouvées}
+
+A model makes up a link, a file name, a case number or a date more often than anything else: these words look exact, and nothing sets them apart from a real one. So at the end of a run, the platform picks out of the answer:
+
+- **links** (`https://example.org/method`);
+- **email addresses**;
+- **file names** (`report.pdf`, `data/sales.csv`);
+- **identifiers** (`CMD-2026-17`, `#4521`);
+- **full dates** (`12/03/2026`, "12 March 2026", `2026-03-12`).
+
+It looks for each one in the same place as figures: the run's tool results, the starting request, the agents' instructions. The rule is the same: **what an agent writes does not prove itself.**
+
+Three cases are treated as proven without appearing in a result:
+
+- a file, a link or an identifier the agent **gave to a tool that succeeded**: the file it has just written, the page it opened. A failed tool, a search or a command proves nothing;
+- the **day of the run**: an agent may date its report today;
+- a link written differently (`http` or `https`, with or without `www`, with or without a trailing slash) is the same link, and a date written differently is the same date.
+
+**Where to see it.** In **Agent monitoring**, open a finished run: the **References** button says how many are proven; a click lists each one, with the tool it comes from. The button only appears if the answer contains at least one reference.
+
+**The settings** ("Proven references" card): the check is on by default, and each kind (links, addresses, files, identifiers, dates) can be turned off separately.
+
+**Send the agent back to work.** In the **Studio**, in an agent's behavior, check **Proven references**: a reference that cannot be found is handed back, and the agent must get it from a tool or remove it. The number of send-backs and what happens next are those of the "Proven figures" card.
+
+**Limits to know:**
+
+- the check says that a reference **appears** in a source, not that it points to the right thing: a real link quoted for another subject passes;
+- it does not say that a link still works;
+- names of people, organisations and places are not checked;
+- a date without a year ("12 March") or a month on its own is not read;
+- chat answers are not reread; for the chat, see [Answer only with a source](skills-knowledge.md#sans-source).
 
 ## Delivery contract {#contrat-de-livraison}
 

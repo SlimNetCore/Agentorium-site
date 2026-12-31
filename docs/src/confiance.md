@@ -1,12 +1,13 @@
 # Confiance : prouver ce que les agents ont fait
 
-Un agent peut se tromper sans le dire : inventer un chiffre, annoncer un fichier qu'il n'a pas écrit, agir sans qu'on sache plus tard qui l'a permis. Cette page décrit cinq fonctions qui répondent à ce problème. Elles ont un point commun : **c'est le programme qui contrôle, jamais un modèle d'IA.**
+Un agent peut se tromper sans le dire : inventer un chiffre, annoncer un fichier qu'il n'a pas écrit, agir sans qu'on sache plus tard qui l'a permis. Cette page décrit six fonctions qui répondent à ce problème. Elles ont un point commun : **c'est le programme qui contrôle, jamais un modèle d'IA.**
 
 Les réglages sont dans **Connecteurs & Paramètres**, groupe **Confiance**.
 
 | Fonction | Ce qu'elle apporte | Qui la règle |
 |---|---|---|
 | Chiffres prouvés | chaque chiffre d'une réponse est cherché dans les résultats d'outils | administrateur |
+| Références prouvées | chaque lien, fichier, identifiant ou date d'une réponse est cherché de la même façon | administrateur |
 | Contrat de livraison | ce qu'un agent doit avoir rendu est contrôlé avant de continuer | qui modifie le pipeline |
 | Dossier de preuve | un registre scellé de chaque exécution | administrateur |
 | Autonomie qui se gagne | une demande d'accord toujours acceptée peut être levée, puis remise | administrateur |
@@ -30,7 +31,7 @@ Un chiffre trouvé est « prouvé », avec sa source. Un chiffre trouvé nulle p
 
 - **Contrôler les chiffres des réponses** : allumé au départ.
 - **Petits décomptes ignorés jusqu'à** (10 au départ) : « 3 étapes » ou « 10 agents » ne sont pas des affirmations chiffrées. Un pourcentage ou un montant est toujours contrôlé.
-- **Contrôler aussi les années seules** : éteint au départ. Une date complète n'est jamais contrôlée.
+- **Contrôler aussi les années seules** : éteint au départ. Une date complète n'est pas contrôlée ici : elle relève des [Références prouvées](#références-prouvées).
 - **Renvois au travail** et **S'il reste des chiffres non prouvés** : voir ci-dessous.
 
 **Renvoyer l'agent au travail.** Dans le **Studio**, comportement d'un agent, cochez **Chiffres prouvés**. Si sa réponse contient un chiffre non prouvé, la plateforme la lui rend avec la liste : il doit retrouver le chiffre avec un outil, ou le retirer. Le nombre de renvois (un au départ) et la suite — garder la réponse en signalant les chiffres, ou faire échouer l'agent — se règlent dans la carte.
@@ -42,6 +43,38 @@ Un chiffre trouvé est « prouvé », avec sa source. Un chiffre trouvé nulle p
 - dans le doute, le contrôle préfère signaler : un chiffre juste, mais que l'agent avait d'abord écrit dans un programme puis affiché en le lançant, est « non prouvé » ;
 - un chiffre calculé de tête par le modèle (une somme, une moyenne) est « non prouvé », même juste : demandez à l'agent de calculer avec un outil ;
 - les réponses du chat et les fichiers écrits par les agents ne sont pas relus.
+
+## Références prouvées
+
+Un modèle invente plus souvent un lien, un nom de fichier, un numéro de dossier ou une date qu'autre chose : ces mots ont l'air exacts, et rien ne les distingue d'un vrai. À la fin d'une exécution, la plateforme relève donc dans la réponse :
+
+- les **liens** (`https://exemple.org/methode`) ;
+- les **adresses e-mail** ;
+- les **noms de fichiers** (`rapport.pdf`, `donnees/ventes.csv`) ;
+- les **identifiants** (`CMD-2026-17`, `#4521`) ;
+- les **dates complètes** (`12/03/2026`, « 12 mars 2026 », `2026-03-12`).
+
+Elle cherche chacun au même endroit que les chiffres : les résultats d'outils de l'exécution, la demande de départ, les consignes des agents. La règle est la même : **ce qu'un agent écrit ne se prouve pas lui-même.**
+
+Trois cas sont tenus pour prouvés sans figurer dans un résultat :
+
+- un fichier, un lien ou un identifiant que l'agent a **donné à un outil qui a réussi** : le fichier qu'il vient d'écrire, la page qu'il a ouverte. Un outil en échec, une recherche ou une commande ne prouvent rien ;
+- le **jour de l'exécution** : un agent peut dater son rapport d'aujourd'hui ;
+- un lien écrit autrement (`http` ou `https`, avec ou sans `www`, avec ou sans barre finale) est le même lien, et une date écrite autrement est la même date.
+
+**Où le voir.** Dans **Suivi des agents**, ouvrez une exécution terminée : le bouton **Références** dit combien sont prouvées ; un clic liste chacune, avec l'outil d'où elle vient. Le bouton n'apparaît que si la réponse contient au moins une référence.
+
+**Les réglages** (carte « Références prouvées ») : le contrôle est allumé au départ, et chaque genre (liens, adresses, fichiers, identifiants, dates) s'éteint séparément.
+
+**Renvoyer l'agent au travail.** Dans le **Studio**, comportement d'un agent, cochez **Références prouvées** : une référence introuvable lui est rendue, il doit l'obtenir d'un outil ou la retirer. Le nombre de renvois et la suite à donner sont ceux de la carte « Chiffres prouvés ».
+
+**Limites à connaître :**
+
+- le contrôle dit qu'une référence **figure** dans une source, pas qu'elle désigne la bonne chose : un vrai lien cité pour un autre sujet passe ;
+- il ne dit pas qu'un lien fonctionne encore ;
+- les noms de personnes, d'organisations et de lieux ne sont pas contrôlés ;
+- une date sans année (« le 12 mars ») ou un mois seul n'est pas lu ;
+- les réponses du chat ne sont pas relues ; pour le chat, voir [Ne répondre qu'avec une source](skills-knowledge.md#sans-source).
 
 ## Contrat de livraison
 

@@ -10,6 +10,7 @@ Studio → **Exporter** → outil cible **Application autonome (serveur, API, cl
 |---|---|
 | **Nom de l'application**, **Port** | 8788 par défaut |
 | **Demandes traitées en même temps** | 4 par défaut, de 1 à 32 |
+| **Jours d’historique gardés** | vide : la durée réglée sur la plateforme, sinon tout est gardé |
 | **Serveurs MCP dans l'application** | ceux à emporter |
 | **Pipelines compagnons** | d'autres pipelines livrés dans la même application |
 | **Outils emportés** | les outils maison à inclure |
@@ -22,6 +23,7 @@ Ce qui est emporté :
 - leurs skills approuvés et leurs mémoires ;
 - leurs bases de connaissance, déjà indexées ;
 - les liens et les réglages du pipeline (mode, objectif, garde-fous, paramètres) ;
+- le [masquage](securite.md) de la plateforme : garde-fous généraux et empreintes des documents confidentiels ;
 - les serveurs MCP et les connexions (dépôts, tickets), **sans leurs jetons** ;
 - les [outils maison](#outils-maison) du pipeline et, au choix, leurs données et des pipelines compagnons.
 
@@ -54,7 +56,7 @@ L'application a une interface (`http://localhost:<port>/`), en thème clair ou s
 - au centre, **Suivi** : les agents rangés par étapes, avec ce que chacun fait en ce moment, sa durée et ses obstacles ;
 - à droite, la **Console** : chaque mission, outil, retour, décision et erreur en direct. Elle se filtre par agent (ou en cliquant sa carte), par texte ou sur les seules erreurs ; une ligne s'ouvre d'un clic ; elle s'élargit, se copie et se masque ;
 - les **commandes** (Docker, tests) y apparaissent avec leur sortie : en direct tant qu'elles tournent, puis dépliée sous leur retour. Quand Docker télécharge une image, la console donne son nom, les octets reçus sur le total, le pourcentage et chaque couche terminée. La fenêtre de `start.bat` journalise aussi chaque commande, son code de sortie et sa durée ;
-- une exécution en échec ou arrêtée se **reprend là où elle s'est arrêtée** (bouton sous la demande, ou `POST /api/tasks/{id}/resume`) : les agents terminés gardent leur résultat. Une exécution coupée par la fermeture de l'application est marquée en échec au redémarrage, et se reprend de même ;
+- une exécution en échec ou arrêtée se **reprend là où elle s'est arrêtée** (bouton sous la demande, ou `POST /api/tasks/{id}/resume`) : les agents terminés gardent leur résultat. Une exécution coupée ou en attente à la fermeture de l'application [repart seule au redémarrage](#après-un-redémarrage) ;
 - à la fin, le **Rapport** : issue, durée, actions, jetons et coût, résultat final (et, quand l'API rend `result`, ce JSON mis en forme avec un bouton **Copier**), déroulé, fichiers produits, puis pour chaque agent son résultat, ses décisions, ses obstacles, ses actions et sa mission. Il se télécharge en Markdown ou en HTML, et s'imprime en PDF.
 
 La même chose se fait par l'API :
@@ -216,6 +218,19 @@ Une application déjà exportée garde son ancienne interface : réexportez-la d
 ## Demandes simultanées
 
 À l’export, « Demandes traitées en même temps » fixe combien d’exécutions tournent à la fois (4 par défaut, 32 au plus) ; les autres attendent leur tour. Tous les pipelines de l’application partagent ces places.
+
+## Après un redémarrage
+
+Les exécutions en attente ou coupées **repartent seules**, sous le même identifiant : l’appelant continue de suivre la même adresse. Les étapes finies gardent leur résultat.
+
+Une exception : si une étape interrompue a peut-être **déjà agi** (envoi HTTP non marqué « Cette étape écrit dans une application », script, sous-pipeline, outil ayant accès au réseau ou écrivant dans ses données, agent disposant d’outils), l’exécution reste en échec et dit laquelle. Vérifiez, puis « Reprendre ». Après trois reprises automatiques, une exécution n’est plus relancée seule.
+
+## Beaucoup de demandes
+
+- Envoyez avec `wait: false` (le défaut), suivez l’adresse rendue, et réessayez après le délai indiqué si vous recevez `429`.
+- Choisissez « Jours d’historique gardés » : sans durée, la base grossit sans fin.
+- Marquez les envois « Cette étape écrit dans une application » : une même clé ne part qu’une fois, même après une coupure ou un renvoi de la demande.
+- Avec un modèle local, gardez-le en mémoire (variable `OLLAMA_KEEP_ALIVE=-1` sur la machine d’Ollama) et évitez qu’un second modèle local, par exemple celui qui relit les envois pour la confidentialité, ne le chasse : chaque demande attendrait son rechargement.
 
 ## Plafonds de débit et de taille
 

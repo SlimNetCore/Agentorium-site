@@ -15,6 +15,12 @@ Everything here is **off by default** and set by an administrator, in **Connecto
 
 Next to the conversation button, a microphone button is for dictating: one click to speak, a second to finish. The text is written into the input box, after what is already there; **nothing is sent**, you read it over and then send. Dictation appears together with voice conversation (same setting, same transcription engine).
 
+### The sound bar and the spoken language {#langue}
+
+During dictation and conversation alike, a sound bar scrolls above the input box: its strokes take the accent colour when the level is above the silence threshold. If they stay coloured while you are silent, background noise is preventing the end of the sentence from being detected: click to finish yourself.
+
+Next to it, **Spoken language** tells the transcription engine which language you speak. By default it is the interface language, and the choice is kept on the computer. **Automatic detection** remains possible, but the local engine takes about twice as long. Speaking a language other than the chosen one gives translated or incorrect text, and in conversation it is sent right away.
+
 ### Who transcribes: local engine or external service {#transcription}
 
 **Audio and video** offers two choices. The same setting serves voice and the indexing of recordings and videos in knowledge bases.
@@ -51,7 +57,7 @@ Same card → “Agents can read images”. Agents get the `image_view` tool and
 **Savings on model calls** card.
 
 - **Answer cache**: an identical request (same model, same instructions, same messages) reuses the answer already received, with no new call.
-- **Deferred sending at a lower price**: an agent marked “deferred” goes through OpenAI or Anthropic batches, cheaper, with an answer that may take hours. Not for a chat.
+- **Deferred sending at a lower price**: an agent marked “deferred” goes through OpenAI or Anthropic batches, cheaper, with an answer that may take up to an hour. After that, the request is cancelled and the call fails. Not for a chat.
 
 ## Improving instructions {#amélioration-des-consignes}
 

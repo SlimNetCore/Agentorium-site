@@ -67,9 +67,22 @@ In **harness mode**, an "Agentorium Orchestrator" node is shown while the run is
 
 ### An agent's console {#la-console-dun-agent}
 
-It shows the agent's state, its tokens, its task, its files and its timestamped log. Buttons: **Pause** (this agent only), **Resume the agent**, **Stop everything**. A link opens the full run in "Agent monitoring".
+It shows the agent's state, its tokens, its task, its files and its timestamped log. Buttons: **Stop the agent** and **Pause** (this agent only), **Resume the agent**, **Stop everything**. A link opens the full run in "Agent monitoring".
 
 Open consoles are specific to each pipeline and each instance: you find yours again when you come back.
+
+### Chatting with an agent at work {#le-chat-avec-un-agent-au-travail}
+
+A message comes first: the agent pauses just long enough to answer, then **goes straight back to work**. To hold it, use **Pause**.
+
+Orders are carried out, not merely passed on to the model. The platform recognizes them in French:
+
+| You write | What happens |
+|---|---|
+| « Arrête », « Stop », « Rends la main », « Termine » | the current action is dropped and it uses no more tools: it writes its answer with what it has, and the rest of the pipeline goes on |
+| « Passe à l'étape de test », « Saute la vérification » | the current action is dropped and the request is applied |
+
+Written to the orchestrator, an order also applies to the agents it launched: with « passe à… », they first hand in what they have, then it moves on. Any other wording, including other languages, is read by the model, which can trigger the same commands: its judgement then counts, and a small model may get it wrong. To cut an agent off **without waiting for an answer**, use the **Stop the agent** button. An agent you stopped or sent back is not asked for again by the orchestrator until you write to it again.
 
 ### The right panel {#le-panneau-de-droite}
 
@@ -93,6 +106,7 @@ When an agent is waiting for a person, the request appears on the canvas ("n req
 | **Pause** / **Resume** | Studio bar | the whole pipeline; the current action finishes first |
 | **Stop all** | Studio bar | the run stops; what has been done is kept |
 | **Stop everything** | an agent's console | same |
+| **Stop the agent** | an agent's console, chat (red button) | this agent and the ones it launched; the others go on. In fixed graph mode, agents waiting for its answer do not start. Use **Resume the agent** to restart it |
 | **Stop** | Agent monitoring | same, including for a pending run |
 | **Resume** | Agent monitoring, failed or stopped run | only unfinished agents start again |
 | **Run again unchanged** | Studio bar, Agent monitoring | a new run: same request, same parameters, same attached files, with the current configuration |
@@ -123,6 +137,7 @@ In the Studio, **Trigger** button. The pipeline must be **Active**, and the appl
 | **Message in a Microsoft Teams channel** | like Slack, with 1,000 messages at most |
 | **E-mail received (IMAP)** | checked once a minute; attachments are ignored |
 | **Jira tickets (JQL)** | read once a minute, 50 at most at a time; a ticket already processed is not run again. If the query can return more, sort it (`ORDER BY created DESC`) or narrow it |
+| **New row in a database** | `SELECT` query read once a minute, without modifying anything; at most 20 runs per pass by default; a modified row counts as new ([details](studio.md#déclencheurs)) |
 
 When a trigger's last check has failed (missing folder, rejected token, Jira unreachable), the **Trigger** window gives the reason.
 

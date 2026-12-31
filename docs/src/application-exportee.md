@@ -2,6 +2,15 @@
 
 *Exporter en application autonome* (bouton **Exporter en application** de l'écran Connaissance & Chat ; le bouton « Exporter » du chat, lui, enregistre la conversation) crée un dossier qui fonctionne sans Agentorium : les agents choisis, leurs bases de connaissance indexées et `agentorium-serve`, un serveur qui contient tout. À l'export, on choisit le modèle de langage (celui de chaque agent, ou un seul pour tous), le thème, l'icône et le logo du chat. Le fichier `cles.bat` du dossier reçoit les variables attendues : collez-y votre clé. Chaque agent emporte les bases marquées « dans le chat · exportée » dans le panneau Connaissance.
 
+## Passerelle (proxy) du fournisseur de modèle
+
+Si, dans Agentorium, vous faites passer un fournisseur par une passerelle (Paramètres), l'export la reprend sous la forme d'une variable `AGENTORIUM_ANTHROPIC_URL` (ou `_OPENAI_URL`, `_GEMINI_URL`…) : une ligne de `start.bat` sous Windows, de `cles.sh` sous Linux/macOS, et une variable du dossier `docker`.
+
+- Variable renseignée : la clé est envoyée à cette passerelle.
+- Variable vide ou absente : la clé est envoyée au fournisseur par défaut.
+
+Une variable déjà définie sur la machine l'emporte. Sans cette adresse, une clé qui ne vaut que par la passerelle est refusée par le fournisseur (« invalid x-api-key »).
+
 Ce dossier se livre de trois façons, avec la **même interface de chat**.
 
 | Livraison | Adresse | Usage |

@@ -64,6 +64,8 @@ The settings are in **Connectors & Settings**, **Trust** group.
 | Feature | In one sentence | Read |
 |---|---|---|
 | **Proven figures** | each figure in an answer is looked up in the tool results, the request and the instructions; a figure with no source is flagged, or sent back to the agent | [Trust](confiance.md#chiffres-prouvés) |
+| **Proven references** | each link, address, file name, identifier and date in an answer is looked up the same way; a reference with no source is flagged, or sent back to the agent | [Trust](confiance.md#références-prouvées) |
+| **Answer only with a source** | an option of a base: a question unrelated to it gets "this is not in the documents consulted", without calling the model | [Knowledge bases](skills-knowledge.md#sans-source) |
 | **Delivery contract** | you say what an agent must have delivered (file, size, pages, text); the platform checks for itself and sends the agent back to work | [Trust](confiance.md#contrat-de-livraison) |
 | **Proof record** | a sealed ledger of each run: who, which models, which tools, what went out, which approvals; no content is kept in it | [Trust](confiance.md#dossier-de-preuve) |
 | **Earned autonomy** | the platform counts the approvals a person has given in a row and suggests lifting the request; an administrator decides | [Trust](confiance.md#autonomie-qui-se-gagne) |

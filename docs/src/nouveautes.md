@@ -64,6 +64,8 @@ Les réglages sont dans **Connecteurs & Paramètres**, groupe **Confiance**.
 | Fonction | En une phrase | Lire |
 |---|---|---|
 | **Chiffres prouvés** | chaque chiffre d'une réponse est cherché dans les résultats d'outils, la demande et les consignes ; un chiffre sans source est signalé, ou rendu à l'agent | [Confiance](confiance.md#chiffres-prouvés) |
+| **Références prouvées** | chaque lien, adresse, nom de fichier, identifiant et date d'une réponse est cherché de la même façon ; une référence sans source est signalée, ou rendue à l'agent | [Confiance](confiance.md#références-prouvées) |
+| **Ne répondre qu'avec une source** | option d'une base : une question sans rapport avec elle reçoit « ce n'est pas dans les documents consultés », sans appel au modèle | [Bases de connaissance](skills-knowledge.md#sans-source) |
 | **Contrat de livraison** | vous dites ce qu'un agent doit avoir rendu (fichier, taille, pages, texte) ; la plateforme regarde elle-même et renvoie l'agent au travail | [Confiance](confiance.md#contrat-de-livraison) |
 | **Dossier de preuve** | un registre scellé de chaque exécution : qui, quels modèles, quels outils, ce qui est sorti, quels accords ; aucun contenu n'y est gardé | [Confiance](confiance.md#dossier-de-preuve) |
 | **Autonomie qui se gagne** | la plateforme compte les accords donnés de suite par une personne et propose de lever la demande ; un administrateur décide | [Confiance](confiance.md#autonomie-qui-se-gagne) |

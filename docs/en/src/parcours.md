@@ -12,9 +12,9 @@ Eighteen tutorials, from the simplest to the most complete. The first ten teach 
 <a data-tuto="t4" href="tutoriels/04-memoire.html"><b>4. Memory</b><small>An agent's notes, shared notes · 10 min</small></a>
 <a data-tuto="t5" href="tutoriels/05-skills.html"><b>5. Multiple skills</b><small>Reusable know-how · 15 min</small></a>
 <a data-tuto="t6" href="tutoriels/06-revue.html"><b>6. Review loop</b><small>A writer, a reviewer · 10 min</small></a>
-<a data-tuto="t7" href="tutoriels/07-boucle.html"><b>7. Loop until a condition</b><small>Produce, test, start again · 10 min</small></a>
+<a data-tuto="t7" href="tutoriels/07-boucle.html"><b>7. Loop until a condition</b><small>Produce, test, start again · 15 min</small></a>
 <a data-tuto="t8" href="tutoriels/08-dialogue.html"><b>8. A dialogue between agents</b><small>Debate, negotiate · 10 min</small></a>
-<a data-tuto="t9" href="tutoriels/09-assistant.html"><b>9. Build with the Assistant</b><small>Describing is creating · 10 min</small></a>
+<a data-tuto="t9" href="tutoriels/09-assistant.html"><b>9. Build with the Assistant</b><small>Describing is creating · 5 min</small></a>
 <a data-tuto="t10" href="tutoriels/10-equipe-complexe.html"><b>10. A complete team</b><small>Combine everything, with human approval · 30 min</small></a>
 <a data-tuto="t11" href="tutoriels/11-instances.html"><b>11. One pipeline, several instances</b><small>One folder and its own settings per target · 15 min</small></a>
 <a data-tuto="t12" href="tutoriels/12-sous-agents.html"><b>12. Split the work with sub-agents</b><small>Handle parts in parallel · 15 min</small></a>

@@ -141,12 +141,12 @@ When you export the chat as an application, choose the tools to take along: thos
 
 A pipeline in which a step or an agent's tool list names a custom tool **refuses to start** if the tool is not enabled or if Docker does not respond, and says what to do. The **Health check** (Connectors & Settings → Space → Health check) has a "Custom tools" line: number of active tools and Docker's response.
 
-- **Windows**: Agentorium uses its own engine, under WSL, without Docker Desktop (Health check → *Install Docker*). Its disk is the file `moteur-docker\disque\ext4.vhdx` in the data folder. Once a day, after a Docker command, the platform deletes:
-  - images unused for 7 days; for a tool, only its **last built version** is always kept, and a deleted old version is rebuilt, identically, if it is used again;
+- **Windows**: Agentorium uses its own engine, under WSL, without Docker Desktop (Health check → *Install Docker*). Its disk is the file `moteur-docker\disque\ext4.vhdx` in the data folder. The platform keeps its own footprint in check: at most every six hours while it runs, it removes:
+  - images unused for 7 days, and after **one day** a tool version replaced by a newer one; for a tool that still exists, only its **last built version** is always kept, and a deleted image is rebuilt, identically, if it is used again;
   - stopped containers and unnamed volumes;
   - build cache more than a week old, and beyond 2 GB.
 
-  It then returns the freed space to Windows. **Clean up the engine** (Connectors & Settings → Space → Disk space) does the same cleanup right away. Enabling a new version of a tool removes the images of its old versions; deleting a tool removes its own.
+  It then returns the freed space to Windows. If more than 4 GB of empty space remain that Windows never got back (freed before the disk could return it), the platform tries to recover it in the background: it fills then empties the free space of the machine, never leaving less than 5 GB free on `C:`, which can take several tens of minutes and happens at most once a week. The gain is not always complete. Nothing the machine holds is deleted. **Clean up the engine** (Connectors & Settings → Space → Disk space) does the same cleanup right away. Enabling a new version of a tool removes the images of its old versions; deleting a tool removes its own.
 - **Linux**: the machine's Docker, installed and started, usable by the account that runs Agentorium.
 - **Agentorium in a container**: see [server mode](serveur.md#les-outils-maison-sur-un-serveur).
 

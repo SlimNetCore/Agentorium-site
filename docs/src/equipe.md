@@ -59,7 +59,7 @@ Connecteurs & Paramètres → Espace → *Équipe* → *Membres* (administrateur
 | **Lecteur** | Tout consulter : pipelines, agents, exécutions en direct, historique. |
 | **Opérateur** | En plus : lancer et arrêter des exécutions, répondre aux validations, interroger les bases de connaissance (chat). |
 | **Éditeur** | En plus : créer et modifier agents, pipelines, skills et bases de connaissance ; utiliser l'Assistant (qui crée et modifie pour vous) ; régler un pipeline (paramètres, garde-fous, évaluations). |
-| **Administrateur** | En plus : membres, clés des modèles, connecteurs et connexions, serveurs MCP, déclencheurs e-mail, bases Confluence, réglages de l'espace, sauvegardes. |
+| **Administrateur** | En plus : membres, clés des modèles, connecteurs et connexions, serveurs MCP, déclencheurs e-mail et base de données, bases Confluence, réglages de l'espace, sauvegardes. |
 
 Désactiver un membre ou réinitialiser son mot de passe ferme aussitôt ses sessions. L'espace garde toujours au moins un administrateur actif.
 
@@ -128,7 +128,7 @@ Vous avez construit un pipeline sur votre machine et voulez le donner à l'équi
 - L'espace reçoit une **copie** (pipeline, agents, compétences, liens, réglages du pipeline) sous de nouveaux identifiants. Votre pipeline local ne bouge pas. Si le nom existe déjà dans l'espace, la copie s'appelle « Support (2) » : rien n'est jamais écrasé.
 - **Tout ou rien** : si l'envoi échoue en route, rien n'est resté dans l'espace.
 - **Ne partent pas** : les clés API et jetons, les mémoires des agents et du pipeline, et les réglages de votre machine (espace de travail, bac à sable, accès web). Les serveurs MCP et connexions ne sont pas importés : un administrateur les ajoute dans Paramètres avec leurs jetons. Saisissez les clés des modèles dans les Paramètres de l'espace.
-- Il faut le droit de modifier (éditeur ou administrateur). Un pipeline déclenché par une boîte aux lettres ne peut être publié que par un administrateur.
+- Il faut le droit de modifier (éditeur ou administrateur). Un pipeline déclenché par une boîte aux lettres ou une base de données ne peut être publié que par un administrateur.
 
 ## Votre propre abonnement Claude
 

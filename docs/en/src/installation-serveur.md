@@ -114,8 +114,9 @@ Pipelines, agents, history, settings and knowledge bases are copied; `agentforge
 
 ## 4. Put the server behind HTTPS {#4-mettre-le-serveur-derrière-https}
 
-The server only speaks HTTP. A proxy placed in front of it provides HTTPS.
+At first, the server answers over HTTP. There are two ways to encrypt traffic: a proxy placed in front of it, or the HTTPS built into the server. Choose one or the other, not both.
 
+- **Built-in HTTPS**: start with `--tls-cert` and `--tls-key` (your certificate) or `--tls auto` (certificate created on the spot, to be trusted once on each computer). See [HTTPS and database encryption](reseau-et-chiffrement.md#https).
 - **Caddy provided**: nothing more to do than the `https` profile above.
 - **Your own proxy**: it must let through the `/api/live` **WebSocket**, which carries the live display, and **write the visitor's address itself** in the `X-Forwarded-For` header. With nginx: `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`. With HAProxy: `option forwardfor`. Without this, a visitor can announce any address they like and escape the limit on sign-in attempts.
 - **Proxy on another machine**: set `AGENTORIUM_TRUSTED_PROXIES` (`private`, or the list of the proxy's addresses). Without this, the server does not believe the source address announced by the proxy, and the limit on sign-in attempts applies to the proxy as a whole.

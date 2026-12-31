@@ -47,6 +47,27 @@ Each answer cites its sources `[n]`; click a number to find the excerpt.
 
 Conversations (30 at most per agent and per member, 2 MB each) are saved on the application side: each member finds their own. In the local application, the old history is taken over once; in a team workspace it stays in place, with no known owner, and is not taken over.
 
+### Answer only with a source {#sans-source}
+
+A search always ranks excerpts, even when the question has nothing to do with the base. The model then receives off-topic excerpts and may answer from memory, confidently. This option cuts that case off at the root: **when the question has nothing to do with the base, the model is not called.** The chat itself answers "This is not in the documents consulted", lists the closest excerpts for information, and records the question in the base's **unanswered questions**.
+
+**Turning it on.** In a base's window (creation or editing), check **Answer only with a source**. It is off by default. The base then carries the "source required" badge. The option travels with the base into an exported application.
+
+**How the platform decides.** No language model takes part. Once per base, the platform measures its **background noise**: how close the base comes to twenty everyday sentences unrelated to it (a recipe, the weather, a sports result). A question is refused only if two signals agree:
+
+1. its best excerpt is no closer than that background noise;
+2. no important word of the question appears in the excerpts kept, nor in their file names.
+
+When in doubt, the question goes to the model, as without the option. The measure is taken again when the base's content or its embedding model changes.
+
+**Limits to know:**
+
+- the option stops an **off-topic** question, not an on-topic question whose answer is missing: that one goes to the model, which is instructed to say it does not know;
+- no effect on a base of fewer than 20 excerpts, on a follow-up question in a conversation, when you picked excerpts or files yourself, or when the agent has tools of its own (it can search elsewhere);
+- a question about the base itself ("how many documents?", "summarize this folder") is never refused;
+- when several bases are queried, all of them must have the option;
+- with the "Hash" embedding (no model), the measure is unreliable: prefer a real embedding model.
+
 ### Source monitoring {#surveillance-des-sources}
 
 Each knowledge base is kept up to date from its source, without you having to click "Index". The **mode** is chosen knowledge base by knowledge base in the knowledge panel (**Mode** list):

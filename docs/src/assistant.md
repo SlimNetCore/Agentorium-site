@@ -26,8 +26,7 @@ Sur un espace d'équipe, chaque membre ne voit **que ses propres conversations**
 
 ## Une conversation par pipeline
 
-Dans le panneau Assistant du Studio, une conversation est rattachée au pipeline affiché (tant que la case
-« Contexte » est cochée). Un bandeau le rappelle : « Conversation sur « … » ».
+Dans le panneau Assistant du Studio, une conversation est rangée avec le pipeline affiché. Un bandeau le rappelle : « Conversation sur « … » ». Ranger n'est pas tout y rapporter : l'Assistant ne lit et n'analyse ce pipeline que si votre demande le **désigne** (voir ci-dessous).
 
 - Changer de pipeline affiche la conversation de ce pipeline, ou une page blanche s'il n'en a pas encore.
 - La conversation de l'autre pipeline continue en arrière-plan. Elle ne reçoit rien de ce que vous écrivez ici.
@@ -38,9 +37,19 @@ Dans le panneau Assistant du Studio, une conversation est rattachée au pipeline
   « Accepter les modifications ». En mode autonome, sans personne pour répondre, l'action est refusée.
 - Ce que la conversation a créé elle-même, et un agent qui n'est dans aucun pipeline, restent libres.
 
-Limites : une conversation ouverte depuis l'écran Assistant, ou avec « Contexte » décoché, reste générale et
-n'a pas ce verrou. Seul le pipeline est retenu, pas l'instance. Les messages mis en file d'attente partent quand
-leur conversation est de nouveau affichée.
+- Une demande de **création** (« crée un nouveau pipeline… ») part de zéro. Une fois le pipeline créé, la conversation le suit : « ajoute un agent » parle de lui, et le panneau l'ouvre dans le Studio.
+
+Limites : une conversation ouverte depuis l'écran Assistant sans désigner de pipeline reste générale et n'a pas ce verrou. Seul le pipeline est retenu, pas l'instance. Les messages mis en file d'attente partent quand leur conversation est de nouveau affichée.
+
+## Ce qui accompagne votre message {#ce-qui-accompagne-votre-message}
+
+Le pipeline ouvert dans le Studio n'est joint que si vous le désignez : son nom, `@`, ou « ce pipeline », « cet agent », « ici ». Une **pastille** au-dessus de la saisie montre ce qui partira, avec l'instance affichée quand il y en a.
+
+- La croix de la pastille le retire pour ce message.
+- **+ ce pipeline** le joint d'un clic quand votre phrase ne le désigne pas.
+- Quand l'Assistant ne sait pas de quel pipeline ou agent vous parlez, il le demande et propose les réponses en boutons.
+
+**Nouveau sujet.** Dans une conversation déjà commencée, si vous demandez à créer un pipeline ou si vous en nommez un autre, l'Assistant propose **Envoyer à part** : le message ouvre une nouvelle conversation, sans l'historique de celle-ci, donc avec moins de jetons dépensés. Vous pouvez l'ignorer et envoyer normalement. Ce repérage se fait sur les mots de la phrase : il peut manquer un changement de sujet dit autrement.
 
 ## Modes : qui décide des modifications
 
@@ -96,7 +105,7 @@ Le trombone, `Ctrl+V` ou un glisser-déposer joignent des fichiers au message : 
 
 ## L'Assistant à côté de n'importe quel écran
 
-Un bouton rond, en bas à droite, ouvre l'Assistant à côté de l'écran en cours. La case de contexte indique sur quoi il travaille : « Contexte : pipeline « … » · instance « … » ». Dans le Studio, chaque pipeline a sa conversation : changer de pipeline affiche la sienne, l'autre continue en arrière-plan.
+Un bouton rond, en bas à droite, ouvre l'Assistant à côté de l'écran en cours. Le panneau **s'élargit** en faisant glisser son bord (ou avec les flèches du clavier ; double-clic : largeur d'origine), et la largeur est gardée. Dans le Studio, chaque pipeline a sa conversation : changer de pipeline affiche la sienne, l'autre continue en arrière-plan.
 
 ## Ce que l'Assistant sait faire
 

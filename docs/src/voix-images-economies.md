@@ -4,7 +4,9 @@ Tout ce qui suit est **éteint au départ** et se règle par un administrateur, 
 
 ## Voix dans les chats
 
-Carte **Voix, images et consignes** → « Conversation vocale dans les chats ». Un bouton micro apparaît dans l'Assistant, le chat des bases de connaissance et les applications exportées. La voix est transcrite par le moteur choisi dans **Audio et vidéo** (tant que rien ne transcrit, le micro reste caché).
+Carte **Voix, images et consignes** → « Conversation vocale dans les chats ». Les boutons de la voix apparaissent dans l'Assistant, le chat des bases de connaissance et les applications exportées. La voix est transcrite par le moteur choisi dans **Audio et vidéo** (tant que rien ne transcrit, le micro reste caché).
+
+Deux boutons : la **dictée** (micro) écrit vos paroles dans la zone de saisie, que vous relisez avant d'envoyer ; la **conversation vocale** (personne qui parle) envoie et lit la réponse, comme décrit ci-dessous. Dans une application exportée, ils s'appellent « Dicter » et « Parler ».
 
 - **Lecture au fil de la réponse** : la réponse est lue phrase par phrase pendant qu'elle s'écrit, avec une voix installée sur le poste. Les voix en ligne du navigateur, qui envoient le texte à leur éditeur, ne servent que si l'administrateur les admet.
 - **Couper la parole** : parlez pendant la lecture ou la réponse. La lecture se tait ; dans le chat, la réponse en cours est arrêtée et votre nouvelle question part. L'Assistant, lui, finit son action et votre message attend son tour. Dire « stop » arrête sans rien envoyer. Avec des haut-parleurs forts, il peut falloir parler plus fort qu'eux : un casque évite cela.
@@ -14,6 +16,12 @@ Carte **Voix, images et consignes** → « Conversation vocale dans les chats »
 ### Dictée {#dictée}
 
 À côté du bouton de conversation, un bouton micro sert à dicter : un clic pour parler, un second pour terminer. Le texte s'écrit dans la zone de saisie, à la suite de ce qui y est déjà ; **rien n'est envoyé**, vous relisez puis vous envoyez. La dictée apparaît avec la conversation vocale (même réglage, même moteur de transcription).
+
+### La barre de son et la langue parlée {#langue}
+
+Pendant la dictée comme pendant la conversation, une barre de son défile au-dessus de la zone de saisie : ses traits prennent la couleur d'accent quand le niveau dépasse le seuil du silence. S'ils restent colorés alors que vous vous taisez, le bruit de fond empêche de détecter la fin de la phrase : cliquez pour terminer vous-même.
+
+À côté, **Langue parlée** annonce votre langue au moteur de transcription. Par défaut, c'est celle de l'interface, et le choix est gardé sur le poste. **Détection automatique** reste possible, mais le moteur local met environ deux fois plus de temps. Parler une autre langue que celle choisie donne un texte traduit ou incorrect, et en conversation il part aussitôt.
 
 ### Qui transcrit : moteur local ou service externe {#transcription}
 
@@ -51,7 +59,7 @@ Même carte → « Lecture d'images par les agents ». Les agents reçoivent l'o
 Carte **Économies sur les appels aux modèles**.
 
 - **Cache de réponses** : une demande identique (même modèle, même consigne, mêmes messages) reprend la réponse déjà reçue, sans nouvel appel.
-- **Envoi différé à prix réduit** : l'agent marqué « différé » passe par les envois groupés d'OpenAI ou d'Anthropic, moins chers, avec une réponse qui peut prendre plusieurs heures. Ne convient pas à un chat.
+- **Envoi différé à prix réduit** : l'agent marqué « différé » passe par les envois groupés d'OpenAI ou d'Anthropic, moins chers, avec une réponse qui peut prendre jusqu'à une heure. Au-delà, la demande est annulée et l'appel échoue. Ne convient pas à un chat.
 
 ## Amélioration des consignes
 

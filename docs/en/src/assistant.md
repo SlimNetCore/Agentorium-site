@@ -26,8 +26,7 @@ In a team workspace, each member only sees **their own conversations** in this s
 
 ## One conversation per pipeline {#une-conversation-par-pipeline}
 
-In the Studio's Assistant panel, a conversation is attached to the pipeline shown (as long as the
-"Context" box is checked). A banner reminds you: "Conversation about "…"".
+In the Studio's Assistant panel, a conversation is filed with the pipeline shown. A banner reminds you: "Conversation about "…"". Filing it there does not mean everything refers to it: the Assistant only reads and analyses that pipeline when your request **designates** it (see below).
 
 - Switching pipelines shows that pipeline's conversation, or a blank page if it has none yet.
 - The other pipeline's conversation continues in the background. It receives nothing you write here.
@@ -38,9 +37,19 @@ In the Studio's Assistant panel, a conversation is attached to the pipeline show
   "Accept edits" mode. In autonomous mode, with no one to answer, the action is refused.
 - What the conversation created itself, and an agent that is in no pipeline, remain free.
 
-Limits: a conversation opened from the Assistant screen, or with "Context" unchecked, stays general and
-does not have this lock. Only the pipeline is remembered, not the instance. Queued messages are sent when
-their conversation is shown again.
+- A request to **create** something ("create a new pipeline…") starts from scratch. Once the pipeline exists, the conversation follows it: "add an agent" refers to it, and the panel opens it in the Studio.
+
+Limits: a conversation opened from the Assistant screen without designating a pipeline stays general and does not have this lock. Only the pipeline is remembered, not the instance. Queued messages are sent when their conversation is shown again.
+
+## What goes with your message {#ce-qui-accompagne-votre-message}
+
+The pipeline open in the Studio is attached only when you designate it: its name, `@`, or "this pipeline", "this agent", "here". A **chip** above the input shows what will be sent, with the instance on screen when there is one.
+
+- The cross on the chip removes it for this message.
+- **+ this pipeline** attaches it in one click when your sentence does not designate it.
+- When the Assistant does not know which pipeline or agent you mean, it asks and offers the answers as buttons.
+
+**New topic.** In a conversation already under way, if you ask to create a pipeline or name another one, the Assistant offers **Send separately**: the message opens a new conversation, without this one's history, so fewer tokens are spent. You can ignore it and send as usual. This is detected from the words of the sentence: it can miss a change of topic said another way.
 
 ## Modes: who decides on changes {#modes--qui-décide-des-modifications}
 
@@ -96,7 +105,7 @@ The paperclip, `Ctrl+V` or drag and drop attach files to the message: 10 at most
 
 ## The Assistant next to any screen {#lassistant-à-côté-de-nimporte-quel-écran}
 
-A round button at the bottom right opens the Assistant next to the current screen. The context box shows what it is working on: "Context: pipeline "…" · instance "…"". In the Studio, each pipeline has its own conversation: switching pipelines shows its conversation, and the other one continues in the background.
+A round button, bottom right, opens the Assistant beside the current screen. The panel can be **widened** by dragging its edge (or with the arrow keys; double-click: original width), and the width is kept. In the Studio, each pipeline has its own conversation: switching pipelines shows its own, the other one carries on in the background.
 
 ## What the Assistant can do {#ce-que-lassistant-sait-faire}
 

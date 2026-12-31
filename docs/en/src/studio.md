@@ -36,6 +36,7 @@ The Studio has two tabs, **Pipeline** and **Skills**. The bar keeps the pipeline
 | | **Shared memory** | The notes shared by the pipeline's agents |
 | | **Trigger** | Run automatically ([details](#déclencheurs)) |
 | | **History** | Versions of the pipeline, go back to an earlier one |
+| | **Comments** | Leave a remark on the pipeline or on one of its agents, and mark it as handled; the button shows how many are still open ([see](equipe.md#commentaires-sur-un-pipeline)) |
 | | **To all** | Send a message to all agents at work |
 | | **Instances** | Create and manage [instances](instances.md) |
 | **Share** | **Export** | Export the pipeline, or turn it into a standalone application |
@@ -79,6 +80,7 @@ An "Active" pipeline can start on its own. The **Trigger** button offers:
 | **Message in a Microsoft Teams channel** | A message posted in the channel (can be filtered by keyword); the result can be posted in the channel |
 | **E-mail received (IMAP)** | A new message in the mailbox (can be filtered by sender and subject); sender, subject and text become the request |
 | **Jira tickets (JQL)** | A ticket matching the query, only once per ticket |
+| **New row in a database** | A row never seen before in the result of an SQL query; the row becomes the request |
 
 **Slack**: create an app on api.slack.com with the `channels:history` (`groups:history` for a private channel) and `chat:write` scopes, install it in the workspace, invite the bot to the channel, then paste its token (`xoxb-…`) and the channel ID. The channel is read once a minute.
 
@@ -86,7 +88,20 @@ An "Active" pipeline can start on its own. The **Trigger** button offers:
 
 **E-mail**: enter the IMAP server (encrypted connection, port 993), the user name and a password — Gmail, Outlook and most providers require an "app password". The mailbox is read once a minute in read-only mode: nothing is marked as read, moved or deleted. Attachments are ignored.
 
-In all cases, messages already there when you turn the trigger on do not start anything, the same message is never processed twice, and the test button checks access before saving. If a check fails (token rejected, server unreachable…), the error is shown at the top of the Trigger window.
+**Database**: choose SQLite (a file), PostgreSQL or MySQL (an address without the password; the password is kept separately, with the secrets), then write the **Watched query**, for example:
+
+```sql
+SELECT id, subject FROM request WHERE status = 'new'
+```
+
+- The database is read once a minute and never modified: only a `SELECT` query is accepted. **Test the query** shows the first row without starting anything.
+- Each new row starts a run. An **instruction placed before the row** tells the agent what to do with it.
+- **A row in which a value changes counts as new**, and so does a row that leaves the result and then comes back. If a change must not start anything again, select only the columns that identify the event, such as the ID.
+- By default, 500 rows are read per pass and at most 20 runs are started; the rest start on the next passes. If the query can return more rows, narrow it or sort it, most recent first: rows beyond the limit are not seen.
+- Changing the database or the query starts afresh: rows already there do not start anything.
+- In a team workspace, only an administrator chooses the database, and an SQLite file must be in the server's workspace.
+
+In all cases, messages and rows already there when you turn the trigger on do not start anything, the same message is never processed twice, and the test button checks access before saving. If a check fails (token rejected, server unreachable…), the error is shown at the top of the Trigger window.
 
 ## Declared inputs {#entrées-déclarées}
 

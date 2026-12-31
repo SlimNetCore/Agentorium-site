@@ -59,7 +59,7 @@ Connectors & Settings → Space → *Team* → *Members* (administrators only): 
 | **Reader** | View everything: pipelines, agents, live runs, history. |
 | **Operator** | In addition: start and stop runs, answer approvals, query knowledge bases (chat). |
 | **Editor** | In addition: create and edit agents, pipelines, skills and knowledge bases; use the Assistant (which creates and edits for you); tune a pipeline (parameters, guardrails, evaluations). |
-| **Administrator** | In addition: members, model keys, connectors and connections, MCP servers, email triggers, Confluence bases, workspace settings, backups. |
+| **Administrator** | In addition: members, model keys, connectors and connections, MCP servers, email and database triggers, Confluence bases, workspace settings, backups. |
 
 Disabling a member or resetting their password closes their sessions immediately. The workspace always keeps at least one active administrator.
 
@@ -128,7 +128,7 @@ You built a pipeline on your machine and want to give it to the team: in the des
 - The workspace receives a **copy** (pipeline, agents, skills, links, pipeline settings) under new identifiers. Your local pipeline does not change. If the name already exists in the workspace, the copy is called "Support (2)": nothing is ever overwritten.
 - **All or nothing**: if the upload fails partway, nothing is left in the workspace.
 - **Not sent**: API keys and tokens, the memories of the agents and of the pipeline, and your machine's settings (workspace, sandbox, web access). MCP servers and connections are not imported: an administrator adds them in Settings with their tokens. Enter the model keys in the workspace's Settings.
-- You need permission to edit (editor or administrator). A pipeline triggered by a mailbox can only be published by an administrator.
+- You need permission to edit (editor or administrator). A pipeline triggered by a mailbox or a database can only be published by an administrator.
 
 ## Your own Claude subscription {#votre-propre-abonnement-claude}
 

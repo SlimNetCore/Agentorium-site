@@ -114,8 +114,9 @@ Pipelines, agents, historique, réglages et bases de connaissance sont recopiés
 
 ## 4. Mettre le serveur derrière HTTPS
 
-Le serveur ne parle que HTTP. Un proxy placé devant lui fournit le HTTPS.
+Au départ, le serveur répond en HTTP. Deux façons de chiffrer les échanges : un proxy placé devant lui, ou le HTTPS intégré au serveur. Choisissez l'une ou l'autre, pas les deux.
 
+- **HTTPS intégré** : démarrez avec `--tls-cert` et `--tls-key` (votre certificat) ou `--tls auto` (certificat créé sur place, à accepter une fois sur chaque poste). Voir [HTTPS et chiffrement de la base](reseau-et-chiffrement.md#https).
 - **Caddy fourni** : rien d'autre à faire que le profil `https` ci-dessus.
 - **Votre propre proxy** : il doit laisser passer la **WebSocket** `/api/live`, qui porte l'affichage en direct, et **écrire lui-même** l'adresse du visiteur dans l'en-tête `X-Forwarded-For`. Avec nginx : `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`. Avec HAProxy : `option forwardfor`. Sans cela, un visiteur annonce l'adresse de son choix et échappe à la limite des tentatives de connexion.
 - **Proxy sur une autre machine** : réglez `AGENTORIUM_TRUSTED_PROXIES` (`private`, ou la liste des adresses du proxy). Sans cela, le serveur ne croit pas l'adresse d'origine annoncée par le proxy, et la limite des tentatives de connexion s'applique au proxy entier.

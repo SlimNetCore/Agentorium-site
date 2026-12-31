@@ -67,9 +67,22 @@ En **mode harnais**, un nœud « Orchestrateur Agentorium » s'affiche tant que 
 
 ### La console d'un agent
 
-Elle montre l'état de l'agent, ses jetons, sa tâche, ses fichiers et son journal horodaté. Boutons : **Pause** (cet agent seulement), **Reprendre l'agent**, **Tout arrêter**. Un lien ouvre l'exécution complète dans « Suivi des agents ».
+Elle montre l'état de l'agent, ses jetons, sa tâche, ses fichiers et son journal horodaté. Boutons : **Arrêter l'agent** et **Pause** (cet agent seulement), **Reprendre l'agent**, **Tout arrêter**. Un lien ouvre l'exécution complète dans « Suivi des agents ».
 
 Les consoles ouvertes sont propres à chaque pipeline et à chaque instance : on retrouve les siennes en y revenant.
+
+### Le chat avec un agent au travail
+
+Un message passe avant tout : l'agent s'interrompt le temps de répondre, puis **reprend aussitôt**. Pour le retenir, utilisez **Pause**.
+
+Les ordres sont exécutés, et non pas seulement transmis au modèle :
+
+| Vous écrivez | Ce qui se passe |
+|---|---|
+| « Arrête », « Stop », « Rends la main », « Termine » | l'action en cours est abandonnée et il n'utilise plus d'outil : il rédige sa réponse avec ce qu'il a, et la suite du pipeline continue |
+| « Passe à l'étape de test », « Saute la vérification » | l'action en cours est abandonnée et la demande est appliquée |
+
+Écrit à l'orchestrateur, l'ordre vaut pour les agents qu'il a lancés : avec « passe à… », ils rendent d'abord ce qu'ils ont, puis il enchaîne. Une autre tournure (« c'est bon, laisse tomber ») est lue par le modèle, qui peut déclencher les mêmes commandes : son jugement compte alors, et un petit modèle peut se tromper. « Arrête de relancer les tests » reste une consigne, pas un arrêt. Pour couper un agent **sans attendre de réponse**, utilisez le bouton **Arrêter l'agent**. Un agent que vous avez arrêté ou renvoyé n'est pas redemandé par l'orchestrateur tant que vous ne lui écrivez pas de nouveau.
 
 ### Le panneau de droite
 
@@ -93,6 +106,7 @@ Quand un agent attend une personne, la demande apparaît sur le canevas (« n de
 | **Pause** / **Reprendre** | barre du Studio | tout le pipeline ; l'action en cours se termine d'abord |
 | **Arrêter tout** | barre du Studio | l'exécution s'arrête ; ce qui est fait est gardé |
 | **Tout arrêter** | console d'un agent | idem |
+| **Arrêter l'agent** | console d'un agent, chat (bouton rouge) | cet agent et ceux qu'il a lancés ; les autres continuent. En graphe fixe, les agents qui attendent sa réponse ne démarrent pas. Il se reprend par **Reprendre l'agent** |
 | **Arrêter** | Suivi des agents | idem, y compris pour une exécution en attente |
 | **Reprendre** | Suivi des agents, exécution en échec ou arrêtée | seuls les agents non terminés repartent |
 | **Relancer à l'identique** | barre du Studio, Suivi des agents | une nouvelle exécution : même demande, mêmes paramètres, mêmes fichiers joints, sur la configuration actuelle |
@@ -123,6 +137,7 @@ Dans le Studio, bouton **Déclencheur**. Le pipeline doit être **Actif**, et l'
 | **Message dans un canal Microsoft Teams** | comme Slack, avec 1 000 messages au plus |
 | **E-mail reçu (IMAP)** | relevé une fois par minute ; les pièces jointes sont ignorées |
 | **Tickets Jira (JQL)** | lus une fois par minute, 50 au plus à la fois ; un ticket déjà traité n'est pas relancé. Si la requête peut en rendre davantage, triez-la (`ORDER BY created DESC`) ou restreignez-la |
+| **Nouvelle ligne dans une base de données** | requête `SELECT` lue une fois par minute, sans rien modifier ; 20 exécutions au plus par passage au départ ; une ligne modifiée compte comme nouvelle ([détail](studio.md#déclencheurs)) |
 
 Quand le dernier passage d'un déclencheur a échoué (dossier absent, jeton refusé, Jira injoignable), la fenêtre **Déclencheur** en donne la raison.
 

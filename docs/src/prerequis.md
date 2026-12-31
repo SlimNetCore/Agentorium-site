@@ -79,7 +79,7 @@ Voir [Les fournisseurs de modèles](providers.md) pour le détail.
 En plus de ce qui précède :
 
 - une machine serveur (Linux conseillé) et un **nom de domaine** si le serveur est joint depuis d'autres machines ;
-- un moyen de servir en **HTTPS** : le serveur lui-même ne parle que HTTP ; un proxy Caddy est fourni et obtient le certificat tout seul ;
+- un moyen de servir en **HTTPS** : le proxy Caddy fourni, qui obtient le certificat tout seul, votre propre proxy, ou le [HTTPS intégré au serveur](reseau-et-chiffrement.md#https), avec votre certificat ou un certificat créé sur place ;
 - le choix de la base : **SQLite** (par défaut, rien à installer) ou **PostgreSQL** avec l'extension `pgvector` pour les bases de connaissance ;
 - trois secrets à générer : le jeton d'installation, la clé maîtresse et, si le serveur est ouvert au réseau, la clé d'API.
 

@@ -47,6 +47,27 @@ Chaque réponse cite ses sources `[n]` ; cliquez un numéro pour retrouver l'ext
 
 Les conversations (30 au plus par agent et par membre, 2 Mo chacune) sont enregistrées côté application : chaque membre retrouve les siennes. En application locale, l'ancien historique est repris une fois ; sur un espace d'équipe il reste en place, sans propriétaire connu, et n'est pas repris.
 
+### Ne répondre qu'avec une source {#sans-source}
+
+Une recherche classe toujours des extraits, même quand la question n'a aucun rapport avec la base. Le modèle reçoit alors des extraits hors sujet et peut répondre de mémoire, avec assurance. Cette option coupe ce cas à la racine : **quand la question n'a aucun rapport avec la base, le modèle n'est pas appelé.** Le chat répond lui-même « Ce n'est pas dans les documents consultés », liste les extraits les plus proches à titre indicatif, et note la question dans les **questions sans réponse** de la base.
+
+**L'allumer.** Dans la fenêtre d'une base (création ou modification), cochez **Ne répondre qu'avec une source**. Elle est éteinte au départ. La base porte alors la pastille « source exigée ». L'option suit la base dans une application exportée.
+
+**Comment la plateforme décide.** Aucun modèle de langage n'intervient. Une fois par base, la plateforme mesure son **bruit de fond** : à quelle distance la base répond à vingt phrases de la vie courante, sans rapport avec elle (une recette, la météo, un résultat sportif). Une question est refusée seulement si deux signaux sont d'accord :
+
+1. son meilleur extrait n'est pas plus proche que ce bruit de fond ;
+2. aucun mot important de la question ne figure dans les extraits retenus ni dans leurs noms de fichiers.
+
+Dans le doute, la question passe au modèle, comme sans l'option. La mesure est refaite quand le contenu de la base ou son modèle d'embedding change.
+
+**Limites à connaître :**
+
+- l'option arrête une question **hors sujet**, pas une question dans le sujet dont la réponse manque : celle-là passe au modèle, qui a pour consigne de dire qu'il ne sait pas ;
+- sans effet sur une base de moins de 20 extraits, sur une question de suivi dans une conversation, quand vous avez choisi vous-même des extraits ou des fichiers, et quand l'agent a des outils à lui (il peut chercher ailleurs) ;
+- une question sur la base elle-même (« combien de documents ? », « résume ce dossier ») n'est jamais refusée ;
+- quand plusieurs bases sont interrogées, il faut que toutes aient l'option ;
+- avec l'embedding « Hash » (sans modèle), la mesure est peu fiable : préférez un vrai modèle d'embedding.
+
 ### Surveillance des sources
 
 Chaque base est tenue à jour depuis sa source, sans que vous ayez à cliquer sur « Indexer ». Le **mode** se choisit base par base dans le panneau de connaissance (liste **Mode**) :

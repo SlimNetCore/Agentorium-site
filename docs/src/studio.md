@@ -36,6 +36,7 @@ Le Studio a deux onglets, **Pipeline** et **Skills**. La barre garde le choix du
 | | **Mémoire commune** | Les notes partagées par les agents du pipeline |
 | | **Déclencheur** | Lancer automatiquement ([détail](#déclencheurs)) |
 | | **Historique** | Versions du pipeline, retour en arrière |
+| | **Commentaires** | Laisser une remarque sur le pipeline ou sur un de ses agents, et la marquer comme traitée ; le bouton affiche combien restent à traiter ([voir](equipe.md#commentaires-sur-un-pipeline)) |
 | | **À tous** | Envoyer un message à tous les agents au travail |
 | | **Instances** | Créer et gérer les [instances](instances.md) |
 | **Partager** | **Exporter** | Exporter le pipeline, ou en faire une application autonome |
@@ -79,6 +80,7 @@ Un pipeline « Actif » peut partir tout seul. Le bouton **Déclencheur** propos
 | **Message dans un canal Microsoft Teams** | Un message posté dans le canal (filtrable par mot-clé) ; le résultat peut être posté dans le canal |
 | **E-mail reçu (IMAP)** | Un nouveau message dans la boîte (filtrable par expéditeur et objet) ; expéditeur, objet et texte deviennent la consigne |
 | **Tickets Jira (JQL)** | Un ticket correspondant à la requête, une seule fois par ticket |
+| **Nouvelle ligne dans une base de données** | Une ligne jamais vue dans le résultat d'une requête SQL ; la ligne devient la consigne |
 
 **Slack** : créez une application sur api.slack.com avec les droits `channels:history` (`groups:history` pour un canal privé) et `chat:write`, installez-la dans l'espace de travail, invitez le bot dans le canal, puis collez son jeton (`xoxb-…`) et l'identifiant du canal. Le canal est lu une fois par minute.
 
@@ -86,7 +88,20 @@ Un pipeline « Actif » peut partir tout seul. Le bouton **Déclencheur** propos
 
 **E-mail** : indiquez le serveur IMAP (connexion chiffrée, port 993), l'identifiant et un mot de passe — Gmail, Outlook et la plupart des fournisseurs exigent un « mot de passe d'application ». La boîte est lue une fois par minute en lecture seule : rien n'est marqué comme lu, ni déplacé, ni supprimé. Les pièces jointes sont ignorées.
 
-Dans tous les cas, les messages déjà présents au moment de l'activation ne déclenchent rien, un même message n'est jamais traité deux fois, et le bouton de test vérifie l'accès avant d'enregistrer. Si un passage échoue (jeton refusé, serveur injoignable…), l'erreur s'affiche en haut de la fenêtre Déclencheur.
+**Base de données** : choisissez SQLite (un fichier), PostgreSQL ou MySQL (une adresse sans mot de passe ; le mot de passe est gardé à part, dans les secrets), puis écrivez la **Requête surveillée**, par exemple :
+
+```sql
+SELECT id, objet FROM demande WHERE etat = 'nouvelle'
+```
+
+- La base est lue une fois par minute, jamais modifiée : seule une requête `SELECT` est acceptée. **Tester la requête** montre la première ligne sans rien lancer.
+- Chaque ligne nouvelle lance une exécution. Une **Consigne placée avant la ligne** dit à l'agent quoi en faire.
+- **Une ligne dont une valeur change compte comme nouvelle**, de même qu'une ligne qui sort du résultat puis y revient. Si une modification ne doit rien relancer, ne sélectionnez que les colonnes qui identifient l'événement, comme l'identifiant.
+- Au départ, 500 lignes sont lues à chaque passage et 20 exécutions lancées au plus ; le reste part aux passages suivants. Si la requête peut rendre plus de lignes, restreignez-la ou triez-la, les plus récentes d'abord : les lignes au-delà de la limite ne sont pas vues.
+- Changer de base ou de requête repart de zéro : les lignes déjà là ne lancent rien.
+- Dans un espace d'équipe, seul un administrateur choisit la base, et un fichier SQLite doit se trouver dans l'espace de travail du serveur.
+
+Dans tous les cas, les messages et les lignes déjà présents au moment de l'activation ne déclenchent rien, un même message n'est jamais traité deux fois, et le bouton de test vérifie l'accès avant d'enregistrer. Si un passage échoue (jeton refusé, serveur injoignable…), l'erreur s'affiche en haut de la fenêtre Déclencheur.
 
 ## Entrées déclarées
 
