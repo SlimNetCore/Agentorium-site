@@ -1,0 +1,764 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:05.004
+Chapitre quinze : faire travailler vos agents en dehors de votre fenêtre.
+
+00:00:05.324 --> 00:00:09.262
+Nous verrons le serveur, les deux applications exportées, puis l'espace
+
+00:00:09.262 --> 00:00:09.761
+d'équipe.
+
+00:00:10.867 --> 00:00:14.719
+Vous concevez dans l'application de bureau. Ensuite, quatre usages sont
+
+00:00:14.719 --> 00:00:15.261
+possibles.
+
+00:00:15.581 --> 00:00:19.528
+Le serveur sans interface exécute vos pipelines sans fenêtre.
+
+00:00:19.848 --> 00:00:23.475
+Le chat exporté répond aux personnes à partir de vos documents.
+
+00:00:23.795 --> 00:00:27.315
+Le pipeline exporté reçoit une demande et rend un résultat.
+
+00:00:27.635 --> 00:00:31.475
+L'espace d'équipe fait travailler plusieurs personnes sur les mêmes agents.
+
+00:00:32.567 --> 00:00:37.273
+Le serveur exécute vos pipelines avec le même moteur que votre poste, dans
+
+00:00:37.273 --> 00:00:39.372
+un conteneur ou en tâche de fond.
+
+00:00:39.692 --> 00:00:43.656
+Les planifications et déclencheurs tournent, et d'autres logiciels peuvent
+
+00:00:43.656 --> 00:00:44.620
+lancer et valider.
+
+00:00:44.940 --> 00:00:48.527
+Une échéance manquée pendant un arrêt est rattrapée par une seule
+
+00:00:48.527 --> 00:00:49.079
+exécution.
+
+00:00:50.167 --> 00:00:54.361
+Pour reprendre vos pipelines, copiez la base de votre poste, application
+
+00:00:54.361 --> 00:00:56.225
+fermée ou depuis une sauvegarde.
+
+00:00:56.545 --> 00:01:00.413
+Les clés et les jetons n'y sont pas : le serveur les lit dans des variables
+
+00:01:00.413 --> 00:01:01.239
+d'environnement.
+
+00:01:02.333 --> 00:01:07.206
+Tout tient par défaut dans un fichier SQLite. PostgreSQL permet à plusieurs
+
+00:01:07.206 --> 00:01:09.480
+serveurs de se partager le travail.
+
+00:01:09.800 --> 00:01:13.725
+Une commande y recopie vos données, sans modifier le fichier d'origine.
+
+00:01:14.045 --> 00:01:18.079
+Activez la sauvegarde quotidienne, éteinte au départ, et gardez aussi le
+
+00:01:18.079 --> 00:01:19.144
+dossier de données.
+
+00:01:19.464 --> 00:01:23.258
+Pour restaurer, arrêtez tous les serveurs : l'ancien contenu est d'abord
+
+00:01:23.258 --> 00:01:23.837
+enregistré.
+
+00:01:24.157 --> 00:01:28.528
+Les exécutions en cours au moment de la sauvegarde sont alors en échec, à
+
+00:01:28.528 --> 00:01:29.725
+reprendre à la main.
+
+00:01:30.833 --> 00:01:34.716
+Une machine peut héberger plusieurs organisations, chacune avec son
+
+00:01:34.716 --> 00:01:37.788
+domaine, ses comptes et ses clés, sans rien partager.
+
+00:01:38.108 --> 00:01:41.308
+Sans jeton d'installation, aucun premier compte ne se crée.
+
+00:01:41.628 --> 00:01:45.980
+Les fichiers Kubernetes fournis n'ont pas été essayés sur un cluster réel.
+
+00:01:47.067 --> 00:01:51.158
+On le lance avec Docker, en une commande, mais le fichier fourni ne
+
+00:01:51.158 --> 00:01:53.723
+transmet que les clés Anthropic et OpenAI.
+
+00:01:54.043 --> 00:01:57.733
+Sans Docker, on le compile, puis on indique son dossier et son port.
+
+00:01:58.053 --> 00:02:02.085
+S'il écoute au-delà de la machine, une clé d'accès devient obligatoire.
+
+00:02:03.200 --> 00:02:07.760
+L'API permet aux autres logiciels de lancer, suivre et arrêter, avec la clé
+
+00:02:07.760 --> 00:02:09.280
+ou le compte d'un membre.
+
+00:02:09.600 --> 00:02:13.572
+Elle sert aussi à répondre aux validations. Ce lancement n'accepte pas de
+
+00:02:13.572 --> 00:02:14.443
+fichiers joints.
+
+00:02:14.763 --> 00:02:18.411
+On peut désigner une instance, et une instance inconnue est refusée.
+
+00:02:19.500 --> 00:02:23.191
+Pour un long traitement, lancez sans attendre, puis interrogez l'état.
+
+00:02:23.511 --> 00:02:27.031
+Un refus dit sa raison, et seule une panne mérite un nouvel essai.
+
+00:02:28.133 --> 00:02:32.074
+La clé donne tous les droits : à un service extérieur, donnez plutôt un
+
+00:02:32.074 --> 00:02:33.851
+webhook, qui ne fait que lancer.
+
+00:02:34.171 --> 00:02:38.737
+Le texte envoyé devient la consigne, par exemple un message Teams transmis
+
+00:02:38.737 --> 00:02:39.909
+par Power Automate.
+
+00:02:40.229 --> 00:02:44.391
+Slack, Teams et l'e-mail n'exigent aucune adresse publique : le serveur va
+
+00:02:44.391 --> 00:02:45.179
+lire lui-même.
+
+00:02:46.267 --> 00:02:50.132
+Les outils maison demandent Docker sur le serveur, et leurs données se
+
+00:02:50.132 --> 00:02:50.960
+copient à part.
+
+00:02:51.280 --> 00:02:55.205
+Dans le conteneur fourni, trois réglages ouvrent le Docker de la machine.
+
+00:02:55.525 --> 00:02:59.806
+Cela équivaut à un accès administrateur, et ce cas n'a pas encore été
+
+00:02:59.806 --> 00:03:00.240
+essayé.
+
+00:03:01.333 --> 00:03:05.321
+Pour un simple score, cochez Outil permanent et Appelable par l'API, puis
+
+00:03:05.321 --> 00:03:06.304
+réactivez l'outil.
+
+00:03:06.624 --> 00:03:10.762
+Votre application envoie par exemple un numéro de dossier et reçoit la
+
+00:03:10.762 --> 00:03:12.299
+note, sans lancer d'agent.
+
+00:03:12.619 --> 00:03:16.053
+Cet outil n'a ni secret, ni réseau, et ne modifie aucune donnée.
+
+00:03:16.373 --> 00:03:20.888
+L'appel n'applique ni masquage ni validation humaine : appelez depuis votre
+
+00:03:20.888 --> 00:03:23.115
+serveur, jamais depuis le navigateur.
+
+00:03:24.200 --> 00:03:27.784
+Répondez aux validations par l'API, sinon l'exécution attend.
+
+00:03:28.104 --> 00:03:31.834
+Dans un conteneur, vérifiez les chemins, les programmes présents et les
+
+00:03:31.834 --> 00:03:32.989
+droits sur le dossier.
+
+00:03:33.309 --> 00:03:37.897
+Pour l'exposer, allumez son HTTPS, ou placez-le derrière un proxy qui
+
+00:03:37.897 --> 00:03:38.429
+chiffre.
+
+00:03:38.749 --> 00:03:41.971
+Avec SQLite, gardez un seul programme par base.
+
+00:03:43.067 --> 00:03:47.514
+Dans Connaissance et Chat, cliquez sur Exporter en application, et non sur
+
+00:03:47.514 --> 00:03:49.979
+Exporter, qui enregistre la conversation.
+
+00:03:50.299 --> 00:03:53.968
+Choisissez les agents, le modèle, le dossier, le port et l'apparence.
+
+00:03:54.288 --> 00:03:58.726
+Le dossier obtenu contient un serveur et les bases indexées, et fonctionne
+
+00:03:58.726 --> 00:03:59.685
+sans Agentorium.
+
+00:04:00.800 --> 00:04:04.640
+Sous Windows, saisissez la clé avec le fichier des clés, puis démarrez.
+
+00:04:04.960 --> 00:04:08.843
+Le chat répond au fil de l'eau, avec des citations qui ouvrent l'extrait.
+
+00:04:09.163 --> 00:04:13.195
+On filtre la recherche, on corrige ou régénère, on note et on exporte.
+
+00:04:13.515 --> 00:04:17.922
+L'historique reste dans le navigateur de chaque utilisateur, avec quarante
+
+00:04:17.922 --> 00:04:19.232
+conversations au plus.
+
+00:04:20.333 --> 00:04:24.466
+Il se livre en page complète, en cadre dans votre intranet, ou en bulle
+
+00:04:24.466 --> 00:04:25.048
+flottante.
+
+00:04:25.368 --> 00:04:29.237
+Vous déclarez les sites autorisés, et l'export fournit une clé et deux
+
+00:04:29.237 --> 00:04:30.232
+extraits à coller.
+
+00:04:30.552 --> 00:04:33.944
+Une application métier peut aussi appeler l'API directement.
+
+00:04:35.033 --> 00:04:38.915
+La clé de widget est publique : elle n'ouvre que le chat, jamais la
+
+00:04:38.915 --> 00:04:40.943
+recherche brute ni la réindexation.
+
+00:04:41.263 --> 00:04:45.902
+Un site non déclaré est refusé, et la clé d'API est obligatoire hors de la
+
+00:04:45.902 --> 00:04:46.404
+machine.
+
+00:04:46.724 --> 00:04:49.625
+L'utilisateur voit les bases de l'agent, et rien de plus.
+
+00:04:49.945 --> 00:04:54.392
+Sans clé sur la machine locale, l'accès reste ouvert, et la clé de widget
+
+00:04:54.392 --> 00:04:55.428
+n'est pas exigée.
+
+00:04:56.533 --> 00:05:00.344
+Pour chaque base, vous gardez la source, ou vous la demandez à celui qui
+
+00:05:00.344 --> 00:05:00.715
+reçoit.
+
+00:05:01.035 --> 00:05:04.512
+Les jetons ne partent jamais : on les saisit avec le fichier des clés.
+
+00:05:04.832 --> 00:05:08.728
+Un panneau, absent du widget, règle la source, et certains dossiers sont
+
+00:05:08.728 --> 00:05:09.269
+interdits.
+
+00:05:09.589 --> 00:05:13.758
+Changer une source demande la clé d'API, et sans clé configurée, seule la
+
+00:05:13.758 --> 00:05:15.243
+machine elle-même le peut.
+
+00:05:16.333 --> 00:05:20.177
+La source est relue à intervalle régulier, ou seulement au moment d'une
+
+00:05:20.177 --> 00:05:20.664
+question.
+
+00:05:20.984 --> 00:05:25.009
+Si elle ne répond pas, l'index n'est pas vidé : le chat répond avec et le
+
+00:05:25.009 --> 00:05:25.229
+dit.
+
+00:05:25.549 --> 00:05:30.330
+Les bases MCP ne sont pas surveillées, et PostgreSQL est lu en consultation
+
+00:05:30.330 --> 00:05:30.712
+seule.
+
+00:05:31.800 --> 00:05:34.915
+L'API ajoute des filtres et annonce les mises à jour.
+
+00:05:35.235 --> 00:05:39.472
+Le plafond est de soixante questions par minute, et un proxy distant doit
+
+00:05:39.472 --> 00:05:40.227
+être déclaré.
+
+00:05:40.547 --> 00:05:44.536
+Pour mettre à jour, arrêtez l'application : seul le serveur est remplacé.
+
+00:05:44.856 --> 00:05:49.050
+La mention d'intelligence artificielle suit le réglage au moment de
+
+00:05:49.050 --> 00:05:49.613
+l'export.
+
+00:05:50.700 --> 00:05:54.668
+Second export : un pipeline entier qui fonctionne sans Agentorium.
+
+00:05:54.988 --> 00:05:58.682
+Dans le Studio, cliquez sur Exporter et choisissez l'outil cible
+
+00:05:58.682 --> 00:05:59.895
+Application autonome.
+
+00:06:00.215 --> 00:06:04.204
+Réglez le nom, le port, les places simultanées, puis ce que vous emportez.
+
+00:06:05.300 --> 00:06:09.097
+Partent les agents, leur savoir-faire, les réglages et le masquage des
+
+00:06:09.097 --> 00:06:10.399
+données confidentielles.
+
+00:06:10.719 --> 00:06:14.674
+Ne partent jamais les clés, les jetons, l'historique ni votre dossier de
+
+00:06:14.674 --> 00:06:15.113
+travail.
+
+00:06:15.433 --> 00:06:19.643
+Les serveurs MCP et les connexions partent aussi, mais toujours sans leurs
+
+00:06:19.643 --> 00:06:20.041
+jetons.
+
+00:06:21.133 --> 00:06:25.111
+Sous Windows, double-cliquez sur le fichier des clés, puis sur celui de
+
+00:06:25.111 --> 00:06:27.576
+démarrage, et une clé saisie ne sert que là.
+
+00:06:27.896 --> 00:06:31.587
+La page montre la demande, le suivi des agents et la console.
+
+00:06:31.907 --> 00:06:35.697
+Un échec se reprend là où il s'est arrêté, et un rapport conclut
+
+00:06:35.697 --> 00:06:36.408
+l'exécution.
+
+00:06:37.500 --> 00:06:42.036
+Exemple : votre logiciel de gestion des demandes envoie chaque demande au
+
+00:06:42.036 --> 00:06:43.900
+pipeline exporté, avec sa clé.
+
+00:06:44.220 --> 00:06:47.953
+Il reçoit un numéro d'exécution, pendant que les agents travaillent.
+
+00:06:48.273 --> 00:06:52.028
+Il interroge ce numéro jusqu'à la fin, puis enregistre la réponse.
+
+00:06:53.133 --> 00:06:56.882
+L'appel envoie le texte, les champs et d'éventuels fichiers, et peut
+
+00:06:56.882 --> 00:06:58.040
+attendre le résultat.
+
+00:06:58.360 --> 00:07:02.435
+La documentation interactive de l'application décrit toutes les routes.
+
+00:07:03.533 --> 00:07:07.030
+Des entrées déclarées, comme un âge et une urgence, deviennent un
+
+00:07:07.030 --> 00:07:08.589
+formulaire aux types stricts.
+
+00:07:08.909 --> 00:07:13.005
+Une étape finale unique qui rend un objet JSON le fournit prêt à lire.
+
+00:07:13.325 --> 00:07:17.037
+Application protégée : le détail des champs n'apparaît qu'avec la clé.
+
+00:07:17.357 --> 00:07:21.261
+Une image est remise aux agents comme un fichier, pas envoyée au modèle.
+
+00:07:22.367 --> 00:07:26.347
+Les agents n'agissent que dans le dossier choisi, sans commandes directes
+
+00:07:26.347 --> 00:07:28.255
+ni scripts. Le réseau reste ouvert.
+
+00:07:28.575 --> 00:07:32.649
+Les serveurs MCP, ces outils extérieurs, se règlent à l'export.
+
+00:07:32.969 --> 00:07:36.514
+Autorisés un par un, ils ont les droits de votre compte, au-delà du
+
+00:07:36.514 --> 00:07:36.937
+dossier.
+
+00:07:37.257 --> 00:07:39.881
+Enfermés dans Docker, ils ne voient que ce dossier.
+
+00:07:40.201 --> 00:07:44.041
+N'autorisez donc que les serveurs dont vous acceptez toutes les actions.
+
+00:07:45.133 --> 00:07:47.907
+Chaque base garde sa source ou attend qu'on la saisisse.
+
+00:07:48.227 --> 00:07:52.703
+Si la source manque au lancement, l'exécution continue sur le dernier index
+
+00:07:52.703 --> 00:07:53.539
+et le signale.
+
+00:07:53.859 --> 00:07:57.490
+La source peut être hors du dossier de travail, lue seulement par
+
+00:07:57.490 --> 00:07:58.104
+l'indexeur.
+
+00:07:58.424 --> 00:08:00.621
+On ne la change pas pendant une exécution.
+
+00:08:01.733 --> 00:08:06.050
+Une base PostgreSQL n'est pas copiée : l'application la lit sur place, sans
+
+00:08:06.050 --> 00:08:07.259
+mot de passe emporté.
+
+00:08:07.579 --> 00:08:10.139
+Par défaut, elle consulte sans jamais indexer.
+
+00:08:10.459 --> 00:08:13.616
+Avec mises à jour, un seul écrivain indexe à la fois.
+
+00:08:13.936 --> 00:08:17.874
+Les mots de passe se saisissent avec les clés, et la source doit garder la
+
+00:08:17.874 --> 00:08:18.565
+même adresse.
+
+00:08:19.667 --> 00:08:23.759
+Seuls les outils activés s'exécutent, et les pipelines compagnons gardent
+
+00:08:23.759 --> 00:08:24.936
+leurs planifications.
+
+00:08:25.256 --> 00:08:28.722
+Un nouvel export garde les données, sauf si vous confirmez leur
+
+00:08:28.722 --> 00:08:29.437
+remplacement.
+
+00:08:29.757 --> 00:08:33.433
+Docker est nécessaire, et l'application doit être fermée pour être
+
+00:08:33.433 --> 00:08:34.045
+réexportée.
+
+00:08:34.365 --> 00:08:38.698
+Aucune application exportée n'a encore exécuté un outil avec un vrai
+
+00:08:38.698 --> 00:08:39.144
+Docker.
+
+00:08:39.464 --> 00:08:43.792
+Un outil qui demande des secrets refuse de tourner si les agents ont aussi
+
+00:08:43.792 --> 00:08:44.669
+accès à Docker.
+
+00:08:45.767 --> 00:08:49.452
+Par défaut, l'application approuve tout elle-même, dans les limites du
+
+00:08:49.452 --> 00:08:49.820
+budget.
+
+00:08:50.140 --> 00:08:54.151
+N'exportez ainsi que des pipelines dont vous acceptez toutes les actions.
+
+00:08:54.471 --> 00:08:58.762
+La case Garder les validations humaines, décochée au départ, rend la main à
+
+00:08:58.762 --> 00:08:59.505
+une personne.
+
+00:08:59.825 --> 00:09:04.049
+Les secrets des étapes HTTP ne sont jamais dans le dossier exporté.
+
+00:09:04.369 --> 00:09:08.328
+La clé d'un logiciel appelant ne peut pas valider : elle lance et lit ses
+
+00:09:08.328 --> 00:09:08.871
+résultats.
+
+00:09:09.967 --> 00:09:13.209
+Ouverte au réseau, l'application exige une clé d'API.
+
+00:09:13.529 --> 00:09:17.628
+Gardez la clé principale pour l'administration, et créez une clé par
+
+00:09:17.628 --> 00:09:18.713
+logiciel appelant.
+
+00:09:19.033 --> 00:09:22.041
+Cette clé ne fait que lancer et relire ses exécutions.
+
+00:09:22.361 --> 00:09:26.306
+Affichée une seule fois, elle se retire à tout moment, et survit à un
+
+00:09:26.306 --> 00:09:26.820
+réexport.
+
+00:09:27.140 --> 00:09:31.551
+Une clé limitée à une instance créée dans la page de l'application ne vaut
+
+00:09:31.551 --> 00:09:32.921
+plus après un réexport.
+
+00:09:34.033 --> 00:09:39.109
+Un réglage fait démarrer les applications exportées en HTTPS, donc avec des
+
+00:09:39.109 --> 00:09:40.327
+échanges chiffrés.
+
+00:09:40.647 --> 00:09:44.555
+Ce choix est repris à l'export, et le navigateur avertit tant que le
+
+00:09:44.555 --> 00:09:46.279
+certificat n'est pas installé.
+
+00:09:47.367 --> 00:09:50.716
+Quatre demandes tournent à la fois par défaut, les autres attendent.
+
+00:09:51.036 --> 00:09:55.512
+Après un redémarrage, elles repartent seules, sauf si une étape a peut-être
+
+00:09:55.512 --> 00:09:56.049
+déjà agi.
+
+00:09:56.369 --> 00:09:59.015
+Le débit et la taille des demandes sont plafonnés.
+
+00:09:59.335 --> 00:10:02.935
+Pour les gros volumes, lancez sans attendre et limitez la durée de
+
+00:10:02.935 --> 00:10:03.644
+l'historique.
+
+00:10:03.964 --> 00:10:07.521
+Marquez aussi les envois qui écrivent, pour qu'ils ne partent qu'une seule
+
+00:10:07.521 --> 00:10:07.761
+fois.
+
+00:10:08.867 --> 00:10:12.803
+L'application gère aussi des instances, des membres avec connexion
+
+00:10:12.803 --> 00:10:14.712
+d'entreprise et la mention d'IA.
+
+00:10:15.800 --> 00:10:20.074
+Dernier usage : un serveur où chacun se connecte avec son compte, sur les
+
+00:10:20.074 --> 00:10:20.835
+mêmes agents.
+
+00:10:21.155 --> 00:10:25.145
+On le rejoint par le navigateur ou l'application de bureau, sans envoyer
+
+00:10:25.145 --> 00:10:26.253
+vos données locales.
+
+00:10:27.367 --> 00:10:31.700
+Il faut une machine joignable, un nom de domaine pour Internet, un fichier
+
+00:10:31.700 --> 00:10:33.340
+de réglages et une commande.
+
+00:10:33.660 --> 00:10:37.993
+Un jeton d'installation protège la création du premier compte, qui sera
+
+00:10:37.993 --> 00:10:38.908
+administrateur.
+
+00:10:39.228 --> 00:10:43.111
+Conservez la clé maîtresse : perdue, les secrets saisis sont illisibles.
+
+00:10:43.431 --> 00:10:47.176
+Pour reprendre vos pipelines, copiez votre base avant le tout premier
+
+00:10:47.176 --> 00:10:47.719
+démarrage.
+
+00:10:48.833 --> 00:10:52.545
+L'administrateur ajoute les membres avec un rôle parmi quatre.
+
+00:10:52.865 --> 00:10:56.868
+Le lecteur consulte, l'opérateur lance, l'éditeur modifie, et
+
+00:10:56.868 --> 00:10:58.903
+l'administrateur gère l'espace.
+
+00:10:59.223 --> 00:11:01.975
+Désactiver un membre ferme aussitôt ses sessions.
+
+00:11:03.067 --> 00:11:06.971
+Un administrateur peut télécharger les données d'un membre, ou l'effacer.
+
+00:11:07.291 --> 00:11:11.071
+L'effacement est définitif, sauf restauration d'une sauvegarde, qui
+
+00:11:11.071 --> 00:11:12.539
+contient encore le compte.
+
+00:11:12.859 --> 00:11:15.163
+Chaque donnée a sa durée de conservation.
+
+00:11:16.267 --> 00:11:20.070
+Un lien d'invitation, valable un, sept ou trente jours, ne sert qu'une
+
+00:11:20.070 --> 00:11:20.341
+fois.
+
+00:11:20.661 --> 00:11:24.608
+Il ne nomme jamais d'administrateur, et ne s'affiche qu'à sa création.
+
+00:11:24.928 --> 00:11:27.275
+Créez-le depuis l'adresse publique de l'espace.
+
+00:11:27.595 --> 00:11:30.560
+Les groupes servent à réserver un pipeline à une équipe.
+
+00:11:31.667 --> 00:11:35.720
+Exécutions, présence et modifications s'affichent en direct chez tous.
+
+00:11:36.040 --> 00:11:39.981
+Si deux personnes changent le même champ, un bandeau demande quelle version
+
+00:11:39.981 --> 00:11:40.349
+garder.
+
+00:11:40.669 --> 00:11:44.340
+La vue Activité dit qui a fait quoi, et les commentaires annotent les
+
+00:11:44.340 --> 00:11:44.872
+pipelines.
+
+00:11:45.967 --> 00:11:50.222
+Un administrateur peut réserver un pipeline, avec le bouton Accès du
+
+00:11:50.222 --> 00:11:50.660
+Studio.
+
+00:11:50.980 --> 00:11:54.457
+Pour les membres non cochés, il n'existe pas, même par l'API.
+
+00:11:54.777 --> 00:11:58.373
+Les administrateurs voient toujours tout, et les agents et connaissances
+
+00:11:58.373 --> 00:11:59.172
+restent communs.
+
+00:12:00.267 --> 00:12:04.477
+En mode local, vous pouvez publier un pipeline vers l'espace : une copie,
+
+00:12:04.477 --> 00:12:05.515
+sans rien écraser.
+
+00:12:05.835 --> 00:12:09.419
+Les clés, les mémoires et les réglages de votre poste ne partent pas.
+
+00:12:09.739 --> 00:12:13.259
+Il faut pouvoir modifier, et l'envoi réussit en entier ou pas du tout.
+
+00:12:14.367 --> 00:12:18.496
+Chaque membre peut utiliser son propre abonnement Claude, relayé par son
+
+00:12:18.496 --> 00:12:20.617
+application de bureau restée ouverte.
+
+00:12:20.937 --> 00:12:25.059
+Un déclencheur n'a pas de membre : ces pipelines demandent un fournisseur
+
+00:12:25.059 --> 00:12:25.567
+avec clé.
+
+00:12:25.887 --> 00:12:29.614
+L'abonnement d'un collègue ne sert jamais à votre exécution, et un
+
+00:12:29.614 --> 00:12:31.647
+navigateur seul ne peut pas relayer.
+
+00:12:32.733 --> 00:12:37.056
+Les commandes sur le serveur partagé sont refusées, sauf réouverture ou
+
+00:12:37.056 --> 00:12:38.152
+conteneur jetable.
+
+00:12:38.472 --> 00:12:41.992
+Les clés ne se relisent jamais, et les dossiers sont ceux du serveur.
+
+00:12:42.312 --> 00:12:46.811
+Une application exportée d'ici se télécharge, et tourne sur le système du
+
+00:12:46.811 --> 00:12:47.304
+serveur.
+
+00:12:47.624 --> 00:12:50.333
+Exposez toujours l'espace en HTTPS.
+
+00:12:50.653 --> 00:12:54.512
+Cinq échecs de connexion d'une même provenance bloquent le compte pendant
+
+00:12:54.512 --> 00:12:55.411
+un quart d'heure.
+
+00:12:56.500 --> 00:13:00.356
+L'annuaire d'entreprise peut ouvrir la connexion, donner les rôles et
+
+00:13:00.356 --> 00:13:01.641
+désactiver les comptes.
+
+00:13:01.961 --> 00:13:06.441
+Un budget mensuel épuisé bloque les exécutions du membre jusqu'au premier
+
+00:13:06.441 --> 00:13:06.932
+du mois.
+
+00:13:07.252 --> 00:13:11.304
+L'espace fixe aussi les modèles autorisés, les outils interdits et le
+
+00:13:11.304 --> 00:13:12.244
+journal d'audit.
+
+00:13:13.333 --> 00:13:18.254
+Le serveur exécute, le chat répond, le pipeline exporté sert vos logiciels,
+
+00:13:18.254 --> 00:13:20.288
+et l'équipe construit ensemble.
+

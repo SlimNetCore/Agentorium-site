@@ -1,0 +1,458 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:05.393
+Chapitre treize : les connexions externes, la voix, l’API et les grandes
+
+00:00:05.393 --> 00:00:05.751
+bases.
+
+00:00:06.071 --> 00:00:09.870
+Comment la plateforme écrit, parle, se pilote à distance et cherche dans
+
+00:00:09.870 --> 00:00:11.084
+des millions de lignes.
+
+00:00:12.200 --> 00:00:16.147
+L’envoi d’e-mails, éteint au départ, se règle par un administrateur.
+
+00:00:16.467 --> 00:00:20.136
+Il demande un serveur d’envoi, un chiffrement et un expéditeur.
+
+00:00:20.456 --> 00:00:24.749
+Les adresses listées reçoivent fins d’exécution, validations en attente et
+
+00:00:24.749 --> 00:00:25.213
+alertes.
+
+00:00:25.533 --> 00:00:29.586
+Les agents peuvent aussi écrire, mais seulement aux destinataires que vous
+
+00:00:29.586 --> 00:00:31.229
+listez : liste vide, personne.
+
+00:00:31.549 --> 00:00:35.178
+Sans chiffrement, seul un serveur de ce poste est accepté, et les
+
+00:00:35.178 --> 00:00:37.523
+garde-fous relisent les envois des agents.
+
+00:00:38.633 --> 00:00:43.428
+Un agent peut aussi lire des fichiers sur Amazon S3, SharePoint, OneDrive
+
+00:00:43.428 --> 00:00:44.479
+ou Google Drive.
+
+00:00:44.799 --> 00:00:48.447
+Il ne voit rien au-dessus du dossier de départ que vous choisissez.
+
+00:00:48.767 --> 00:00:52.867
+La connexion est en lecture seule tant que vous n’autorisez pas le dépôt,
+
+00:00:52.867 --> 00:00:55.956
+et un fichier copié pèse vingt-cinq mégaoctets au plus.
+
+00:00:56.276 --> 00:01:00.462
+Ces connecteurs n’ont été essayés que contre des services simulés : cliquez
+
+00:01:00.462 --> 00:01:01.076
+sur Tester.
+
+00:01:02.167 --> 00:01:06.293
+Un déclencheur planifié lance un pipeline toutes les quelques minutes, ou à
+
+00:01:06.293 --> 00:01:07.393
+des heures précises.
+
+00:01:07.713 --> 00:01:11.873
+Vous choisissez les jours. Le trente et un, en avril, joue le dernier jour.
+
+00:01:12.193 --> 00:01:16.629
+La bibliothèque propose un catalogue de la communauté, consulté seulement
+
+00:01:16.629 --> 00:01:18.999
+si un administrateur donne une adresse.
+
+00:01:19.319 --> 00:01:23.107
+Les paquets sont vérifiés et n’écrasent rien. Relisez les consignes venues
+
+00:01:23.107 --> 00:01:23.671
+d’ailleurs.
+
+00:01:24.767 --> 00:01:28.916
+La voix, les images et les économies sont éteintes au départ, et un
+
+00:01:28.916 --> 00:01:30.527
+administrateur les active.
+
+00:01:30.847 --> 00:01:34.761
+La conversation vocale apparaît dans les chats. Sans moteur de
+
+00:01:34.761 --> 00:01:37.033
+transcription, le micro reste caché.
+
+00:01:37.353 --> 00:01:41.590
+La réponse est lue avec une voix du poste. Les voix en ligne ne servent que
+
+00:01:41.590 --> 00:01:43.284
+si l’administrateur les admet.
+
+00:01:43.604 --> 00:01:46.975
+Vous pouvez couper la parole, ou dire stop sans rien envoyer.
+
+00:01:47.295 --> 00:01:50.729
+Cette voix n’a pas encore été essayée avec de vrais services.
+
+00:01:51.833 --> 00:01:55.997
+La dictée écrit vos paroles dans la zone de saisie. Rien n’est envoyé, vous
+
+00:01:55.997 --> 00:01:56.441
+relisez.
+
+00:01:56.761 --> 00:02:00.601
+Une barre de son se colore quand le niveau dépasse le seuil du silence.
+
+00:02:00.921 --> 00:02:04.226
+Si elle reste colorée quand vous vous taisez, cliquez pour terminer
+
+00:02:04.226 --> 00:02:04.719
+vous-même.
+
+00:02:05.039 --> 00:02:09.388
+Indiquez la langue parlée : la détection automatique est environ deux fois
+
+00:02:09.388 --> 00:02:10.564
+plus lente en local.
+
+00:02:10.884 --> 00:02:14.532
+Parler une autre langue que celle choisie donne un texte traduit ou faux.
+
+00:02:15.633 --> 00:02:19.507
+Par défaut, un moteur local transforme la voix en texte : cliquez sur
+
+00:02:19.507 --> 00:02:20.967
+Installer, une seule fois.
+
+00:02:21.287 --> 00:02:25.274
+Ensuite tout marche sans Internet, et le son reste sur la machine qui
+
+00:02:25.274 --> 00:02:25.852
+transcrit.
+
+00:02:26.172 --> 00:02:30.252
+Le modèle léger suffit pour dicter. Le modèle précis est plus lourd et plus
+
+00:02:30.252 --> 00:02:30.524
+lent.
+
+00:02:30.844 --> 00:02:34.705
+Un service externe est possible, mais le son lui est alors envoyé.
+
+00:02:35.025 --> 00:02:38.580
+Le même réglage sert aux enregistrements et vidéos des bases de
+
+00:02:38.580 --> 00:02:39.313
+connaissance.
+
+00:02:40.400 --> 00:02:44.197
+Une application exportée emporte le moteur et le modèle installés.
+
+00:02:44.517 --> 00:02:46.523
+Aucun programme n’est publié pour Mac.
+
+00:02:46.843 --> 00:02:51.016
+Docker contient déjà le programme, et un poste sans Internet reçoit les
+
+00:02:51.016 --> 00:02:52.133
+fichiers à la main.
+
+00:02:52.453 --> 00:02:56.677
+Sous Windows, il faut les bibliothèques Visual C++ de Microsoft.
+
+00:02:57.767 --> 00:03:01.951
+La voix en direct est une option payante : un modèle écoute et répond sans
+
+00:03:01.951 --> 00:03:02.460
+attendre.
+
+00:03:02.780 --> 00:03:07.088
+Pour vos documents, il interroge le chat de la plateforme, et la passerelle
+
+00:03:07.088 --> 00:03:08.753
+de sécurité relit la réponse.
+
+00:03:09.073 --> 00:03:13.112
+Mais le son du micro part tel quel chez le fournisseur. En mode strict,
+
+00:03:13.112 --> 00:03:13.852
+rien ne part.
+
+00:03:14.172 --> 00:03:18.417
+Depuis un autre poste, il faut que le serveur soit en HTTPS.
+
+00:03:19.533 --> 00:03:23.805
+La lecture d’images permet aux agents de regarder des images, avec un
+
+00:03:23.805 --> 00:03:25.229
+modèle capable de voir.
+
+00:03:25.549 --> 00:03:29.318
+Pour payer moins, le cache de réponses évite de reposer une demande
+
+00:03:29.318 --> 00:03:29.880
+identique.
+
+00:03:30.200 --> 00:03:33.827
+L’envoi différé est moins cher, mais la réponse se fait attendre.
+
+00:03:34.147 --> 00:03:35.917
+Il ne convient jamais à un chat.
+
+00:03:37.033 --> 00:03:41.098
+L’amélioration des consignes essaie des réécritures, notées sur votre jeu
+
+00:03:41.098 --> 00:03:41.599
+d’essais.
+
+00:03:41.919 --> 00:03:45.895
+Rien n’est remplacé sans votre accord, et chaque essai coûte une exécution
+
+00:03:45.895 --> 00:03:46.271
+du jeu.
+
+00:03:46.591 --> 00:03:50.601
+En équipe, un budget mensuel peut aussi être fixé par pipeline.
+
+00:03:50.921 --> 00:03:53.545
+Atteint, le pipeline s’arrête jusqu’au mois suivant.
+
+00:03:54.633 --> 00:03:59.042
+Une API permet à un autre programme de commander le serveur d’équipe, ou
+
+00:03:59.042 --> 00:04:00.756
+une application de pipeline.
+
+00:04:01.076 --> 00:04:05.151
+Chaque demande porte un jeton : la clé du serveur, ou celui d’un compte.
+
+00:04:05.471 --> 00:04:09.183
+On peut lister, lancer, suivre, arrêter, et répondre à ce qui attend.
+
+00:04:09.503 --> 00:04:13.044
+Votre logiciel peut ainsi lancer un compte rendu de réunion.
+
+00:04:13.364 --> 00:04:16.031
+La description complète de l’API est publiée.
+
+00:04:17.133 --> 00:04:19.651
+Un outil en ligne de commande fait la même chose.
+
+00:04:19.971 --> 00:04:23.341
+Le jeton va dans une variable, et ne part jamais en clair.
+
+00:04:23.661 --> 00:04:25.795
+Le code de sortie dit si tout a réussi.
+
+00:04:26.115 --> 00:04:30.530
+Il accepte le certificat créé sur place par un serveur, et l’image Docker
+
+00:04:30.530 --> 00:04:31.256
+le contient.
+
+00:04:32.367 --> 00:04:36.142
+Pour chercher par le sens, chaque texte devient une liste de nombres,
+
+00:04:36.142 --> 00:04:37.017
+appelée vecteur.
+
+00:04:37.337 --> 00:04:41.598
+Pour des millions de lignes, on range ces vecteurs dans PostgreSQL, avec
+
+00:04:41.598 --> 00:04:42.841
+l’extension pgvector.
+
+00:04:43.161 --> 00:04:46.905
+Votre table source est seulement lue. Les vecteurs vont dans une autre
+
+00:04:46.905 --> 00:04:47.172
+base.
+
+00:04:47.492 --> 00:04:51.700
+Sans réglage, une base reste locale. Ce choix ne change plus après la
+
+00:04:51.700 --> 00:04:52.249
+création.
+
+00:04:53.333 --> 00:04:57.576
+L’administrateur de PostgreSQL active pgvector, puis crée les comptes et
+
+00:04:57.576 --> 00:04:58.283
+leur schéma.
+
+00:04:58.603 --> 00:05:02.787
+Un compte lit, un autre, facultatif, indexe, c’est-à-dire prépare la
+
+00:05:02.787 --> 00:05:03.403
+recherche.
+
+00:05:03.723 --> 00:05:06.667
+La base des vecteurs doit être distincte de la source.
+
+00:05:06.987 --> 00:05:10.767
+Le compte de lecture ne doit avoir que ce droit : la plateforme ne le
+
+00:05:10.767 --> 00:05:11.424
+vérifie pas.
+
+00:05:11.744 --> 00:05:16.203
+Le bouton Tester contrôle le tout et prépare le message à l’administrateur.
+
+00:05:17.300 --> 00:05:20.970
+Pour la source, donnez une adresse sans identifiants, et un compte en
+
+00:05:20.970 --> 00:05:21.396
+lecture.
+
+00:05:21.716 --> 00:05:24.148
+Les mots de passe vont dans le coffre de secrets.
+
+00:05:24.468 --> 00:05:27.988
+Prévoyez de la place et du temps : des millions d’extraits peuvent demander
+
+00:05:27.988 --> 00:05:28.457
+des jours.
+
+00:05:28.777 --> 00:05:32.881
+Le texte des lignes est copié dans la base des vecteurs : protégez-la comme
+
+00:05:32.881 --> 00:05:33.428
+la source.
+
+00:05:33.748 --> 00:05:36.095
+Un modèle à trop de dimensions est refusé.
+
+00:05:37.200 --> 00:05:41.296
+Vous choisissez PostgreSQL, puis une table ou une requête de lecture.
+
+00:05:41.616 --> 00:05:45.650
+L’identifiant doit être unique et jamais vide. Les colonnes de texte sont
+
+00:05:45.650 --> 00:05:48.357
+cherchées, les autres accompagnent les résultats.
+
+00:05:48.677 --> 00:05:51.003
+La date de modification est recommandée.
+
+00:05:51.323 --> 00:05:55.397
+Tester bloque ce qui ferait perdre des lignes, et le serveur recontrôle
+
+00:05:55.397 --> 00:05:56.315
+avant d’indexer.
+
+00:05:56.635 --> 00:06:00.944
+Avec TLS, la liaison est chiffrée, mais le certificat n’est pas vérifié.
+
+00:06:02.033 --> 00:06:05.831
+La création ne lance rien : l’écran estime d’abord la place et la durée.
+
+00:06:06.151 --> 00:06:10.421
+La première indexation attend votre confirmation, et rien ne la lance à
+
+00:06:10.421 --> 00:06:11.143
+votre place.
+
+00:06:11.463 --> 00:06:15.303
+Après un redémarrage ou un changement de source, confirmez de nouveau.
+
+00:06:15.623 --> 00:06:19.185
+Vous pouvez estimer sans créer, ou relire plus tard toute la table.
+
+00:06:19.505 --> 00:06:21.724
+Changer de table ne vide pas l’index.
+
+00:06:22.833 --> 00:06:25.905
+L’écran montre l’avancement, et vous pouvez mettre en pause.
+
+00:06:26.225 --> 00:06:30.165
+Après une coupure de courant, l’indexation reprend au dernier lot écrit,
+
+00:06:30.165 --> 00:06:30.876
+sans doublon.
+
+00:06:31.196 --> 00:06:34.012
+Pendant ce temps, la base répond, marquée incomplète.
+
+00:06:34.332 --> 00:06:37.233
+Une ligne en échec est comptée et listée avec sa raison.
+
+00:06:37.553 --> 00:06:41.311
+Dix lots d’échecs arrêtent tout. Un retrait de plus de la moitié des lignes
+
+00:06:41.311 --> 00:06:41.863
+est bloqué.
+
+00:06:42.967 --> 00:06:46.636
+Ensuite, seules les lignes changées sont retraitées, grâce à leur date.
+
+00:06:46.956 --> 00:06:50.476
+Sans date, les modifications attendent la relecture complète.
+
+00:06:50.796 --> 00:06:54.022
+Les suppressions sont cherchées chaque jour, et tout est relu chaque
+
+00:06:54.022 --> 00:06:54.401
+semaine.
+
+00:06:54.721 --> 00:06:57.644
+Si la source semble vide ou amputée, rien n’est retiré.
+
+00:06:58.733 --> 00:07:02.305
+La recherche combine le sens et les mots, et rend l’identifiant de la
+
+00:07:02.305 --> 00:07:02.616
+ligne.
+
+00:07:02.936 --> 00:07:06.657
+Vous pouvez filtrer, par exemple sur le statut ouvert, au prix d’une
+
+00:07:06.657 --> 00:07:07.971
+recherche parfois lente.
+
+00:07:08.291 --> 00:07:12.681
+La recherche par mots ignore « securite » sans accent. Celle par le sens le
+
+00:07:12.681 --> 00:07:13.091
+trouve.
+
+00:07:13.411 --> 00:07:16.952
+Dans un pipeline, l’étape Recherche passe les lignes à la suite.
+
+00:07:18.067 --> 00:07:22.269
+Une application exportée lit la même base, par défaut sans rien y écrire.
+
+00:07:22.589 --> 00:07:26.933
+Avec mises à jour, un seul écrivain indexe à la fois, après une première
+
+00:07:26.933 --> 00:07:27.837
+passe terminée.
+
+00:07:28.157 --> 00:07:29.992
+Aucun mot de passe n’est dans le paquet.
+
+00:07:30.312 --> 00:07:34.425
+En équipe, ces bases sont créées par les administrateurs, et le bilan de
+
+00:07:34.425 --> 00:07:35.453
+santé les vérifie.
+
+00:07:36.567 --> 00:07:41.206
+Le code PostgreSQL n’avait pas été essayé sur un vrai serveur : commencez
+
+00:07:41.206 --> 00:07:42.540
+par une petite table.
+
+00:07:42.860 --> 00:07:46.551
+MySQL, Docker et Linux ne le sont pas non plus sur ces points.
+
+00:07:46.871 --> 00:07:50.433
+Après un arrêt, la comparaison complète recommence du début.
+

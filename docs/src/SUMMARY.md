@@ -2,6 +2,7 @@
 
 [Introduction](introduction.md)
 [Nouveautés](nouveautes.md)
+[Le guide en vidéo](guide-video.md)
 
 # Installer et administrer
 

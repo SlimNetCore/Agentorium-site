@@ -1,0 +1,476 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:04.087
+Chapitre onze : les modèles, les skills et la connaissance.
+
+00:00:04.407 --> 00:00:08.146
+Qui réfléchit, comment lui apprendre une méthode, et comment lui faire lire
+
+00:00:08.146 --> 00:00:08.844
+vos documents.
+
+00:00:09.933 --> 00:00:13.967
+Le modèle est le cerveau d'un agent, et le fournisseur est le service qui
+
+00:00:13.967 --> 00:00:14.520
+l'héberge.
+
+00:00:14.840 --> 00:00:19.290
+Il y a OpenAI, Anthropic et Gemini avec une clé, et Ollama, sur votre
+
+00:00:19.290 --> 00:00:20.451
+machine, sans clé.
+
+00:00:20.771 --> 00:00:25.219
+Claude Code utilise votre abonnement. Azure, Amazon et Google Cloud passent
+
+00:00:25.219 --> 00:00:26.701
+par votre propre contrat.
+
+00:00:27.800 --> 00:00:31.362
+Dans Fournisseurs et clés, choisissez le fournisseur, collez la clé,
+
+00:00:31.362 --> 00:00:32.515
+enregistrez et testez.
+
+00:00:32.835 --> 00:00:36.964
+La clé reste dans le trousseau du poste, ou un fichier chiffré du serveur :
+
+00:00:36.964 --> 00:00:39.661
+jamais dans la base, les exports ou les journaux.
+
+00:00:39.981 --> 00:00:43.331
+Pour une passerelle interne, indiquez son adresse comme proxy.
+
+00:00:44.433 --> 00:00:48.524
+La liste des modèles vient du fournisseur. S'il manque, le crayon permet
+
+00:00:48.524 --> 00:00:49.489
+d'écrire son nom.
+
+00:00:49.809 --> 00:00:53.669
+Un modèle de secours prend le relais une fois si le fournisseur reste en
+
+00:00:53.669 --> 00:00:53.991
+panne.
+
+00:00:54.311 --> 00:00:58.184
+Un modèle léger, moins cher et du même fournisseur, fait le plan et les
+
+00:00:58.184 --> 00:00:58.620
+résumés.
+
+00:00:59.733 --> 00:01:03.673
+Sans tarif réglé, le coût d'un modèle connu est une estimation au prix
+
+00:01:03.673 --> 00:01:05.024
+public, marquée environ.
+
+00:01:05.344 --> 00:01:09.163
+Vous pouvez donner vos prix, en entrée et en sortie, par million de jetons.
+
+00:01:09.483 --> 00:01:13.253
+Une règle vise les noms qui commencent par un préfixe, et le plus long
+
+00:01:13.253 --> 00:01:13.792
+l'emporte.
+
+00:01:14.900 --> 00:01:19.105
+Ces trois-là gardent les appels dans votre contrat de cloud : facturation,
+
+00:01:19.105 --> 00:01:21.151
+région, engagements sur les données.
+
+00:01:21.471 --> 00:01:25.545
+Il faut une clé et un second réglage : adresse, région ou emplacement.
+
+00:01:25.865 --> 00:01:29.841
+Azure attend le nom de votre déploiement. Seul Bedrock peut donner la
+
+00:01:29.841 --> 00:01:31.455
+liste, si la clé l'autorise.
+
+00:01:31.775 --> 00:01:36.208
+Avec Bedrock, la réponse arrive d'un bloc, et Claude et Nova relisent leur
+
+00:01:36.208 --> 00:01:37.407
+début à prix réduit.
+
+00:01:38.500 --> 00:01:41.081
+Installez Claude Code et connectez-vous une fois.
+
+00:01:41.401 --> 00:01:45.540
+Choisissez un nom de modèle complet. Une erreur d'authentification signifie
+
+00:01:45.540 --> 00:01:47.140
+que vous n'êtes pas connecté.
+
+00:01:47.460 --> 00:01:51.460
+En équipe, l'exécution passe par l'application du membre qui lance, et
+
+00:01:51.460 --> 00:01:53.860
+l'Assistant de l'espace ne le propose pas.
+
+00:01:54.967 --> 00:01:59.080
+Avec Ollama, rien ne sort de la machine. En contrepartie, l'agent ne peut
+
+00:01:59.080 --> 00:02:02.348
+ni déléguer, ni créer de sous-agents, ni vous questionner.
+
+00:02:02.668 --> 00:02:06.940
+Pour trier ou reformuler, un petit modèle suffit. Pour du code complexe ou
+
+00:02:06.940 --> 00:02:08.556
+orchestrer, prenez un grand.
+
+00:02:08.876 --> 00:02:12.503
+Pour relire, un modèle différent de celui qui écrit donne souvent de
+
+00:02:12.503 --> 00:02:13.463
+meilleurs retours.
+
+00:02:13.783 --> 00:02:18.061
+Le bouton Modèle change tout un pipeline, Tester compare des modèles sur
+
+00:02:18.061 --> 00:02:20.972
+votre consigne, et Conseils signale ce qui coûte.
+
+00:02:22.067 --> 00:02:26.041
+Un skill est un document qui explique comment faire quelque chose, par
+
+00:02:26.041 --> 00:02:29.277
+exemple une liste de contrôle pour une revue de sécurité.
+
+00:02:29.597 --> 00:02:33.224
+Attachez-le à des agents : il s'ajoute à leur consigne à chaque appel.
+
+00:02:33.544 --> 00:02:37.272
+Vous l'écrivez, ou la plateforme le propose après une exécution réussie
+
+00:02:37.272 --> 00:02:39.005
+d'au moins trois appels d'outils.
+
+00:02:39.325 --> 00:02:43.482
+Un skill appris attend votre accord. L'approbation automatique existe, mais
+
+00:02:43.482 --> 00:02:44.979
+elle est éteinte au départ.
+
+00:02:46.067 --> 00:02:49.978
+Un skill commence par un en-tête avec un nom et une description. S'il
+
+00:02:49.978 --> 00:02:52.189
+manque, l'éditeur propose de l'ajouter.
+
+00:02:52.509 --> 00:02:56.726
+Au-delà de seize mille caractères pour un agent, seuls noms et descriptions
+
+00:02:56.726 --> 00:02:59.144
+sont envoyés, et il lit le reste au besoin.
+
+00:02:59.464 --> 00:03:03.343
+Si des skills déclarent des outils autorisés, l'agent est limité à ces
+
+00:03:03.343 --> 00:03:03.731
+outils.
+
+00:03:04.051 --> 00:03:08.057
+Vers trois mille jetons, Conseils propose des versions courtes, à comparer
+
+00:03:08.057 --> 00:03:09.085
+avant de remplacer.
+
+00:03:10.200 --> 00:03:13.677
+Le catalogue propose des skills officiels et un annuaire public.
+
+00:03:13.997 --> 00:03:16.259
+Un skill importé arrive dans À valider.
+
+00:03:16.579 --> 00:03:19.651
+Un skill s'importe et s'exporte seul, ou dans un paquet.
+
+00:03:20.767 --> 00:03:24.607
+Un modèle ne connaît pas vos documents. Le RAG y cherche d'abord, puis
+
+00:03:24.607 --> 00:03:24.991
+répond.
+
+00:03:25.311 --> 00:03:29.560
+Vos dossiers sont découpés en extraits et rangés dans un index, sur votre
+
+00:03:29.560 --> 00:03:30.025
+machine.
+
+00:03:30.345 --> 00:03:34.067
+À chaque question, les extraits les plus proches sont donnés au modèle, qui
+
+00:03:34.067 --> 00:03:34.911
+cite ses sources.
+
+00:03:35.231 --> 00:03:39.423
+Une base sert à des agents ou à tout un pipeline. Pour des millions de
+
+00:03:39.423 --> 00:03:41.759
+lignes, PostgreSQL peut porter l'index.
+
+00:03:42.867 --> 00:03:47.697
+Une source peut être un dossier, un dépôt Git, Confluence, un site web,
+
+00:03:47.697 --> 00:03:51.507
+GitHub, Jira, une base SQL, un serveur MCP ou une table.
+
+00:03:51.827 --> 00:03:55.900
+Un site est suivi sur trois liens de profondeur au plus, cent pages par
+
+00:03:55.900 --> 00:03:57.736
+défaut et cinq cents au maximum.
+
+00:03:58.833 --> 00:04:03.175
+Le modèle d'indexation traduit le texte en nombres comparables. Celui par
+
+00:04:03.175 --> 00:04:05.553
+défaut est surtout conçu pour l'anglais.
+
+00:04:05.873 --> 00:04:09.913
+Pour le français, choisissez bge, qui est multilingue. En changer vide
+
+00:04:09.913 --> 00:04:10.375
+l'index.
+
+00:04:10.695 --> 00:04:14.809
+Cochez Base sensible pour la santé ou les données personnelles : seuls les
+
+00:04:14.809 --> 00:04:17.756
+modèles locaux la liront, avec une indexation locale.
+
+00:04:18.867 --> 00:04:23.045
+Une base SQL est lue en lecture seule, avec des tables autorisées et des
+
+00:04:23.045 --> 00:04:24.264
+colonnes jamais lues.
+
+00:04:24.584 --> 00:04:28.698
+Une requête interdite est refusée, et une sélection totale voit la valeur
+
+00:04:28.698 --> 00:04:29.149
+masquée.
+
+00:04:29.469 --> 00:04:33.130
+Certaines fonctions échappent à ce contrôle : pour une donnée très
+
+00:04:33.130 --> 00:04:35.293
+sensible, limitez les droits du compte.
+
+00:04:36.400 --> 00:04:40.803
+Le bouton Confidentialité masque des informations avant l'envoi, avec un
+
+00:04:40.803 --> 00:04:43.739
+mode strict qui bloque, et un journal des accès.
+
+00:04:44.059 --> 00:04:47.763
+Pour chaque base, voyez les questions sans réponse, les doublons, et
+
+00:04:47.763 --> 00:04:50.160
+mesurez la qualité avec un jeu de questions.
+
+00:04:50.480 --> 00:04:54.543
+L'indexation de l'audio et de la vidéo se règle à part, sous Audio et
+
+00:04:54.543 --> 00:04:54.896
+vidéo.
+
+00:04:56.000 --> 00:04:59.751
+Dans le chat, chaque réponse porte des numéros : cliquez pour retrouver
+
+00:04:59.751 --> 00:05:00.544
+l'extrait cité.
+
+00:05:00.864 --> 00:05:04.744
+Vous pouvez arrêter la réponse, la régénérer avec plus de contexte,
+
+00:05:04.744 --> 00:05:06.944
+modifier la question, copier ou noter.
+
+00:05:07.264 --> 00:05:11.409
+La Précision renforcée fait relire et trier les extraits par le modèle :
+
+00:05:11.409 --> 00:05:13.941
+plus précis, plus lent, désactivé au départ.
+
+00:05:15.033 --> 00:05:18.730
+Avec plusieurs bases, choisissez lesquelles interroger. Les extraits
+
+00:05:18.730 --> 00:05:20.687
+voisins d'un fichier sont fusionnés.
+
+00:05:21.007 --> 00:05:24.644
+La conversation s'exporte, sans les extraits de code. En équipe,
+
+00:05:24.644 --> 00:05:28.111
+partagez-la : les autres lisent ou la copient, sans y écrire.
+
+00:05:28.431 --> 00:05:32.172
+Elles sont enregistrées : trente au plus par agent et par membre, deux
+
+00:05:32.172 --> 00:05:33.188
+mégaoctets chacune.
+
+00:05:34.300 --> 00:05:38.158
+Chaque base suit sa source sans que vous cliquiez sur Indexer. Deux modes
+
+00:05:38.158 --> 00:05:38.951
+sont possibles.
+
+00:05:39.271 --> 00:05:43.068
+La surveillance permanente, par défaut, relit un dossier toutes les vingt
+
+00:05:43.068 --> 00:05:46.033
+secondes, et une source distante tous les quarts d'heure.
+
+00:05:46.353 --> 00:05:50.702
+La vérification à l'usage ne regarde que quand la base sert, et la demande
+
+00:05:50.702 --> 00:05:52.583
+attend la fin de la mise à jour.
+
+00:05:53.667 --> 00:05:58.227
+À l'usage, un dossier ou Jira sont vérifiés à chaque fois, mais un site web
+
+00:05:58.227 --> 00:06:00.173
+au plus une fois par intervalle.
+
+00:06:00.493 --> 00:06:04.965
+Attention : sur un chat public, des questions répétées peuvent épuiser le
+
+00:06:04.965 --> 00:06:07.171
+quota de GitHub, Jira ou Confluence.
+
+00:06:07.491 --> 00:06:11.620
+Pendant la mise à jour, un message l'affiche, et deux questions simultanées
+
+00:06:11.620 --> 00:06:12.611
+attendent la même.
+
+00:06:13.700 --> 00:06:17.635
+Seuls les fichiers ajoutés, modifiés ou supprimés sont traités, d'après
+
+00:06:17.635 --> 00:06:19.631
+leur date ou leur numéro de version.
+
+00:06:19.951 --> 00:06:23.475
+Certaines sources sont relues en entier une fois par jour, et une
+
+00:06:23.475 --> 00:06:25.156
+indexation manuelle relit tout.
+
+00:06:25.476 --> 00:06:29.734
+Pour une table, une ligne fait un document. La première passe se confirme
+
+00:06:29.734 --> 00:06:30.959
+après une estimation.
+
+00:06:32.067 --> 00:06:35.787
+Si la source disparaît, paraît vide ou perd plus de la moitié de ses
+
+00:06:35.787 --> 00:06:37.976
+documents, rien n'est retiré de l'index.
+
+00:06:38.296 --> 00:06:42.998
+Le dernier index continue de servir, et le chat le dit. Seul un clic sur
+
+00:06:42.998 --> 00:06:44.696
+Indexer accepte la baisse.
+
+00:06:45.016 --> 00:06:49.156
+Un dossier en partie illisible ou une liste incomplète ne retirent rien non
+
+00:06:49.156 --> 00:06:51.971
+plus. Un plafond atteint, lui, n'est pas une panne.
+
+00:06:53.067 --> 00:06:57.171
+Le Journal montre les derniers événements d'une base, et l'interrupteur
+
+00:06:57.171 --> 00:06:58.848
+Surveillance la met en pause.
+
+00:06:59.168 --> 00:07:03.532
+Changer de source remplace les anciens documents. Mode, pause et intervalle
+
+00:07:03.532 --> 00:07:06.208
+suivent la base dans une application exportée.
+
+00:07:06.528 --> 00:07:10.307
+Les bases distantes plus anciennes sont aussi surveillées : réglez ou
+
+00:07:10.307 --> 00:07:12.608
+arrêtez-les si leur service est sollicité.
+
+00:07:13.700 --> 00:07:18.300
+Enregistrez en UTF huit un texte arabe, grec, cyrillique, polonais, tchèque
+
+00:07:18.300 --> 00:07:20.079
+ou turc, sinon il est mal lu.
+
+00:07:20.399 --> 00:07:24.388
+Un document Office trop gros est laissé de côté, avec son nom et la raison.
+
+00:07:24.708 --> 00:07:29.353
+Chaque PDF est lu à part, sans aucune clé et avec des limites : un fichier
+
+00:07:29.353 --> 00:07:31.236
+piégé n'arrête que sa lecture.
+
+00:07:32.333 --> 00:07:36.695
+Un connecteur relie un agent à quelque chose : un dossier, le web, des
+
+00:07:36.695 --> 00:07:38.627
+serveurs MCP ou un déclencheur.
+
+00:07:38.947 --> 00:07:42.829
+MCP est un protocole commun pour brancher des outils externes.
+
+00:07:43.149 --> 00:07:46.691
+Ne donnez à chaque agent que le nécessaire : moins de jetons, moins de
+
+00:07:46.691 --> 00:07:47.096
+risques.
+
+00:07:48.200 --> 00:07:53.482
+Le catalogue propose des serveurs préréglés : Microsoft 365, Salesforce,
+
+00:07:53.482 --> 00:07:55.389
+GitHub, Slack et d'autres.
+
+00:07:55.709 --> 00:07:59.780
+Remplissez la fiche, puis Ajouter et tester ; un programme manquant est
+
+00:07:59.780 --> 00:08:01.213
+proposé à l'installation.
+
+00:08:01.533 --> 00:08:05.963
+Éditeur officiel ou Communauté : pour un projet tiers, lisez sa page avant
+
+00:08:05.963 --> 00:08:07.400
+de lui confier un accès.
+
+00:08:07.720 --> 00:08:12.029
+Ces commandes n'ont pas été essayées avec de vrais comptes. Et il n'y a pas
+
+00:08:12.029 --> 00:08:12.776
+de fiche SAP.
+
+00:08:13.867 --> 00:08:17.685
+Une connexion nommée, comme un dépôt GitHub, se coche agent par agent.
+
+00:08:18.005 --> 00:08:22.393
+Dans sa fiche, un agent utilise tous les serveurs MCP, certains ou aucun.
+
+00:08:22.393 --> 00:08:25.579
+Ceux d'un paquet importé attendent votre approbation.
+
+00:08:25.899 --> 00:08:29.646
+Les variables de ces serveurs sont chiffrées : sur une autre machine, il
+
+00:08:29.646 --> 00:08:30.635
+faut les ressaisir.
+

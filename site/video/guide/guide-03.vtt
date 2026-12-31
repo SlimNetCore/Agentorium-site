@@ -1,0 +1,350 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:05.461
+Chapitre trois : installer Agentorium, sur un poste, puis sur un serveur
+
+00:00:05.461 --> 00:00:06.007
+d'équipe.
+
+00:00:06.327 --> 00:00:09.690
+Chaque étape est montrée, du fichier à télécharger jusqu'à la
+
+00:00:09.690 --> 00:00:10.572
+désinstallation.
+
+00:00:11.667 --> 00:00:14.632
+Demandez les paquets depuis la page Contact du site.
+
+00:00:14.952 --> 00:00:19.176
+Sous Windows, prenez de préférence le fichier qui se termine par setup.
+
+00:00:19.496 --> 00:00:21.800
+Linux et macOS ont leurs propres formats.
+
+00:00:22.900 --> 00:00:26.384
+Lancez le fichier. Il n'est pas signé : si Windows affiche un
+
+00:00:26.384 --> 00:00:28.383
+avertissement, exécutez quand même.
+
+00:00:28.703 --> 00:00:32.779
+Suivez l'assistant, en anglais. Il installe pour votre compte, sans droits
+
+00:00:32.779 --> 00:00:33.716
+d'administrateur.
+
+00:00:34.036 --> 00:00:37.087
+Ouvrez ensuite Agentorium depuis le menu Démarrer.
+
+00:00:37.407 --> 00:00:40.671
+Le relancer ramène simplement la fenêtre déjà ouverte.
+
+00:00:41.767 --> 00:00:45.950
+Au premier lancement, le Studio affiche Bienvenue dans Agentorium, avec
+
+00:00:45.950 --> 00:00:46.716
+trois étapes.
+
+00:00:47.036 --> 00:00:51.285
+Connecter un modèle, choisir une équipe, lancer. Modifier rouvre une étape
+
+00:00:51.285 --> 00:00:51.687
+passée.
+
+00:00:52.800 --> 00:00:56.859
+Cliquez sur votre fournisseur ; le bouton Autre ouvre les réglages pour les
+
+00:00:56.859 --> 00:00:57.237
+autres.
+
+00:00:57.557 --> 00:01:01.410
+Collez la clé s'il en faut une, puis vérifiez la connexion. Un refus
+
+00:01:01.410 --> 00:01:02.827
+s'affiche avec sa raison.
+
+00:01:03.147 --> 00:01:05.237
+Choisissez le modèle, puis continuez.
+
+00:01:05.557 --> 00:01:08.160
+Plus tard, les clés se gèrent dans Fournisseurs et clés.
+
+00:01:09.267 --> 00:01:13.564
+Avec Ollama, téléchargez un modèle. Avec Claude Code, connectez-vous une
+
+00:01:13.564 --> 00:01:14.877
+fois dans un terminal.
+
+00:01:15.197 --> 00:01:18.312
+Ce compte Claude Code n'est vérifié qu'au premier lancement.
+
+00:01:18.632 --> 00:01:22.373
+Les clés vont dans le trousseau du système, jamais dans la base, les
+
+00:01:22.373 --> 00:01:23.859
+exports ni les sauvegardes.
+
+00:01:24.967 --> 00:01:28.908
+Pour un premier essai, choisissez Rédacteur et relecteur : deux agents,
+
+00:01:28.908 --> 00:01:29.575
+aucun outil.
+
+00:01:29.895 --> 00:01:34.205
+Vous pouvez aussi importer un paquet, partir d'un pipeline vide, ou décrire
+
+00:01:34.205 --> 00:01:35.527
+l'équipe à l'Assistant.
+
+00:01:36.633 --> 00:01:40.836
+Une consigne d'exemple, la demande confiée à l'équipe, est déjà écrite.
+
+00:01:41.156 --> 00:01:45.081
+Cliquez sur Lancer et regarder : le Studio s'ouvre et les agents s'animent.
+
+00:01:45.401 --> 00:01:47.620
+Ouvrir sans lancer crée seulement l'équipe.
+
+00:01:48.733 --> 00:01:52.238
+Ensuite, le bandeau Premiers pas reste en haut, et ses quatre étapes se
+
+00:01:52.238 --> 00:01:52.979
+cochent seules.
+
+00:01:53.299 --> 00:01:57.440
+Connecter un modèle, créer un pipeline, lancer une exécution, lire le
+
+00:01:57.440 --> 00:01:57.800
+suivi.
+
+00:01:58.120 --> 00:02:02.526
+Il propose de corriger une clé refusée. La croix le masque, la palette le
+
+00:02:02.526 --> 00:02:03.069
+rappelle.
+
+00:02:04.167 --> 00:02:08.500
+Vos données sont dans un dossier séparé du programme, sous AppData avec
+
+00:02:08.500 --> 00:02:08.988
+Windows.
+
+00:02:09.308 --> 00:02:13.300
+On y trouve la base, les sauvegardes, le travail des agents, les journaux
+
+00:02:13.300 --> 00:02:14.065
+et les outils.
+
+00:02:14.385 --> 00:02:18.076
+Ce dossier ne se déplace pas ; le dossier de travail des agents, si.
+
+00:02:18.396 --> 00:02:21.639
+Recopiez régulièrement les sauvegardes sur un autre disque.
+
+00:02:22.733 --> 00:02:26.629
+Pour que les planifications tournent sans fenêtre, activez le réglage
+
+00:02:26.629 --> 00:02:27.363
+Arrière-plan.
+
+00:02:27.683 --> 00:02:31.821
+Agentorium démarre avec votre session, et reste actif fenêtre fermée.
+
+00:02:32.141 --> 00:02:34.851
+Pour l'arrêter : l'icône près de l'horloge, puis Quitter.
+
+00:02:35.967 --> 00:02:39.776
+La désinstallation retire le programme. D'après le code, elle laisse
+
+00:02:39.776 --> 00:02:41.513
+données, clés et moteur Docker.
+
+00:02:41.833 --> 00:02:45.676
+Sauvegardez, coupez l'arrière-plan, quittez, puis désinstallez depuis
+
+00:02:45.676 --> 00:02:46.121
+Windows.
+
+00:02:46.441 --> 00:02:50.111
+Effacer ensuite le moteur, les données et les clés est définitif.
+
+00:02:50.431 --> 00:02:53.375
+Ces étapes n'ont pas été essayées sur un paquet réel.
+
+00:02:54.467 --> 00:02:58.606
+Les développeurs peuvent lancer depuis les sources, avec Rust, Node.js et
+
+00:02:58.606 --> 00:02:58.947
+Tauri.
+
+00:02:59.267 --> 00:03:02.275
+Dans un simple navigateur, les données sont simulées.
+
+00:03:02.595 --> 00:03:06.477
+Viennent ensuite la première configuration et la mise en service.
+
+00:03:07.567 --> 00:03:11.475
+Le serveur d'équipe, c'est Agentorium sans fenêtre, pour plusieurs
+
+00:03:11.475 --> 00:03:13.369
+personnes. Voici les six étapes.
+
+00:03:14.467 --> 00:03:18.157
+Le jeton d'installation protège la création du premier compte.
+
+00:03:18.477 --> 00:03:22.296
+La clé maîtresse chiffre les clés saisies. Perdue, elles sont illisibles.
+
+00:03:22.616 --> 00:03:27.191
+La clé d'API sert aux scripts, et devient obligatoire si le serveur écoute
+
+00:03:27.191 --> 00:03:28.056
+sur le réseau.
+
+00:03:28.376 --> 00:03:30.360
+Prenez des valeurs longues et aléatoires.
+
+00:03:31.467 --> 00:03:35.628
+Avec Docker, le dépôt du projet doit être sur le serveur : aucune image
+
+00:03:35.628 --> 00:03:36.800
+prête n'est publiée.
+
+00:03:37.120 --> 00:03:41.067
+Écrivez les secrets et le domaine dans un fichier, puis lancez la commande.
+
+00:03:41.387 --> 00:03:45.376
+Le profil HTTPS ajoute Caddy, qui obtient le certificat.
+
+00:03:45.696 --> 00:03:49.621
+Sous Linux, donnez le dossier de données à l'utilisateur du conteneur.
+
+00:03:50.733 --> 00:03:54.637
+Sans Docker, vous construisez le programme et l'interface, puis démarrez.
+
+00:03:54.957 --> 00:03:58.883
+Sans l'interface web indiquée, le serveur n'offre que son API.
+
+00:03:59.203 --> 00:04:01.379
+Par défaut, il n'écoute que sur la machine.
+
+00:04:01.699 --> 00:04:05.240
+Son journal sort à l'écran. Un service Windows n'est pas prévu.
+
+00:04:06.333 --> 00:04:08.552
+Le serveur peut partir d'une base vide.
+
+00:04:08.872 --> 00:04:12.934
+Ou copiez-y la base du poste avant le premier démarrage, application
+
+00:04:12.934 --> 00:04:13.352
+fermée.
+
+00:04:13.672 --> 00:04:16.360
+Ne partagez jamais un même fichier entre les deux.
+
+00:04:17.467 --> 00:04:22.085
+SQLite ne demande rien, mais n'admet qu'un serveur. PostgreSQL en admet
+
+00:04:22.085 --> 00:04:22.736
+plusieurs.
+
+00:04:23.056 --> 00:04:27.269
+Avec PostgreSQL, la sauvegarde n'est pas automatique : planifiez-la, et
+
+00:04:27.269 --> 00:04:28.752
+avant chaque mise à jour.
+
+00:04:29.072 --> 00:04:33.454
+Définissez son adresse, et installez l'extension pgvector pour les bases de
+
+00:04:33.454 --> 00:04:34.213
+connaissance.
+
+00:04:34.533 --> 00:04:36.965
+Une commande permet de passer de l'une à l'autre.
+
+00:04:38.067 --> 00:04:43.281
+Ici, un proxy placé devant le serveur fournit le HTTPS, et Caddy suffit. Le
+
+00:04:43.281 --> 00:04:45.853
+serveur sait aussi chiffrer lui-même.
+
+00:04:46.173 --> 00:04:50.171
+Un autre proxy doit laisser passer l'affichage en direct et indiquer
+
+00:04:50.171 --> 00:04:51.464
+l'adresse du visiteur.
+
+00:04:51.784 --> 00:04:55.112
+Sinon, la limite des tentatives de connexion se contourne.
+
+00:04:55.432 --> 00:04:59.123
+Sur une autre machine, ce proxy doit être déclaré de confiance.
+
+00:05:00.233 --> 00:05:01.833
+Ouvrez l'adresse de l'espace.
+
+00:05:02.153 --> 00:05:06.073
+Saisissez le jeton, votre nom, votre e-mail et un mot de passe de dix
+
+00:05:06.073 --> 00:05:07.209
+caractères au moins.
+
+00:05:07.529 --> 00:05:09.684
+Ce premier compte est administrateur.
+
+00:05:10.800 --> 00:05:13.972
+Les clés se saisissent comme sur un poste, ou par variables
+
+00:05:13.972 --> 00:05:14.832
+d'environnement.
+
+00:05:15.152 --> 00:05:19.047
+Ajoutez un membre avec un mot de passe provisoire, ou créez un lien
+
+00:05:19.047 --> 00:05:19.803
+d'invitation.
+
+00:05:20.123 --> 00:05:24.304
+Ce lien sert une seule fois et ne donne jamais le rôle d'administrateur.
+
+00:05:24.624 --> 00:05:28.952
+Lecteur, opérateur, éditeur, administrateur : chaque rôle ajoute des
+
+00:05:28.952 --> 00:05:32.261
+droits. La connexion d'entreprise se règle là aussi.
+
+00:05:33.367 --> 00:05:36.289
+Depuis un navigateur, ouvrez l'adresse de l'espace.
+
+00:05:36.609 --> 00:05:40.599
+Depuis l'application, ouvrez Équipe, saisissez l'adresse, puis Rejoignez.
+
+00:05:40.919 --> 00:05:45.404
+Pour un essai local, précisez HTTP. Revenir au mode local ramène vos
+
+00:05:45.404 --> 00:05:45.932
+données.
+
+00:05:47.033 --> 00:05:50.596
+Dès qu'un compte existe, les commandes sur le serveur sont coupées.
+
+00:05:50.916 --> 00:05:55.532
+Ouvrir le moteur Docker au conteneur donne un accès administrateur, et ce
+
+00:05:55.532 --> 00:05:57.999
+montage n'a pas été essayé entièrement.
+
+00:05:58.319 --> 00:06:02.265
+Cinq échecs de connexion bloquent quinze minutes, et les sessions expirent.
+
+00:06:02.585 --> 00:06:05.679
+L'abonnement Claude Code passe par l'application du membre.
+
+00:06:06.767 --> 00:06:10.265
+Pour essayer sans Docker ni HTTPS, une commande suffit.
+
+00:06:10.585 --> 00:06:14.020
+Ouvrez l'adresse locale. Ces valeurs ne conviennent qu'à un essai.
+

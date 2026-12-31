@@ -118,6 +118,41 @@
     bar.insertBefore(a, bar.firstChild);
   }
 
-  function init() { lightbox(); checks(); done(); parcours(); chooser(); language(); }
+  // Le guide en vidéo (en français) : un lecteur en haut de chaque page, au bon moment du film, et la page « guide-video » avec tous les
+  // chapitres. Les vidéos sont sur le site public, pas dans ce dépôt ; la liste ci-dessous vient de videos/guide/dans-le-guide.mjs.
+  var FILM = /*FILM*/{"chapitres":[["Découvrir Agentorium",336,"introduction"],["Prérequis et choix",279,"prerequis"],["Installer le poste",375,"installation"],["Première configuration",225,"premiere-configuration"],["Sécurité et confidentialité",530,"securite"],["Confiance et conformité",317,"confiance"],["Exploiter et dépanner",413,"exploitation"],["Les concepts et le Studio",645,"concepts"],["Lancer et relier les agents",409,"lancer"],["Instances, sous-agents, Assistant",512,"instances"],["Modèles, skills et connaissance",511,"providers"],["Le menu Métier",568,"metier"],["Connexions, voix, API, grandes bases",471,"connexions-externes"],["Prédire, outils maison, suivi, export",601,"predire"],["Serveur, applications et équipe",801,"serveur"],["Les 18 tutoriels",766,"parcours"],["Exemples et aide-mémoire",231,"exemples"]],"pages":{"introduction":[1,0],"nouveautes":[1,125],"prerequis":[2,0],"choisir-installation":[2,177],"installation":[3,0],"installation-serveur":[3,187],"premiere-configuration":[4,0],"securite":[5,0],"reseau-et-chiffrement":[5,463],"signature-et-mises-a-jour":[5,490],"confiance":[6,0],"conformite":[6,231],"exploitation":[7,0],"mise-en-service":[7,245],"depannage":[7,287],"concepts":[8,0],"studio":[8,95],"lancer":[9,0],"relations":[9,171],"harness":[9,290],"instances":[10,0],"sous-agents":[10,132],"assistant":[10,316],"providers":[11,0],"skills-knowledge":[11,141],"metier":[12,0],"connexions-externes":[13,0],"voix-images-economies":[13,84],"api":[13,234],"grandes-bases":[13,271],"predire":[14,0],"outils-maison":[14,191],"suivi":[14,356],"export-import":[14,541],"serveur":[15,0],"application-exportee":[15,222],"application-pipeline":[15,350],"equipe":[15,615],"parcours":[16,0],"tutoriels/01-premier-agent":[16,39],"tutoriels/02-chaine":[16,73],"tutoriels/03-connexions":[16,112],"tutoriels/04-memoire":[16,149],"tutoriels/05-skills":[16,184],"tutoriels/06-revue":[16,214],"tutoriels/07-boucle":[16,246],"tutoriels/08-dialogue":[16,279],"tutoriels/09-assistant":[16,305],"tutoriels/10-equipe-complexe":[16,339],"tutoriels/11-instances":[16,411],"tutoriels/12-sous-agents":[16,441],"tutoriels/13-donnees-confidentielles":[16,475],"tutoriels/14-corriger-un-bug":[16,526],"tutoriels/15-application-exportee":[16,578],"tutoriels/16-prouver-une-livraison":[16,613],"tutoriels/17-table-fictive-et-prediction":[16,659],"tutoriels/18-registre-des-usages":[16,714],"exemples":[17,0],"reference":[17,60],"build":[17,168]}}/*FIN*/;
+  var VIDEOS = 'https://slimnetcore.github.io/Agentorium-site/video/guide/';
+  function duree(s) { var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = ('0' + s % 60).slice(-2); return h ? h + ':' + ('0' + m).slice(-2) + ':' + r : m + ':' + r; }
+  function lecteur(n, debut) {
+    var c = FILM.chapitres[n - 1], base = VIDEOS + 'guide-' + ('0' + n).slice(-2);
+    var v = document.createElement('video'); v.controls = true; v.preload = 'none'; v.poster = base + '.jpg'; v.setAttribute('playsinline', '');
+    v.setAttribute('aria-label', tr('Vidéo, chapitre ', 'Video in French, chapter ') + n + ' : ' + c[0]);
+    v.src = base + '.mp4' + (debut ? '#t=' + debut : '');
+    // Les sous-titres ne se chargent que depuis le même site : ailleurs, le navigateur les refuse.
+    if (VIDEOS.indexOf(location.origin + '/') === 0) { var t = document.createElement('track'); t.kind = 'captions'; t.srclang = 'fr'; t.label = 'Français'; t.src = base + '.vtt'; v.appendChild(t); }
+    // Une seule vidéo à la fois.
+    v.addEventListener('play', function () { document.querySelectorAll('.ag-video video').forEach(function (o) { if (o !== v) o.pause(); }); });
+    return v;
+  }
+  function film() {
+    var tout = document.querySelector('.ag-videos'), racine = typeof path_to_root === 'string' ? path_to_root : '';
+    if (tout) {
+      tout.innerHTML = '';
+      FILM.chapitres.forEach(function (c, i) {
+        var f = document.createElement('figure'); f.className = 'ag-video'; f.id = 'chapitre-' + (i + 1); f.appendChild(lecteur(i + 1, 0));
+        var l = document.createElement('figcaption'), b = document.createElement('b'), a = document.createElement('a');
+        b.textContent = (i + 1) + '. ' + c[0]; a.href = racine + c[2] + '.html'; a.textContent = tr('Lire les pages', 'Read the pages');
+        l.appendChild(b); l.appendChild(document.createTextNode(' · ' + duree(c[1]) + ' · ')); l.appendChild(a); f.appendChild(l); tout.appendChild(f);
+      });
+      return;
+    }
+    var m = location.pathname.match(/((?:tutoriels\/)?[^\/]*?)(?:\.html)?$/), page = (m && m[1]) || 'index', p = FILM.pages[page === 'index' ? 'introduction' : page], h = document.querySelector('.content main h1');
+    if (EN || !p || !h) return;
+    var g = document.createElement('figure'), q = document.createElement('figcaption'), s = document.createElement('a'); g.className = 'ag-video'; g.appendChild(lecteur(p[0], p[1]));
+    q.textContent = 'Cette page en vidéo : chapitre ' + p[0] + (p[1] ? ', à partir de ' + duree(p[1]) : '') + '. '; s.href = racine + 'guide-video.html'; s.textContent = 'Tous les chapitres'; q.appendChild(s); g.appendChild(q);
+    h.insertAdjacentElement('afterend', g);
+  }
+
+  function init() { lightbox(); checks(); done(); parcours(); chooser(); language(); film(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

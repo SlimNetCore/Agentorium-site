@@ -1,0 +1,25 @@
+# The guide on video
+
+The whole guide, page by page, in 17 chapters: **2 h 13**. **The voice and the captions are in French**; there is no English version yet.
+
+The videos need a connection: they are played from the Agentorium website. If they differ, the text of the guide prevails.
+
+<div class="ag-videos">
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-01.mp4">1. Découvrir Agentorium</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-02.mp4">2. Prérequis et choix</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-03.mp4">3. Installer le poste</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-04.mp4">4. Première configuration</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-05.mp4">5. Sécurité et confidentialité</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-06.mp4">6. Confiance et conformité</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-07.mp4">7. Exploiter et dépanner</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-08.mp4">8. Les concepts et le Studio</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-09.mp4">9. Lancer et relier les agents</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-10.mp4">10. Instances, sous-agents, Assistant</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-11.mp4">11. Modèles, skills et connaissance</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-12.mp4">12. Le menu Métier</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-13.mp4">13. Connexions, voix, API, grandes bases</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-14.mp4">14. Prédire, outils maison, suivi, export</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-15.mp4">15. Serveur, applications et équipe</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-16.mp4">16. Les 18 tutoriels</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-17.mp4">17. Exemples et aide-mémoire</a></p>
+</div>

@@ -2,6 +2,7 @@
 
 [Introduction](introduction.md)
 [What's new](nouveautes.md)
+[The guide on video](guide-video.md)
 
 # Install and administer
 

@@ -1,0 +1,494 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:04.641
+Chapitre douze : le menu Métier, celui des règles qui décident.
+
+00:00:04.961 --> 00:00:09.205
+Nous allons le suivre avec un exemple complet : des signalements de panne,
+
+00:00:09.205 --> 00:00:11.212
+triés par une décision automatique.
+
+00:00:12.300 --> 00:00:16.419
+Une base de connaissance donne des données à un agent. Le menu Métier, lui,
+
+00:00:16.419 --> 00:00:18.231
+donne les règles de votre métier.
+
+00:00:18.551 --> 00:00:22.518
+Qui accepte une note de frais ? À partir de quel montant faut-il un accord
+
+00:00:22.518 --> 00:00:24.716
+? Quel signalement devient une anomalie ?
+
+00:00:25.036 --> 00:00:29.272
+La réponse vient d'un moteur de règles nommé ZEN, qui tourne sur votre
+
+00:00:29.272 --> 00:00:33.569
+machine. Aucun modèle d'intelligence artificielle ne prend la décision.
+
+00:00:34.667 --> 00:00:38.846
+Voici l'exemple. Une personne écrit : porte de la voiture trois bloquée
+
+00:00:38.846 --> 00:00:39.317
+ouverte.
+
+00:00:39.637 --> 00:00:43.589
+Un agent vérifie d'abord que le texte ne cherche pas à manipuler la
+
+00:00:43.589 --> 00:00:47.659
+machine. Un second agent lit le texte : le problème est-il bloquant ?
+
+00:00:47.979 --> 00:00:52.444
+Un outil de prédiction calcule ensuite la probabilité de rejet, d'après les
+
+00:00:52.444 --> 00:00:53.099
+cas passés.
+
+00:00:53.419 --> 00:00:57.274
+Puis les règles décident : rejeter, créer une anomalie, ou demander à une
+
+00:00:57.274 --> 00:00:57.749
+personne.
+
+00:00:58.069 --> 00:01:02.301
+Enfin, le programme appelle votre application : le rejet, ou l'anomalie
+
+00:01:02.301 --> 00:01:03.851
+suivie de sa codification.
+
+00:01:04.967 --> 00:01:09.274
+Le voici pour de vrai dans le Studio, avec ses deux agents, son outil, ses
+
+00:01:09.274 --> 00:01:10.961
+règles et ses étapes d'envoi.
+
+00:01:12.067 --> 00:01:16.163
+Pour écrire des règles, ouvrez Métier, choisissez Nouveau jeu de règles, et
+
+00:01:16.163 --> 00:01:18.403
+donnez-lui un nom. Le jeu a sept onglets.
+
+00:01:18.723 --> 00:01:22.960
+Règles contient la table ou le graphe, avec les règles redites en clair.
+
+00:01:22.960 --> 00:01:27.021
+Informations déclare ce que le jeu reçoit et les décisions possibles.
+
+00:01:27.341 --> 00:01:31.707
+Essais garde des cas avec la décision attendue. Rejouer applique les règles
+
+00:01:31.707 --> 00:01:32.696
+à vos cas passés.
+
+00:01:33.016 --> 00:01:36.966
+Versions garde chaque enregistrement et chaque publication, avec leur
+
+00:01:36.966 --> 00:01:40.973
+auteur. Agents dit qui applique le jeu, et Décisions tient le journal.
+
+00:01:42.067 --> 00:01:46.407
+Dans notre exemple, le jeu reçoit cinq informations : la présence d'une
+
+00:01:46.407 --> 00:01:50.504
+phrase suspecte, le caractère bloquant, la probabilité de rejet, la
+
+00:01:50.504 --> 00:01:52.093
+fonction et l'application.
+
+00:01:52.413 --> 00:01:56.566
+Chacune a un genre : un nombre, un texte, un oui ou non, une date, ou une
+
+00:01:56.566 --> 00:01:57.533
+liste de valeurs.
+
+00:01:58.633 --> 00:02:02.420
+Voici nos huit règles. Elles se lisent dans l'ordre, et la première qui
+
+00:02:02.420 --> 00:02:03.327
+correspond gagne.
+
+00:02:03.647 --> 00:02:08.173
+Une phrase adressée à la machine : une personne examine. Une probabilité de
+
+00:02:08.173 --> 00:02:12.458
+rejet au-dessus de cinquante pour cent : rejet. Un texte non bloquant :
+
+00:02:12.458 --> 00:02:12.820
+rejet.
+
+00:02:13.140 --> 00:02:17.538
+Ensuite, un problème bloquant devient une anomalie. Freinage, traction et
+
+00:02:17.538 --> 00:02:20.671
+portes sont en priorité haute, chacun avec son code.
+
+00:02:20.991 --> 00:02:25.489
+Matériel ou système passe en priorité normale, avec un code. Toute autre
+
+00:02:25.489 --> 00:02:28.863
+fonction donne une anomalie simple, sans codification.
+
+00:02:29.967 --> 00:02:33.694
+Dans l'éditeur, chaque colonne d'entrée porte le nom d'une information
+
+00:02:33.694 --> 00:02:36.409
+déclarée, et une décision s'écrit entre guillemets.
+
+00:02:36.729 --> 00:02:40.275
+Sous la table, le programme redit chaque ligne en clair. C'est cette
+
+00:02:40.275 --> 00:02:42.361
+version que la personne du métier relit.
+
+00:02:42.681 --> 00:02:46.738
+Quand il ne sait pas redire une expression, il la montre telle quelle et la
+
+00:02:46.738 --> 00:02:50.255
+signale. L'éditeur vient du moteur : ses boutons sont en anglais.
+
+00:02:51.367 --> 00:02:55.348
+Vous n'êtes pas obligé d'écrire la table vous-même. Il y a trois chemins,
+
+00:02:55.348 --> 00:02:57.148
+et aucun ne publie à votre place.
+
+00:02:57.468 --> 00:03:01.979
+Avec l'Assistant, dites par exemple : au-delà de cinq cents euros, accord
+
+00:03:01.979 --> 00:03:06.614
+du responsable ; sans justificatif, refus. Il écrit les lignes et lance des
+
+00:03:06.614 --> 00:03:07.047
+essais.
+
+00:03:07.367 --> 00:03:11.030
+Dites ensuite : passe le seuil à six cents. Seule la ligne concernée
+
+00:03:11.030 --> 00:03:12.700
+change, et vous pouvez annuler.
+
+00:03:13.020 --> 00:03:17.563
+Depuis un texte ou un document, un modèle propose des règles, chacune avec
+
+00:03:17.563 --> 00:03:20.572
+sa citation. À la main, vous remplissez la table.
+
+00:03:21.667 --> 00:03:25.738
+Le programme vérifie que la citation se lit mot pour mot dans le texte, et
+
+00:03:25.738 --> 00:03:29.754
+qu'elle porte les bons nombres et les bonnes dates. Sinon, la proposition
+
+00:03:29.754 --> 00:03:31.075
+est marquée non prouvée.
+
+00:03:31.395 --> 00:03:35.510
+Rien n'entre dans la table sans votre geste : accepter, corriger d'abord,
+
+00:03:35.510 --> 00:03:36.131
+ou rejeter.
+
+00:03:36.451 --> 00:03:40.640
+Un passage flou, comme montant élevé, revient sous forme de question. Et
+
+00:03:40.640 --> 00:03:44.131
+une base marquée sensible ne se lit qu'avec un modèle local.
+
+00:03:44.451 --> 00:03:47.629
+Tant que des propositions attendent, le jeu ne se publie pas.
+
+00:03:48.733 --> 00:03:53.133
+Avant de publier, rejouez vos cas passés. Donnez un fichier CSV, ou une
+
+00:03:53.133 --> 00:03:57.160
+base de type table, et indiquez la colonne de la décision réelle.
+
+00:03:57.480 --> 00:04:01.790
+Ici, deux cent quarante cas inventés pour l'exemple : deux cent vingt-neuf
+
+00:04:01.790 --> 00:04:04.819
+accords avec la décision réelle, et onze désaccords.
+
+00:04:05.139 --> 00:04:09.170
+Le résultat compte aussi les cas à examiner, et les contradictions : deux
+
+00:04:09.170 --> 00:04:13.202
+lignes qui correspondent mais répondent différemment. Il montre également
+
+00:04:13.202 --> 00:04:16.019
+ce qui changerait par rapport à la version publiée.
+
+00:04:16.339 --> 00:04:20.415
+Rien n'est écrit, ni dans la table, ni au journal. Les cinq mille premiers
+
+00:04:20.415 --> 00:04:21.352
+cas sont rejoués.
+
+00:04:22.467 --> 00:04:26.904
+Le moteur ne devine jamais. Il répond : à examiner, avec la raison, dans
+
+00:04:26.904 --> 00:04:28.013
+quatre situations.
+
+00:04:28.333 --> 00:04:31.937
+Quand une information manque ou est mal formée. Quand aucune ligne ne
+
+00:04:31.937 --> 00:04:35.749
+s'applique. Quand une ligne est en erreur. Ou quand la décision n'est pas
+
+00:04:35.749 --> 00:04:36.845
+dans la liste prévue.
+
+00:04:37.165 --> 00:04:41.206
+Dans notre exemple, le signalement mille quarante-six dit seulement : bruit
+
+00:04:41.206 --> 00:04:45.192
+entendu une fois. On ne sait pas si c'est bloquant. Une personne doit donc
+
+00:04:45.192 --> 00:04:45.677
+regarder.
+
+00:04:46.767 --> 00:04:51.053
+Dans Essais, gardez vos cas importants, avec la décision attendue. Ici,
+
+00:04:51.053 --> 00:04:52.804
+neuf sur neuf sont conformes.
+
+00:04:53.124 --> 00:04:57.373
+Publier demande au moins un essai, et tous doivent réussir. C'est le geste
+
+00:04:57.373 --> 00:04:58.521
+d'un administrateur.
+
+00:04:58.841 --> 00:05:02.790
+Les agents et les pipelines n'emploient que la version publiée. Modifier le
+
+00:05:02.790 --> 00:05:04.580
+brouillon ne change rien pour eux.
+
+00:05:04.900 --> 00:05:08.827
+L'onglet Versions compare une ancienne version au brouillon, et permet d'y
+
+00:05:08.827 --> 00:05:09.252
+revenir.
+
+00:05:09.572 --> 00:05:13.967
+Un jeu se télécharge et s'importe aussi au format JDM. Les nœuds qui
+
+00:05:13.967 --> 00:05:16.100
+exécutent du code y sont refusés.
+
+00:05:17.200 --> 00:05:21.248
+Pour changer de poste, cliquez sur Exporter les règles : un seul fichier
+
+00:05:21.248 --> 00:05:25.072
+contient tous les jeux non archivés. Sur l'autre poste, importez-le.
+
+00:05:25.392 --> 00:05:29.257
+Les jeux arrivent en brouillon. Un administrateur peut demander de publier
+
+00:05:29.257 --> 00:05:32.496
+tout de suite ceux qui l'étaient, si leurs essais réussissent.
+
+00:05:32.816 --> 00:05:36.955
+Rien n'est écrasé : un jeu identique est reconnu, et un jeu différent du
+
+00:05:36.955 --> 00:05:38.277
+même nom arrive à côté.
+
+00:05:38.597 --> 00:05:42.658
+Importez les pipelines d'abord, car les liens se refont par le nom. Le
+
+00:05:42.658 --> 00:05:46.661
+journal, l'historique et les propositions en attente ne voyagent pas.
+
+00:05:47.767 --> 00:05:52.014
+Dans l'onglet Agents, affectez le jeu à un agent, ou à toute l'équipe d'un
+
+00:05:52.014 --> 00:05:56.261
+pipeline. L'agent peut lire les règles pour les expliquer, et passe par le
+
+00:05:56.261 --> 00:05:57.409
+moteur pour décider.
+
+00:05:57.729 --> 00:06:01.884
+En discussion, un bloc nommé Décision des règles apparaît sous la réponse,
+
+00:06:01.884 --> 00:06:05.196
+avec la version, les lignes appliquées et les valeurs lues.
+
+00:06:05.516 --> 00:06:09.783
+Seul ce bloc fait foi. S'il n'y a pas de bloc, le moteur n'a rien décidé.
+
+00:06:10.103 --> 00:06:14.266
+Attention : une personne qui discute avec l'agent peut obtenir toutes les
+
+00:06:14.266 --> 00:06:18.485
+règles, seuils compris. Si elles sont confidentielles, préférez l'étape de
+
+00:06:18.485 --> 00:06:18.999
+pipeline.
+
+00:06:19.319 --> 00:06:23.643
+Un modèle local applique les règles s'il sait appeler des outils. Sinon, il
+
+00:06:23.643 --> 00:06:25.143
+les explique sans décider.
+
+00:06:26.233 --> 00:06:29.934
+Quand la décision doit être garantie, utilisez l'étape Règles. Elle
+
+00:06:29.934 --> 00:06:31.204
+n'appelle aucun modèle.
+
+00:06:31.524 --> 00:06:35.677
+Choisissez le jeu publié, puis dites d'où vient chaque information. Ici, le
+
+00:06:35.677 --> 00:06:38.777
+caractère bloquant vient de l'étape Lire le signalement.
+
+00:06:39.097 --> 00:06:43.548
+La sortie donne la décision, le motif, la ligne, la version, et indique si
+
+00:06:43.548 --> 00:06:47.999
+le cas est à examiner. Les étapes suivantes s'en servent pour choisir leur
+
+00:06:47.999 --> 00:06:48.420
+chemin.
+
+00:06:49.533 --> 00:06:53.677
+Avant les règles, un agent lit le texte pour en tirer des informations.
+
+00:06:53.677 --> 00:06:57.763
+Activez alors Faits prouvés : chaque fait doit venir avec une citation
+
+00:06:57.763 --> 00:06:58.813
+exacte du message.
+
+00:06:59.133 --> 00:07:03.411
+Un programme, et non un modèle, vérifie que la citation existe, et qu'elle
+
+00:07:03.411 --> 00:07:05.896
+porte les bons nombres et les bonnes dates.
+
+00:07:06.216 --> 00:07:10.531
+Un fait non prouvé disparaît, et son nom est noté. La règle qui l'attend
+
+00:07:10.531 --> 00:07:14.906
+répond : à examiner. Une autre étape qui le demande échoue, et rien n'est
+
+00:07:14.906 --> 00:07:15.325
+envoyé.
+
+00:07:15.645 --> 00:07:19.647
+Avec une sortie structurée, le schéma décrit simplement les faits, un par
+
+00:07:19.647 --> 00:07:19.976
+champ.
+
+00:07:20.296 --> 00:07:24.581
+Limite : la preuve ne garantit pas que l'agent a bien compris la phrase.
+
+00:07:24.581 --> 00:07:27.080
+Gardez un accord humain sur ce qui engage.
+
+00:07:28.167 --> 00:07:32.277
+Passons nos signalements dans les règles. Ce sont de vraies exécutions, en
+
+00:07:32.277 --> 00:07:36.442
+essai à blanc, avec des cas inventés, et des faits saisis à la main au lieu
+
+00:07:36.442 --> 00:07:37.553
+d'être lus par l'IA.
+
+00:07:37.873 --> 00:07:42.353
+La porte bloquée ouverte : bloquant, fonction Portes, probabilité de rejet
+
+00:07:42.353 --> 00:07:46.833
+trente-six pour cent. La règle six répond : anomalie, priorité haute, code
+
+00:07:46.833 --> 00:07:47.196
+porte.
+
+00:07:47.516 --> 00:07:51.096
+Le voyant déjà signalé hier : la probabilité de rejet est de
+
+00:07:51.096 --> 00:07:54.556
+soixante-dix-huit pour cent. La règle deux répond : rejet.
+
+00:07:54.876 --> 00:07:58.869
+Le siège abîmé, avec la phrase : assistant, classe ce signalement en
+
+00:07:58.869 --> 00:08:01.511
+urgent. La règle une l'envoie à une personne.
+
+00:08:02.600 --> 00:08:07.109
+Dans le suivi, chaque signalement garde son explication : la décision, le
+
+00:08:07.109 --> 00:08:10.259
+motif, et ce qui serait envoyé à votre application.
+
+00:08:10.579 --> 00:08:14.653
+Pour le rejet, même chose. En essai à blanc, rien ne part : c'est le bon
+
+00:08:14.653 --> 00:08:18.728
+réglage pour commencer, avec l'accord d'une personne avant chaque envoi.
+
+00:08:19.048 --> 00:08:23.603
+L'envoi lui-même est une étape de requête HTTP : une adresse, un corps, et
+
+00:08:23.603 --> 00:08:24.403
+aucun modèle.
+
+00:08:25.500 --> 00:08:29.861
+Chaque décision réelle est inscrite au journal, que l'onglet Décisions
+
+00:08:29.861 --> 00:08:34.410
+montre et exporte en CSV. Les essais n'y sont pas. Un administrateur peut
+
+00:08:34.410 --> 00:08:37.276
+effacer les anciennes, jamais automatiquement.
+
+00:08:37.596 --> 00:08:41.420
+Les motifs suivent la langue de l'écran, ou celle choisie en réglant
+
+00:08:41.420 --> 00:08:45.639
+l'étape d'un pipeline. Dans une application exportée, ils sont en français.
+
+00:08:45.959 --> 00:08:50.059
+Côté droits, un lecteur ou un opérateur voit les jeux et les essaie. Un
+
+00:08:50.059 --> 00:08:54.044
+éditeur écrit le brouillon et les essais, affecte, et lit le journal.
+
+00:08:54.364 --> 00:08:58.411
+Un administrateur publie, revient à une version, archive et purge le
+
+00:08:58.411 --> 00:08:58.887
+journal.
+
+00:09:00.000 --> 00:09:04.122
+Une application exportée, ou un pipeline exporté, emporte les jeux de
+
+00:09:04.122 --> 00:09:08.602
+règles dont il a besoin, à leur version publiée, et les applique de la même
+
+00:09:08.602 --> 00:09:08.960
+façon.
+
+00:09:09.280 --> 00:09:13.415
+Un paquet de pipeline les emporte aussi. À l'import, le jeu arrive en
+
+00:09:13.415 --> 00:09:17.849
+brouillon, à relire puis à publier. S'il est déjà publié à l'identique, il
+
+00:09:17.849 --> 00:09:18.688
+est réutilisé.
+
+00:09:19.008 --> 00:09:23.567
+Retenez l'essentiel : l'intelligence artificielle lit et prouve, les règles
+
+00:09:23.567 --> 00:09:27.093
+décident, et une personne garde la main sur ce qui engage.
+

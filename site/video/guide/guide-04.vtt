@@ -1,0 +1,203 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:05.038
+Chapitre quatre : les réglages à faire avant de confier la plateforme à
+
+00:00:05.038 --> 00:00:05.537
+d'autres.
+
+00:00:05.857 --> 00:00:09.833
+Nous suivons l'écran des réglages, des modèles jusqu'à la vérification
+
+00:00:09.833 --> 00:00:10.231
+finale.
+
+00:00:11.333 --> 00:00:15.237
+Tout se trouve dans Connecteurs et Paramètres, avec un champ de recherche.
+
+00:00:15.557 --> 00:00:17.755
+Les rubriques sont rangées en cinq groupes.
+
+00:00:18.075 --> 00:00:22.171
+Sur un espace d'équipe, ces réglages sont réservés aux administrateurs.
+
+00:00:23.267 --> 00:00:27.238
+Dans Fournisseurs et clés, saisissez la clé, enregistrez, puis testez la
+
+00:00:27.238 --> 00:00:27.789
+connexion.
+
+00:00:28.109 --> 00:00:32.483
+L'URL du proxy, facultative, fait passer par une passerelle interne.
+
+00:00:32.803 --> 00:00:35.896
+Si un modèle manque, le crayon permet d'écrire son nom.
+
+00:00:37.000 --> 00:00:41.945
+Anthropic, OpenAI et Gemini demandent une clé. Ollama ne demande rien, son
+
+00:00:41.945 --> 00:00:44.083
+adresse locale est déjà remplie.
+
+00:00:44.403 --> 00:00:48.577
+Claude Code ne se règle pas ici : l'outil doit être installé et connecté
+
+00:00:48.577 --> 00:00:49.331
+sur le poste.
+
+00:00:49.651 --> 00:00:53.695
+Azure veut la clé et l'adresse de la ressource. Amazon veut la clé et la
+
+00:00:53.695 --> 00:00:54.088
+région.
+
+00:00:54.408 --> 00:00:58.355
+Google Vertex veut le fichier du compte de service et l'emplacement.
+
+00:00:59.467 --> 00:01:02.283
+Ollama permet aussi de télécharger un modèle ici.
+
+00:01:02.603 --> 00:01:04.672
+Claude Code rappelle comment se connecter.
+
+00:01:04.992 --> 00:01:07.147
+Azure exige l'adresse de la ressource.
+
+00:01:07.467 --> 00:01:09.515
+Amazon Bedrock demande la région.
+
+00:01:10.600 --> 00:01:14.461
+Le dossier de travail est l'endroit où les agents lisent et écrivent leurs
+
+00:01:14.461 --> 00:01:14.931
+fichiers.
+
+00:01:15.251 --> 00:01:19.396
+Champ vide, ils utilisent le dossier de l'application. Pour travailler sur
+
+00:01:19.396 --> 00:01:21.693
+un projet existant, indiquez son dossier.
+
+00:01:22.013 --> 00:01:26.011
+Gardez un sous-dossier par exécution : deux exécutions lancées en même
+
+00:01:26.011 --> 00:01:27.496
+temps ne se mélangent pas.
+
+00:01:27.816 --> 00:01:31.507
+Un dossier sur un chemin réseau ne peut pas servir avec Docker.
+
+00:01:32.600 --> 00:01:35.953
+Docker ne sert qu'aux outils maison, aux tests et aux commandes en
+
+00:01:35.953 --> 00:01:36.461
+conteneur.
+
+00:01:36.781 --> 00:01:41.922
+Sous Windows, le bilan de santé propose de l'installer, avec l'accord d'un
+
+00:01:41.922 --> 00:01:44.632
+administrateur si WSL n'est pas activé.
+
+00:01:44.952 --> 00:01:48.600
+Après un éventuel redémarrage, l'installation reprend seule.
+
+00:01:48.920 --> 00:01:52.575
+Comptez environ cinq cents mégaoctets. Le moteur s'arrête avec
+
+00:01:52.575 --> 00:01:53.400
+l'application.
+
+00:01:54.500 --> 00:01:57.892
+Au départ, les agents ne lancent qu'une liste de base de programmes.
+
+00:01:58.212 --> 00:02:01.647
+Les conteneurs, Docker, les tests et l'accès web sont éteints.
+
+00:02:01.967 --> 00:02:05.935
+Le masquage des secrets est actif, celui des données personnelles éteint.
+
+00:02:06.255 --> 00:02:10.201
+Décidez au minimum des programmes, du web et des données personnelles.
+
+00:02:11.300 --> 00:02:14.820
+Dans Programmes et Docker, vous ajoutez un programme par son nom.
+
+00:02:15.140 --> 00:02:19.033
+L'accès aux dossiers garde les demandes, et permet d'étiqueter un dossier
+
+00:02:19.033 --> 00:02:19.513
+sensible.
+
+00:02:19.833 --> 00:02:24.148
+L'accès web s'active d'un interrupteur. La recherche demande en plus une
+
+00:02:24.148 --> 00:02:25.167
+clé Brave Search.
+
+00:02:26.267 --> 00:02:30.222
+Quatre pipelines tournent en même temps au plus, les autres attendent. Ce
+
+00:02:30.222 --> 00:02:32.389
+nombre s'applique au prochain démarrage.
+
+00:02:32.709 --> 00:02:36.920
+Les jetons, les morceaux de texte comptés par les modèles, et le coût par
+
+00:02:36.920 --> 00:02:38.939
+exécution sont illimités au départ.
+
+00:02:39.259 --> 00:02:43.355
+Si une limite est dépassée, l'exécution s'arrête, et peut être reprise.
+
+00:02:43.675 --> 00:02:47.540
+Après huit répétitions du même appel, la plateforme intervient. Les
+
+00:02:47.540 --> 00:02:50.885
+sous-agents sont limités à deux niveaux, quatre à la fois.
+
+00:02:52.000 --> 00:02:55.965
+Avant d'ouvrir la plateforme à d'autres, fixez un coût maximal par
+
+00:02:55.965 --> 00:02:56.565
+exécution.
+
+00:02:56.885 --> 00:03:00.661
+C'est le garde-fou le plus simple contre une exécution qui s'emballe.
+
+00:03:00.981 --> 00:03:05.188
+Un pipeline peut aussi avoir son propre budget, dans sa fenêtre Mode
+
+00:03:05.188 --> 00:03:05.931
+d'exécution.
+
+00:03:07.033 --> 00:03:11.544
+Configurez seulement ce que les agents doivent atteindre : Jira, GitLab,
+
+00:03:11.544 --> 00:03:13.988
+GitHub, Confluence ou des serveurs MCP.
+
+00:03:14.308 --> 00:03:18.432
+Par exemple, un accès à un dépôt GitHub, un dossier de brouillons, et un
+
+00:03:18.432 --> 00:03:20.495
+cahier des charges en lecture seule.
+
+00:03:20.815 --> 00:03:25.091
+Une carte annonce dans Slack, Teams ou un webhook les fins d'exécution et
+
+00:03:25.091 --> 00:03:28.196
+les validations en attente. Envoyer un essai vérifie.
+
+00:03:29.300 --> 00:03:33.190
+Enfin, lancez le bilan de santé. En une vingtaine de secondes, sans
+
+00:03:33.190 --> 00:03:35.977
+consommer de jetons, il contrôle l'installation.
+
+00:03:36.297 --> 00:03:39.327
+Ici, une clé refusée et un moteur absent apparaissent.
+
+00:03:39.647 --> 00:03:43.508
+Une réparation est proposée. Passez ensuite à la mise en service.
+

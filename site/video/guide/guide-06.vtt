@@ -1,0 +1,281 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:03.852
+Chapitre six : la confiance et la conformité.
+
+00:00:04.172 --> 00:00:08.093
+Prouver ce que les agents ont fait, prévenir les personnes, et suivre la
+
+00:00:08.093 --> 00:00:08.801
+consommation.
+
+00:00:09.900 --> 00:00:13.657
+Un agent peut inventer un chiffre, ou annoncer un fichier qu'il n'a pas
+
+00:00:13.657 --> 00:00:13.975
+écrit.
+
+00:00:14.295 --> 00:00:18.587
+Cinq fonctions répondent à cela. C'est toujours le programme qui contrôle,
+
+00:00:18.587 --> 00:00:19.863
+jamais un modèle d'IA.
+
+00:00:20.967 --> 00:00:25.111
+À la fin d'une exécution, la plateforme relève montants, pourcentages et
+
+00:00:25.111 --> 00:00:26.492
+quantités de la réponse.
+
+00:00:26.812 --> 00:00:30.797
+Elle les cherche dans ce que le modèle n'a pas écrit : résultats d'outils,
+
+00:00:30.797 --> 00:00:32.359
+demande de départ, consignes.
+
+00:00:32.679 --> 00:00:36.485
+Ici, trois chiffres sont prouvés. La hausse de quarante-cinq pour cent ne
+
+00:00:36.485 --> 00:00:38.780
+l'est pas : l'agent l'avait écrite lui-même.
+
+00:00:39.867 --> 00:00:44.072
+Un chiffre que l'agent a écrit le premier ne se prouve pas en le relisant.
+
+00:00:44.072 --> 00:00:46.459
+Recalculé par un outil, il devient prouvé.
+
+00:00:46.779 --> 00:00:51.008
+Dans le suivi, le bouton Chiffres passe en orange quand il en reste. Le
+
+00:00:51.008 --> 00:00:52.795
+contrôle est allumé au départ.
+
+00:00:53.115 --> 00:00:57.290
+Sur un agent, la case Chiffres prouvés lui renvoie sa réponse, une fois au
+
+00:00:57.290 --> 00:00:59.152
+départ, pour corriger ou retirer.
+
+00:01:00.267 --> 00:01:03.825
+Prouvé veut dire que le chiffre figure dans une source, pas qu'il est
+
+00:01:03.825 --> 00:01:04.960
+attribué au bon sujet.
+
+00:01:05.280 --> 00:01:09.561
+Un nombre écrit en lettres n'est pas lu. Une somme calculée de tête par le
+
+00:01:09.561 --> 00:01:11.701
+modèle reste non prouvée, même juste.
+
+00:01:12.021 --> 00:01:15.578
+Les réponses du chat et les fichiers écrits par les agents ne sont pas
+
+00:01:15.578 --> 00:01:15.883
+relus.
+
+00:01:16.967 --> 00:01:20.730
+Un agent peut répondre « c'est fait » sans rien livrer. Le contrat dit ce
+
+00:01:20.730 --> 00:01:21.916
+qu'il doit avoir rendu.
+
+00:01:22.236 --> 00:01:25.894
+Exemple : un rapport PDF d'au moins deux pages dans le dossier des
+
+00:01:25.894 --> 00:01:28.167
+rapports. Un vieux fichier ne compte pas.
+
+00:01:28.487 --> 00:01:32.549
+S'il manque quelque chose, l'agent repart, deux fois au plus, puis échoue.
+
+00:01:32.549 --> 00:01:36.337
+Chaque renvoi se paie, et aucun n'est lancé si le budget est atteint.
+
+00:01:36.657 --> 00:01:40.007
+Les sous-agents n'y sont pas soumis : l'agent répond de la livraison.
+
+00:01:41.100 --> 00:01:45.520
+À la fin de chaque exécution, une ligne est écrite dans un registre scellé.
+
+00:01:45.520 --> 00:01:48.055
+Le bouton Preuve du suivi ouvre le dossier.
+
+00:01:48.375 --> 00:01:52.663
+Ici, on lit que Sara a lancé le bilan mensuel, réussi, avec deux modèles.
+
+00:01:52.983 --> 00:01:56.979
+Puis les accords : un envoi de courriel refusé, puis accordé. Et six
+
+00:01:56.979 --> 00:01:58.977
+courriels masqués avant de sortir.
+
+00:01:59.297 --> 00:02:02.625
+Il ne garde aucun contenu, seulement des faits et des empreintes.
+
+00:02:03.733 --> 00:02:07.593
+Chaque ligne porte l'empreinte de la précédente et la signature de la
+
+00:02:07.593 --> 00:02:10.389
+plateforme. Une ligne modifiée ou retirée se voit.
+
+00:02:10.709 --> 00:02:15.003
+La clé publique suffit à vérifier un dossier, même sans la plateforme. Un
+
+00:02:15.003 --> 00:02:16.768
+bouton relit tout le registre.
+
+00:02:17.088 --> 00:02:20.981
+Seul un administrateur peut couper le registre, pas l'Assistant, et cette
+
+00:02:20.981 --> 00:02:22.635
+décision est elle-même scellée.
+
+00:02:23.733 --> 00:02:27.502
+Sans coffre de secrets, rien n'est écrit sans signature : le scellé est
+
+00:02:27.502 --> 00:02:28.299
+fait plus tard.
+
+00:02:28.619 --> 00:02:32.907
+Une sauvegarde restaurée fait disparaître des scellés, mais le registre dit
+
+00:02:32.907 --> 00:02:35.765
+pourquoi. Une perte inexpliquée apparaît en rouge.
+
+00:02:36.867 --> 00:02:41.092
+Il prouve que les lignes n'ont pas changé depuis leur écriture, pas ce qui
+
+00:02:41.092 --> 00:02:44.461
+s'est passé si un administrateur maîtrise toute la machine.
+
+00:02:44.781 --> 00:02:48.745
+Une base neuve commence un nouveau registre. Gardez donc de temps en temps
+
+00:02:48.745 --> 00:02:49.816
+un dossier ailleurs.
+
+00:02:50.900 --> 00:02:54.606
+Un accord toujours donné finit par être approuvé sans être lu. La
+
+00:02:54.606 --> 00:02:57.684
+plateforme compte les accords de suite d'une personne.
+
+00:02:58.004 --> 00:03:01.946
+Au bout de quarante, par défaut, elle propose de lever la demande.
+
+00:03:01.946 --> 00:03:03.679
+L'administrateur seul décide.
+
+00:03:03.999 --> 00:03:08.342
+Un refus remet le compte à zéro. Un avis négatif sur une exécution passée
+
+00:03:08.342 --> 00:03:10.484
+sans demande peut remettre l'accord.
+
+00:03:10.804 --> 00:03:13.471
+Certains outils peuvent être écartés pour toujours.
+
+00:03:14.567 --> 00:03:18.855
+Le règlement européen sur l'IA demande de savoir à quoi sert chaque
+
+00:03:18.855 --> 00:03:21.479
+système. Ici, un usage égale un pipeline.
+
+00:03:21.799 --> 00:03:25.884
+Une personne décrit l'usage et répond par oui ou non ; l'Assistant ne peut
+
+00:03:25.884 --> 00:03:27.153
+pas remplir à sa place.
+
+00:03:27.473 --> 00:03:31.479
+Des règles en tirent un niveau indicatif, listent ce que le règlement
+
+00:03:31.479 --> 00:03:34.961
+demande, et produisent un dossier à télécharger ou imprimer.
+
+00:03:35.281 --> 00:03:38.225
+Si le pipeline change, la fiche passe à revoir.
+
+00:03:39.333 --> 00:03:43.045
+Les quatre niveaux vont de la pratique interdite au risque minimal.
+
+00:03:43.365 --> 00:03:47.491
+La plateforme ne vérifie pas vos réponses, le dossier n'est pas un avis
+
+00:03:47.491 --> 00:03:51.152
+juridique, et les dates d'application sont à vérifier ailleurs.
+
+00:03:52.267 --> 00:03:56.065
+Côté transparence, la mention IA est éteinte au départ : à vous de
+
+00:03:56.065 --> 00:03:56.640
+l'activer.
+
+00:03:56.960 --> 00:04:00.896
+Elle avertit que les réponses, générées automatiquement, peuvent contenir
+
+00:04:00.896 --> 00:04:03.808
+des erreurs, dans l'Assistant, les chats et le Studio.
+
+00:04:04.128 --> 00:04:08.362
+Dans une application exportée, le choix est figé à l'export : activez-la
+
+00:04:08.362 --> 00:04:08.715
+avant.
+
+00:04:09.800 --> 00:04:14.071
+Pour un dossier de conformité, vous disposez déjà de la validation humaine,
+
+00:04:14.071 --> 00:04:16.520
+du journal d'audit et du dossier de preuve.
+
+00:04:16.840 --> 00:04:20.727
+S'y ajoutent les chiffres prouvés, le journal des sorties, les modèles
+
+00:04:20.727 --> 00:04:24.669
+autorisés, les modèles locaux, et l'export ou l'effacement d'un membre.
+
+00:04:25.767 --> 00:04:30.319
+Le tableau de bord affiche l'efficacité des exécutions : jetons consommés,
+
+00:04:30.319 --> 00:04:32.657
+perdus en échecs, relectures inutiles.
+
+00:04:32.977 --> 00:04:37.326
+Il estime aussi coût, énergie et CO2 par agent et par modèle, selon
+
+00:04:37.326 --> 00:04:39.143
+l'électricité de votre pays.
+
+00:04:39.463 --> 00:04:43.760
+Ces cartes informent sans rien changer. Ce sont des ordres de grandeur, pas
+
+00:04:43.760 --> 00:04:46.396
+des mesures, et le niveau n'est pas une norme.
+
+00:04:47.500 --> 00:04:51.690
+Pour dépenser moins, donnez un petit modèle aux rôles simples, ou un modèle
+
+00:04:51.690 --> 00:04:52.919
+local quand il suffit.
+
+00:04:53.239 --> 00:04:57.265
+Fixez un budget par exécution et des limites de tours aux boucles, puis
+
+00:04:57.265 --> 00:04:59.873
+suivez les conseils du Studio et l'Optimiseur.
+
+00:05:00.967 --> 00:05:05.340
+Tenez donc le registre de vos usages dans le groupe Confiance des réglages.
+
+00:05:05.660 --> 00:05:09.785
+Mais la plateforme fournit des moyens, pas une attestation : elle ne décide
+
+00:05:09.785 --> 00:05:11.271
+pas si un usage est permis.
+
+00:05:11.591 --> 00:05:15.772
+Et il n'existe aucun mode frugal qui changerait le comportement des agents.
+

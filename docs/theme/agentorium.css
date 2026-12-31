@@ -59,3 +59,11 @@
     --sidebar-header-border-color: #f2a53a; --warning-border: #f2a53a;
 }
 #mdbook-menu-bar, #menu-bar { border-bottom: 2px solid #f2a53a; }
+
+/* Le guide en vidéo. */
+.ag-video { margin: 1.2em 0 1.6em; max-width: 720px; }
+.ag-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 8px; border: 1px solid var(--quote-border); background: #0a0a0d; }
+.ag-video figcaption { margin-top: .5em; font-size: .9em; opacity: .9; }
+.ag-videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 1.2em; margin: 1.4em 0; }
+.ag-videos .ag-video { margin: 0; scroll-margin-top: 60px; }
+@media print { .ag-video { display: none; } }

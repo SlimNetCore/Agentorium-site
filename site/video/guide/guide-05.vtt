@@ -1,0 +1,488 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:04.300
+Chapitre cinq : la sécurité et la confidentialité.
+
+00:00:04.620 --> 00:00:07.628
+Ce qui est protégé, et les limites de chaque protection.
+
+00:00:08.733 --> 00:00:12.280
+Quelqu'un colle un numéro de carte bancaire dans un message. Que se
+
+00:00:12.280 --> 00:00:12.915
+passe-t-il ?
+
+00:00:13.235 --> 00:00:16.541
+Au départ, la carte part telle quelle : le masquage des données
+
+00:00:16.541 --> 00:00:17.800
+personnelles est éteint.
+
+00:00:18.120 --> 00:00:21.747
+Allumé, il la remplace par la mention masqué, et l'appel continue.
+
+00:00:22.067 --> 00:00:26.227
+En mode strict, l'envoi est refusé, et un message nomme la donnée détectée.
+
+00:00:27.333 --> 00:00:31.397
+Les garde-fous généraux valent partout. Masquer les secrets est actif au
+
+00:00:31.397 --> 00:00:31.792
+départ.
+
+00:00:32.112 --> 00:00:35.415
+Les données personnelles, comme les courriels, téléphones ou comptes
+
+00:00:35.415 --> 00:00:36.677
+bancaires, sont à activer.
+
+00:00:36.997 --> 00:00:40.069
+Le mode strict et vos motifs propres sont éteints ou vides.
+
+00:00:41.167 --> 00:00:44.793
+Des réglages fins, éteints au départ, permettent d'aller plus loin :
+
+00:00:44.793 --> 00:00:47.460
+choisir les genres, masquer les suites aléatoires.
+
+00:00:47.780 --> 00:00:50.852
+Déjouer les contournements décode ce qu'on aurait maquillé.
+
+00:00:51.172 --> 00:00:54.962
+Le dictionnaire masque vos clients ou projets. Les images jointes peuvent
+
+00:00:54.962 --> 00:00:55.481
+être lues.
+
+00:00:55.801 --> 00:00:59.087
+Et on peut laisser en clair ce qui va à un modèle de ce poste.
+
+00:01:00.200 --> 00:01:04.451
+Dans l'Assistant et le chat, un mot de passe tapé est remplacé avant d'être
+
+00:01:04.451 --> 00:01:06.152
+affiché, envoyé ou enregistré.
+
+00:01:06.472 --> 00:01:10.035
+La personne est prévenue. En mode strict, le message est refusé.
+
+00:01:10.355 --> 00:01:14.504
+Mais un secret écrit autrement peut passer, et les anciens messages gardent
+
+00:01:14.504 --> 00:01:15.112
+leur texte.
+
+00:01:16.200 --> 00:01:20.537
+Le détecteur local est un modèle du poste qui repère les noms, la santé ou
+
+00:01:20.537 --> 00:01:21.299
+les salaires.
+
+00:01:21.619 --> 00:01:24.776
+Vous pouvez ajouter douze genres à vous, comme un matricule.
+
+00:01:25.096 --> 00:01:28.829
+Il peut relire aussi les outils, et bloquer l'envoi s'il ne répond pas.
+
+00:01:29.149 --> 00:01:30.984
+Il peut se tromper : mesurez-le.
+
+00:01:32.100 --> 00:01:36.006
+Un document marqué confidentiel est lu une fois : seules des empreintes
+
+00:01:36.006 --> 00:01:37.327
+illisibles sont gardées.
+
+00:01:37.647 --> 00:01:41.337
+Un passage qui en reprend quelques mots de suite est ensuite masqué.
+
+00:01:41.657 --> 00:01:45.399
+En option, les reformulations sont reconnues, au risque de masquer une
+
+00:01:45.399 --> 00:01:46.308
+phrase ordinaire.
+
+00:01:47.400 --> 00:01:51.824
+Le banc de mesure applique votre réglage à vos exemples, et montre ce qui
+
+00:01:51.824 --> 00:01:52.733
+reste en clair.
+
+00:01:53.053 --> 00:01:56.019
+Un jeu enregistré est rejoué après chaque mise à jour.
+
+00:01:57.133 --> 00:02:00.675
+Tout ce qui part vers un modèle est filtré, indexation comprise.
+
+00:02:00.995 --> 00:02:03.363
+Les outils qui sortent du poste le sont aussi.
+
+00:02:03.683 --> 00:02:07.777
+Les notifications sont masquées, jamais refusées, et les résultats d'outils
+
+00:02:07.777 --> 00:02:09.251
+entrent au journal d'audit.
+
+00:02:10.367 --> 00:02:14.825
+Images, audio et vidéo ne sont pas analysés, mais refusés en mode strict.
+
+00:02:15.145 --> 00:02:19.073
+Le code d'un outil maison et les appels au réseau privé envoient ce qu'ils
+
+00:02:19.073 --> 00:02:19.497
+veulent.
+
+00:02:19.817 --> 00:02:23.471
+Les commandes et l'envoi Git échappent au filtre, comme les écritures
+
+00:02:23.471 --> 00:02:24.212
+inhabituelles.
+
+00:02:24.532 --> 00:02:27.263
+Et un mode strict sans rien de coché ne bloque rien.
+
+00:02:28.367 --> 00:02:32.655
+Chaque pipeline peut être plus strict que le réglage général, jamais moins.
+
+00:02:32.975 --> 00:02:35.748
+Chaque outil y est libre, soumis à accord, ou interdit.
+
+00:02:36.068 --> 00:02:39.882
+Mais les garde-fous d'une instance remplacent ceux du pipeline, et peuvent
+
+00:02:39.882 --> 00:02:41.273
+être moins stricts que lui.
+
+00:02:42.367 --> 00:02:46.649
+La confidentialité du chat des connaissances s'ajoute au réglage général,
+
+00:02:46.649 --> 00:02:47.529
+sans l'annuler.
+
+00:02:47.849 --> 00:02:51.497
+L'indexation et les agents suivent seulement le réglage général.
+
+00:02:51.817 --> 00:02:55.167
+Une base marquée sensible n'est lue que par un modèle local.
+
+00:02:56.267 --> 00:03:00.378
+Dans le suivi, Sorties récapitule les masquages, sans jamais garder la
+
+00:03:00.378 --> 00:03:00.789
+valeur.
+
+00:03:01.109 --> 00:03:05.255
+Les administrateurs voient chaque envoi, et son original chiffré pendant
+
+00:03:05.255 --> 00:03:05.888
+sept jours.
+
+00:03:06.208 --> 00:03:10.383
+Ici, deux courriels ont bloqué un envoi. Les envois des outils n'y sont pas
+
+00:03:10.383 --> 00:03:11.051
+encore tous.
+
+00:03:12.167 --> 00:03:16.115
+La politique de l'espace s'impose à tous : modèles autorisés, outils
+
+00:03:16.115 --> 00:03:17.799
+interdits ou soumis à accord.
+
+00:03:18.119 --> 00:03:22.065
+Une consigne cachée dans une page lue déclenche une alerte, sans garantie.
+
+00:03:22.385 --> 00:03:26.908
+Sur un serveur, l'étape HTTP peut se voir refuser le réseau interne.
+
+00:03:27.228 --> 00:03:30.791
+En équipe, un budget du mois épuisé bloque les exécutions.
+
+00:03:31.900 --> 00:03:36.079
+En mode autonome ou dans une application exportée, les accords sont donnés
+
+00:03:36.079 --> 00:03:36.700
+tout seuls.
+
+00:03:37.020 --> 00:03:41.413
+Pour qu'un outil ne serve jamais, interdisez-le partout. L'adresse des clés
+
+00:03:41.413 --> 00:03:43.932
+d'un serveur en nuage est toujours refusée.
+
+00:03:45.033 --> 00:03:49.001
+Un agent lance une seule commande à la fois, avec un programme autorisé.
+
+00:03:49.321 --> 00:03:53.066
+Vous pouvez en ajouter, mais jamais un interpréteur ni un outil de
+
+00:03:53.066 --> 00:03:54.484
+suppression ou de réseau.
+
+00:03:54.804 --> 00:03:57.321
+Les chemins restent dans le dossier de travail.
+
+00:03:57.641 --> 00:04:01.225
+Mais un script lancé par l'agent peut lire tout ce que votre compte lit.
+
+00:04:02.333 --> 00:04:06.645
+Dans un conteneur, éteint au départ, compilation et tests ne voient que le
+
+00:04:06.645 --> 00:04:07.752
+dossier de travail.
+
+00:04:08.072 --> 00:04:10.589
+Activez-le pour du code que vous ne maîtrisez pas.
+
+00:04:10.909 --> 00:04:14.792
+Git reste sur la machine, avec vos identifiants, sous surveillance.
+
+00:04:15.900 --> 00:04:20.135
+Alors, les crochets ne sont pas lancés et un dépôt à configuration risquée
+
+00:04:20.135 --> 00:04:20.764
+est refusé.
+
+00:04:21.084 --> 00:04:24.348
+Sous-modules et dépôts Git LFS sont à votre charge.
+
+00:04:24.668 --> 00:04:28.917
+Il faut une version récente de Git. Relisez les crochets avant un usage à
+
+00:04:28.917 --> 00:04:29.383
+la main.
+
+00:04:30.467 --> 00:04:34.632
+Docker pour les agents, éteint au départ, refuse le mode privilégié, le
+
+00:04:34.632 --> 00:04:36.803
+réseau de l'hôte ou l'envoi d'images.
+
+00:04:37.123 --> 00:04:40.344
+Un fichier compose avec une option non permise est refusé.
+
+00:04:40.664 --> 00:04:43.843
+La plateforme le dit : un garde-fou, pas un bac à sable.
+
+00:04:44.933 --> 00:04:49.285
+Les tests en bac à sable tournent sans réseau, dans un conteneur jetable.
+
+00:04:49.605 --> 00:04:53.104
+Un agent peut demander à lire un autre dossier, en lecture seule.
+
+00:04:53.424 --> 00:04:57.145
+Il y lira tout, mots de passe compris : partagez des dossiers de projet
+
+00:04:57.145 --> 00:04:57.669
+seulement.
+
+00:04:57.989 --> 00:05:00.485
+En équipe, seul un administrateur accorde.
+
+00:05:01.600 --> 00:05:05.620
+Un dossier peut être étiqueté : interdit aux agents, ou réservé aux modèles
+
+00:05:05.620 --> 00:05:05.995
+locaux.
+
+00:05:06.315 --> 00:05:09.877
+Ici, la paie est interdite, et les contrats restent sur le poste.
+
+00:05:10.197 --> 00:05:12.736
+L'étiquette passe avant tout accord déjà donné.
+
+00:05:13.833 --> 00:05:17.503
+Un PDF est lu par un programme à part, sans aucune de vos clés.
+
+00:05:17.823 --> 00:05:20.255
+Les documents Office sont limités en taille.
+
+00:05:20.575 --> 00:05:24.308
+L'accès web est éteint au départ, et n'atteint jamais les adresses privées.
+
+00:05:25.400 --> 00:05:29.442
+Sous Windows, un agent peut piloter des applications listées, si un
+
+00:05:29.442 --> 00:05:31.011
+administrateur l'autorise.
+
+00:05:31.331 --> 00:05:34.723
+Il lit les boutons comme un lecteur d'écran, jamais les mots de passe.
+
+00:05:35.043 --> 00:05:37.261
+Consoles et outils système sont exclus.
+
+00:05:37.581 --> 00:05:41.187
+Demandez un accord au début : un clic peut valider une écriture.
+
+00:05:42.300 --> 00:05:46.647
+Les agents d'autres plateformes, parlant le protocole A2A, sont inscrits
+
+00:05:46.647 --> 00:05:47.975
+par un administrateur.
+
+00:05:48.295 --> 00:05:51.409
+Ce qui leur part est filtré et noté au journal des sorties.
+
+00:05:51.729 --> 00:05:56.070
+Un pipeline peut aussi leur répondre, sur la machine seulement : passez par
+
+00:05:56.070 --> 00:05:56.764
+votre proxy.
+
+00:05:57.867 --> 00:06:02.261
+Pour un serveur MCP, l'empreinte des outils est retenue au premier usage.
+
+00:06:02.581 --> 00:06:06.697
+S'ils changent, les agents n'en reçoivent plus aucun jusqu'à l'accord d'un
+
+00:06:06.697 --> 00:06:07.531
+administrateur.
+
+00:06:07.851 --> 00:06:11.556
+Outils limités, descriptions piégées retenues, serveurs importés à
+
+00:06:11.556 --> 00:06:12.117
+approuver.
+
+00:06:13.233 --> 00:06:16.647
+Une validation arrête l'exécution jusqu'à votre réponse.
+
+00:06:16.967 --> 00:06:20.835
+Autoriser, refuser, ou approuver après correction : un rejet renvoie
+
+00:06:20.835 --> 00:06:21.916
+l'agent au travail.
+
+00:06:22.236 --> 00:06:24.753
+En équipe, il faut être au moins opérateur.
+
+00:06:25.867 --> 00:06:28.789
+Le mode autonome accorde les validations tout seul.
+
+00:06:29.109 --> 00:06:32.757
+Budget, limites de tours et règles des commandes restent en vigueur.
+
+00:06:33.077 --> 00:06:35.573
+L'accès à un dossier attend toujours une personne.
+
+00:06:36.667 --> 00:06:40.251
+Les comptes n'existent que sur un serveur d'équipe, avec quatre rôles.
+
+00:06:40.571 --> 00:06:44.389
+Cinq échecs bloquent quinze minutes, et la double authentification est
+
+00:06:44.389 --> 00:06:44.880
+possible.
+
+00:06:45.200 --> 00:06:48.208
+La connexion d'entreprise et l'annuaire peuvent se brancher.
+
+00:06:49.300 --> 00:06:51.753
+Avec SAML, la réponse doit être signée.
+
+00:06:52.073 --> 00:06:56.660
+Avec LDAP, le mot de passe est vérifié par l'annuaire, sans être conservé.
+
+00:06:56.980 --> 00:07:00.543
+Les deux n'ont été essayés qu'en simulation : testez les vôtres.
+
+00:07:01.633 --> 00:07:04.748
+Un pipeline réservé disparaît pour les autres membres.
+
+00:07:05.068 --> 00:07:08.588
+Mais un membre à qui un pipeline est caché perd aussi l'Assistant.
+
+00:07:09.700 --> 00:07:13.746
+Les clés sont au trousseau sur un poste, dans un fichier chiffré sur un
+
+00:07:13.746 --> 00:07:14.201
+serveur.
+
+00:07:14.521 --> 00:07:18.105
+Paquets et sauvegardes n'en contiennent aucune : ressaisissez-les ailleurs.
+
+00:07:18.425 --> 00:07:20.644
+La base, elle, n'est pas chiffrée par défaut.
+
+00:07:21.733 --> 00:07:25.664
+Le journal d'audit note les appels d'outils, l'activité les connexions et
+
+00:07:25.664 --> 00:07:26.256
+les droits.
+
+00:07:26.576 --> 00:07:30.075
+Gardés un an, ils peuvent alimenter votre outil de sécurité.
+
+00:07:30.395 --> 00:07:32.144
+Le téléchargement est plafonné.
+
+00:07:33.233 --> 00:07:37.516
+La télémétrie, éteinte au départ, ne va que vers votre collecteur, jamais
+
+00:07:37.516 --> 00:07:38.396
+vers l'éditeur.
+
+00:07:38.716 --> 00:07:42.620
+Une trace par exécution ; le contenu, masqué, seulement sur demande.
+
+00:07:43.733 --> 00:07:46.997
+HTTPS est éteint tant que vous ne le demandez pas.
+
+00:07:47.317 --> 00:07:51.553
+Avec votre certificat, ou un certificat créé sur place, que chaque poste
+
+00:07:51.553 --> 00:07:52.907
+doit accepter une fois.
+
+00:07:53.227 --> 00:07:57.579
+Les applications exportées ont leur réglage, et un proxy reste possible.
+
+00:07:58.667 --> 00:08:01.376
+La base peut être chiffrée, au prochain démarrage.
+
+00:08:01.696 --> 00:08:05.963
+Notez la clé de secours : sans elle, une base perdue ne se récupère pas.
+
+00:08:06.283 --> 00:08:09.803
+Un serveur se règle au démarrage, clé maîtresse comprise.
+
+00:08:10.900 --> 00:08:14.868
+La carte Mises à jour n'installe rien sans votre clic, et refuse une
+
+00:08:14.868 --> 00:08:15.977
+mauvaise signature.
+
+00:08:16.297 --> 00:08:19.967
+Aucune adresse n'est fournie d'origine : sans elle, rien n'est cherché.
+
+00:08:20.287 --> 00:08:22.804
+Sinon, installez par-dessus, vos données restent.
+
+00:08:23.900 --> 00:08:27.789
+Pour publier, chaque signature exige ses secrets dans le dépôt, sinon le
+
+00:08:27.789 --> 00:08:28.977
+paquet sort non signé.
+
+00:08:29.297 --> 00:08:30.833
+Les certificats s'achètent.
+
+00:08:31.153 --> 00:08:34.737
+Et perdre la clé de mise à jour bloque toute mise à jour future.
+
+00:08:35.833 --> 00:08:40.546
+Retenez : paquets signés seulement avec un certificat, HTTPS éteint au
+
+00:08:40.546 --> 00:08:41.017
+départ.
+
+00:08:41.337 --> 00:08:44.239
+Commandes sur la machine tant que le conteneur est éteint.
+
+00:08:44.559 --> 00:08:48.806
+Le masquage aide, sans garantir : pour l'essentiel, modèle local et base
+
+00:08:48.806 --> 00:08:49.337
+sensible.
+

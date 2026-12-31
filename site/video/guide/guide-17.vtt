@@ -1,0 +1,212 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:04.855
+Chapitre dix-sept : des exemples prêts à l'emploi et l'aide-mémoire.
+
+00:00:05.175 --> 00:00:09.335
+Nous finirons par la fabrication des installeurs et de la documentation.
+
+00:00:10.433 --> 00:00:14.574
+Pour chaque exemple, collez sa description à l'Assistant, et il construit
+
+00:00:14.574 --> 00:00:15.255
+le pipeline.
+
+00:00:15.575 --> 00:00:19.828
+Les plus simples : un traducteur, un correcteur, ou un résumé suivi d'un
+
+00:00:19.828 --> 00:00:20.183
+titre.
+
+00:00:20.503 --> 00:00:24.474
+Puis viennent le tri d'un support client, un comité d'avis, le traitement
+
+00:00:24.474 --> 00:00:25.943
+de lots et un article relu.
+
+00:00:27.033 --> 00:00:30.582
+Exemples avancés : du code qui passe les tests, une décision
+
+00:00:30.582 --> 00:00:33.007
+d'architecture, une traduction contrôlée.
+
+00:00:33.327 --> 00:00:37.722
+L'audit d'un dépôt cartographie, examine sécurité, qualité et dépendances
+
+00:00:37.722 --> 00:00:40.431
+en parallèle, puis fait approuver le rapport.
+
+00:00:40.751 --> 00:00:45.067
+Les complexes : du ticket à la demande de fusion, la veille publiée après
+
+00:00:45.067 --> 00:00:48.260
+validation, et la migration de code module par module.
+
+00:00:49.367 --> 00:00:53.394
+Trois modèles de consignes sont fournis : un relecteur, un testeur et un
+
+00:00:53.394 --> 00:00:53.953
+débatteur.
+
+00:00:54.273 --> 00:00:58.190
+Chacun dit exactement quel mot répondre pour arrêter la boucle : c'est ce
+
+00:00:58.190 --> 00:00:59.692
+mot que le programme attend.
+
+00:01:00.800 --> 00:01:04.595
+L'aide-mémoire rassemble les repères. Il y a sept relations : quatre de
+
+00:01:04.595 --> 00:01:05.877
+flux et trois de boucle.
+
+00:01:06.197 --> 00:01:10.259
+Une condition de lien cherche un mot, présent ou absent, sans tenir compte
+
+00:01:10.259 --> 00:01:11.083
+des majuscules.
+
+00:01:11.403 --> 00:01:15.398
+L'étape Condition, elle, sait aussi comparer un champ, par exemple un
+
+00:01:15.398 --> 00:01:17.077
+montant supérieur à un seuil.
+
+00:01:18.167 --> 00:01:22.343
+Les étapes sans IA utilisent des variables entre accolades : la consigne,
+
+00:01:22.343 --> 00:01:25.719
+l'entrée, la sortie précédente ou celle d'une étape nommée.
+
+00:01:26.039 --> 00:01:30.696
+Après un agent, la variable de sortie lit sa réponse. Pour le chiffre exact
+
+00:01:30.696 --> 00:01:33.676
+d'un outil maison, désignez l'étape par son nom.
+
+00:01:34.767 --> 00:01:38.948
+Contrôle et K ouvrent la palette de commandes, et Contrôle avec un chiffre
+
+00:01:38.948 --> 00:01:40.079
+mène à une rubrique.
+
+00:01:40.399 --> 00:01:44.048
+Entrée envoie un message, Contrôle et point masque les panneaux, et le
+
+00:01:44.048 --> 00:01:46.393
+point d'interrogation affiche les raccourcis.
+
+00:01:46.713 --> 00:01:51.201
+Huit fournisseurs de modèles sont reconnus, d'OpenAI à Vertex, en passant
+
+00:01:51.201 --> 00:01:52.431
+par Ollama en local.
+
+00:01:53.533 --> 00:01:57.728
+Agents et conversations sont dans une base de données, avec les sauvegardes
+
+00:01:57.728 --> 00:01:58.120
+à côté.
+
+00:01:58.440 --> 00:02:02.387
+Les clés vont dans le trousseau du système, ou dans un fichier chiffré sur
+
+00:02:02.387 --> 00:02:03.453
+un serveur d'équipe.
+
+00:02:03.773 --> 00:02:07.636
+Attention : les données des outils maison ne sont pas dans les sauvegardes
+
+00:02:07.636 --> 00:02:08.211
+de la base.
+
+00:02:09.300 --> 00:02:13.548
+L'Assistant a ses outils pour créer et relier agents, skills et pipelines,
+
+00:02:13.548 --> 00:02:15.615
+et propose un outil maison, inactif.
+
+00:02:15.935 --> 00:02:20.364
+Des agents peuvent fabriquer un jeu fictif, apprendre et prédire, appeler
+
+00:02:20.364 --> 00:02:24.489
+un agent extérieur, ou piloter une application permise sous Windows.
+
+00:02:24.809 --> 00:02:28.641
+Dans une consigne, des variables donnent la date, l'heure, l'agent, son
+
+00:02:28.641 --> 00:02:30.313
+rôle, le modèle et le pipeline.
+
+00:02:31.400 --> 00:02:35.210
+Enfin, les limites chiffrées. Un lancement accepte dix fichiers joints, et
+
+00:02:35.210 --> 00:02:37.629
+un lien pour chaque élément cinquante éléments.
+
+00:02:37.949 --> 00:02:41.923
+Une revue, une boucle ou un dialogue font trois tours au départ, vingt au
+
+00:02:41.923 --> 00:02:42.195
+plus.
+
+00:02:42.515 --> 00:02:46.707
+Apprendre un modèle demande deux cents lignes, et lancer à la main exige
+
+00:02:46.707 --> 00:02:48.104
+trois gigaoctets libres.
+
+00:02:49.200 --> 00:02:53.702
+La dernière page concerne ceux qui fabriquent la plateforme : un automate
+
+00:02:53.702 --> 00:02:57.093
+construit les installeurs pour Windows, Linux et macOS.
+
+00:02:57.413 --> 00:03:01.772
+Publier une étiquette de version crée un brouillon de publication ; on peut
+
+00:03:01.772 --> 00:03:04.155
+aussi lancer la fabrication à la demande.
+
+00:03:04.475 --> 00:03:08.124
+Les tests et le contrôle des failles connues passent d'abord : un échec
+
+00:03:08.124 --> 00:03:08.741
+arrête tout.
+
+00:03:09.061 --> 00:03:12.803
+Les paquets ne sont pas signés par défaut : le système peut afficher un
+
+00:03:12.803 --> 00:03:13.541
+avertissement.
+
+00:03:14.633 --> 00:03:18.580
+Le guide est reconstruit et publié à chaque changement sur la branche
+
+00:03:18.580 --> 00:03:21.268
+principale. Vous pouvez aussi le lire en local.
+
+00:03:21.588 --> 00:03:25.675
+À chaque envoi de code, des contrôles vérifient la mise en forme, les
+
+00:03:25.675 --> 00:03:27.689
+erreurs, les tests et l'interface.
+
+00:03:28.800 --> 00:03:33.304
+Retenez l'essentiel : des agents au rôle précis, reliés en équipe, avec le
+
+00:03:33.304 --> 00:03:37.504
+minimum d'accès, et une personne qui garde la main sur ce qui engage.
+
+00:03:37.824 --> 00:03:41.932
+Vérifiez toujours ce qui est livré, à l'aide des preuves que la plateforme
+
+00:03:41.932 --> 00:03:42.432
+conserve.
+
+00:03:42.752 --> 00:03:47.019
+Pour commencer, créez votre premier agent avec le tutoriel un, ou décrivez
+
+00:03:47.019 --> 00:03:48.576
+votre besoin à l'Assistant.
+

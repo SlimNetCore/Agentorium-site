@@ -1,0 +1,563 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:05.532
+Chapitre quatorze : prédire, créer ses outils, suivre les exécutions et
+
+00:00:05.532 --> 00:00:07.031
+transporter son travail.
+
+00:00:07.351 --> 00:00:10.999
+Nous partirons d’une simple table, et finirons par les sauvegardes.
+
+00:00:12.100 --> 00:00:16.002
+Deux parcours partent d’une table : fabriquer un jeu d’essai fictif, ou
+
+00:00:16.002 --> 00:00:17.156
+prédire et expliquer.
+
+00:00:17.476 --> 00:00:21.951
+La table est un fichier CSV, ou une base de connaissance branchée sur une
+
+00:00:21.951 --> 00:00:23.791
+table, lue sans être modifiée.
+
+00:00:24.111 --> 00:00:28.284
+Tout est calculé sur le poste, sans modèle d’intelligence artificielle :
+
+00:00:28.284 --> 00:00:29.849
+rien ne part de la machine.
+
+00:00:30.169 --> 00:00:34.329
+Le programme devine la nature de chaque colonne. Corrigez-la si une colonne
+
+00:00:34.329 --> 00:00:36.825
+mal nommée contient des données personnelles.
+
+00:00:37.933 --> 00:00:42.028
+Le jeu d’essai fictif fabrique une table qui ressemble à la vraie, sans
+
+00:00:42.028 --> 00:00:45.315
+aucune de ses lignes, pour montrer sans exposer personne.
+
+00:00:45.635 --> 00:00:49.858
+Vous réglez le nombre de lignes, le plus petit groupe repris et le sort des
+
+00:00:49.858 --> 00:00:52.504
+textes. La même graine redonne le même fichier.
+
+00:00:52.824 --> 00:00:56.584
+Puis le programme relit le fichier contre la vraie table, et rend un
+
+00:00:56.584 --> 00:00:57.027
+rapport.
+
+00:00:57.347 --> 00:01:01.438
+Limites : un lien entre trois colonnes peut se perdre, et une catégorie
+
+00:01:01.438 --> 00:01:05.645
+très rare disparaît. Ce fichier ne sert pas aux statistiques officielles.
+
+00:01:06.733 --> 00:01:10.261
+La prédiction répond à une question par oui ou non : cette demande
+
+00:01:10.261 --> 00:01:11.384
+sera-t-elle refusée ?
+
+00:01:11.704 --> 00:01:15.523
+Vous choisissez la colonne à prédire, la réponse qui vaut oui, et les
+
+00:01:15.523 --> 00:01:17.848
+colonnes disponibles au moment de prédire.
+
+00:01:18.168 --> 00:01:21.532
+Puis la justesse visée : quatre-vingt-cinq pour cent pour le oui,
+
+00:01:21.532 --> 00:01:23.757
+quatre-vingt-quinze pour le non, au départ.
+
+00:01:24.077 --> 00:01:27.875
+Les identifiants et les données personnelles ne servent jamais à prédire.
+
+00:01:28.967 --> 00:01:32.925
+Le programme met un cinquième des lignes de côté, apprend sur le reste,
+
+00:01:32.925 --> 00:01:35.601
+puis se mesure sur celles qu’il n’a jamais vues.
+
+00:01:35.921 --> 00:01:40.012
+La probabilité est la chance, de zéro à cent pour cent, que la réponse soit
+
+00:01:40.012 --> 00:01:40.231
+oui.
+
+00:01:40.551 --> 00:01:44.423
+Le modèle répond de trois façons : oui probable au-dessus d’un seuil, non
+
+00:01:44.423 --> 00:01:46.332
+très probable en dessous d’un autre.
+
+00:01:46.652 --> 00:01:50.598
+Entre les deux, ou devant une ligne qui ne ressemble à rien d’appris, il
+
+00:01:50.598 --> 00:01:52.625
+dit à examiner : une personne décide.
+
+00:01:52.945 --> 00:01:57.121
+Ici, onze lignes sur cent reçoivent refusée probable, quarante-six pas
+
+00:01:57.121 --> 00:01:59.687
+refusée, et quarante-trois sont à examiner.
+
+00:02:00.800 --> 00:02:04.785
+La preuve d’un verdict, c’est le nombre de lignes d’essai qui l’ont reçu,
+
+00:02:04.785 --> 00:02:06.368
+et la part où il était juste.
+
+00:02:06.688 --> 00:02:10.720
+La marge d’erreur encadre ce chiffre. Retenez plutôt sa borne basse.
+
+00:02:11.040 --> 00:02:15.135
+Avec deux mille lignes seulement, une zone ouverte sur cinq ne tient pas sa
+
+00:02:15.135 --> 00:02:15.627
+promesse.
+
+00:02:15.947 --> 00:02:19.629
+Une colonne qui donne presque la réponse est écartée. Un modèle pas
+
+00:02:19.629 --> 00:02:22.048
+meilleur que le taux moyen n’est pas publié.
+
+00:02:22.368 --> 00:02:25.440
+Et il faut au moins deux cents lignes dont la réponse est connue.
+
+00:02:26.533 --> 00:02:30.574
+Sur une ligne, vous obtenez la probabilité, le verdict et sa preuve, les
+
+00:02:30.574 --> 00:02:32.763
+raisons et les cas les plus semblables.
+
+00:02:33.083 --> 00:02:37.425
+Créer le pipeline fabrique un agent équipé du modèle. L’agent ne calcule
+
+00:02:37.425 --> 00:02:39.717
+rien : il appelle le modèle et rédige.
+
+00:02:40.037 --> 00:02:43.857
+Chiffres prouvés est coché pour lui : chacun de ses chiffres doit venir du
+
+00:02:43.857 --> 00:02:44.219
+modèle.
+
+00:02:44.539 --> 00:02:48.315
+Le même agent répond dans le chat et dans l’application exportée.
+
+00:02:49.400 --> 00:02:53.418
+Pour montrer des cas semblables, le modèle garde jusqu’à deux mille lignes
+
+00:02:53.418 --> 00:02:55.373
+apprises, qui le suivent à l’export.
+
+00:02:55.693 --> 00:02:59.298
+Vous pouvez n’en garder aucune, et il n’en garde jamais d’une base
+
+00:02:59.298 --> 00:02:59.789
+sensible.
+
+00:03:00.109 --> 00:03:03.871
+Il additionne l’effet de chaque colonne : un effet né de la rencontre de
+
+00:03:03.871 --> 00:03:05.229
+deux colonnes lui échappe.
+
+00:03:05.549 --> 00:03:09.501
+Réapprenez-le régulièrement. Et il aide une personne à décider, sans
+
+00:03:09.501 --> 00:03:10.605
+décider à sa place.
+
+00:03:11.700 --> 00:03:16.120
+Un outil maison est un script Python à vous, pour ce qu’un modèle fait mal
+
+00:03:16.120 --> 00:03:18.868
+: un calcul exact, une règle, une base à lire.
+
+00:03:19.188 --> 00:03:23.754
+Il tourne dans un conteneur Docker, une petite boîte isolée. Il reçoit ses
+
+00:03:23.754 --> 00:03:26.655
+paramètres, et rend un seul résultat structuré.
+
+00:03:26.975 --> 00:03:30.537
+Par exemple, l’outil doubler reçoit vingt et un et rend quarante-deux.
+
+00:03:30.857 --> 00:03:35.121
+Une erreur, un résultat illisible ou un délai dépassé sont signalés comme
+
+00:03:35.121 --> 00:03:35.764
+des échecs.
+
+00:03:36.867 --> 00:03:40.921
+À l’activation, la plateforme construit l’image et fige les versions des
+
+00:03:40.921 --> 00:03:41.709
+bibliothèques.
+
+00:03:42.029 --> 00:03:46.006
+Le réseau est coupé par défaut. Les secrets se déclarent par leur nom, et
+
+00:03:46.006 --> 00:03:47.640
+leur valeur ne ressort jamais.
+
+00:03:47.960 --> 00:03:51.536
+Ils sont masqués dans les résultats, mais pas s’ils sont très courts ou
+
+00:03:51.536 --> 00:03:52.845
+transformés par le script.
+
+00:03:53.165 --> 00:03:57.104
+Et un outil à secrets ne tourne pas tant que Docker est ouvert aux agents,
+
+00:03:57.104 --> 00:03:58.755
+car un agent pourrait les lire.
+
+00:03:59.867 --> 00:04:03.991
+Avec le réseau ouvert, l’outil peut joindre une base de votre machine, si
+
+00:04:03.991 --> 00:04:05.968
+le pare-feu et la base l’acceptent.
+
+00:04:06.288 --> 00:04:10.214
+Un outil peut aussi avoir un dossier de données, pour un modèle ou une
+
+00:04:10.214 --> 00:04:11.280
+table de référence.
+
+00:04:11.600 --> 00:04:15.830
+Un seul écrivain à la fois travaille sur une copie, publiée d’un bloc. S’il
+
+00:04:15.830 --> 00:04:17.296
+échoue, rien n’est publié.
+
+00:04:17.616 --> 00:04:21.860
+Vous pouvez restaurer la version précédente. Un essai ne publie jamais, et
+
+00:04:21.860 --> 00:04:23.867
+une étape rejouée écrit de nouveau.
+
+00:04:24.967 --> 00:04:28.929
+Tant qu’il n’est pas activé, un outil ne s’exécute pour aucun agent. Seule
+
+00:04:28.929 --> 00:04:30.428
+une personne peut l’essayer.
+
+00:04:30.748 --> 00:04:34.786
+On relit sa description, ses accès et son script avant d’activer. Les
+
+00:04:34.786 --> 00:04:37.361
+caractères cachés ou trompeurs sont refusés.
+
+00:04:37.681 --> 00:04:40.860
+Toute modification, même d’une lettre, désactive l’outil.
+
+00:04:41.180 --> 00:04:45.580
+L’Assistant peut en proposer un, mais ni l’activer ni l’essayer. En équipe,
+
+00:04:45.580 --> 00:04:47.985
+l’activation revient aux administrateurs.
+
+00:04:49.100 --> 00:04:53.125
+Cochez l’outil pour un agent : le modèle choisit les paramètres. Un outil
+
+00:04:53.125 --> 00:04:55.607
+nommé dans sa consigne lui est aussi accordé.
+
+00:04:55.927 --> 00:04:59.775
+Ou placez une étape Outil : elle l’appelle sans modèle, avec les mêmes
+
+00:04:59.775 --> 00:05:01.260
+interdits et confirmations.
+
+00:05:01.580 --> 00:05:04.780
+Un agent qui recopie un résultat peut changer un chiffre.
+
+00:05:05.100 --> 00:05:09.337
+Pour un chiffre exact, passez par une étape Outil, et reprenez sa sortie en
+
+00:05:09.337 --> 00:05:10.241
+nommant l’étape.
+
+00:05:11.333 --> 00:05:15.590
+Le chat d’une base utilise les outils actifs qui ne font que lire. Un outil
+
+00:05:15.590 --> 00:05:17.349
+qui écrit n’est jamais proposé.
+
+00:05:17.669 --> 00:05:20.827
+Avec réseau, secret ou modèle local, il faut cocher l’outil.
+
+00:05:21.147 --> 00:05:25.248
+Sans Docker qui répond, un pipeline qui nomme un outil refuse de démarrer,
+
+00:05:25.248 --> 00:05:26.245
+et dit quoi faire.
+
+00:05:26.565 --> 00:05:30.768
+Sous Windows, la plateforme a son propre moteur, et nettoie elle-même la
+
+00:05:30.768 --> 00:05:34.096
+place occupée. Sous Linux, c’est le Docker de la machine.
+
+00:05:35.200 --> 00:05:39.383
+On peut aussi déposer un fichier dans un dossier surveillé : l’outil arrive
+
+00:05:39.383 --> 00:05:39.829
+inactif.
+
+00:05:40.149 --> 00:05:44.510
+Importé ou venu d’un paquet, il arrive inactif aussi. Une application
+
+00:05:44.510 --> 00:05:46.848
+exportée garde, elle, son activation.
+
+00:05:47.168 --> 00:05:51.166
+Compiler vérifie seulement la syntaxe. Construire prépare l’image sans
+
+00:05:51.166 --> 00:05:52.651
+donner l’outil aux agents.
+
+00:05:52.971 --> 00:05:56.064
+L’exécution réelle n’a été essayée que sous Windows.
+
+00:05:57.167 --> 00:06:01.730
+Pendant l’exécution, le canevas s’anime avec un chronomètre par agent, et
+
+00:06:01.730 --> 00:06:03.417
+le texte s’écrit en direct.
+
+00:06:03.737 --> 00:06:07.800
+La couleur dit l’état : bleu en cours, vert réussi, rouge en erreur, ambre
+
+00:06:07.800 --> 00:06:10.436
+quand on vous attend, gris en attente ou annulé.
+
+00:06:10.756 --> 00:06:15.353
+Le Suivi des agents garde trois cents exécutions, avec recherche, filtres,
+
+00:06:15.353 --> 00:06:17.092
+arrêt et reprise d’un échec.
+
+00:06:17.412 --> 00:06:21.371
+Le tableau de bord montre les trente dernières tâches. La liste des
+
+00:06:21.371 --> 00:06:23.321
+exécutions s’élargit à la souris.
+
+00:06:24.433 --> 00:06:28.422
+Chaque exécution s’ouvre sur des onglets. La frise montre le déroulé dans
+
+00:06:28.422 --> 00:06:28.913
+le temps.
+
+00:06:29.233 --> 00:06:33.250
+La cascade montre où part le temps et où part l’argent, avec une ligne par
+
+00:06:33.250 --> 00:06:34.119
+passage d’agent.
+
+00:06:34.439 --> 00:06:38.504
+Chaque barre se découpe entre modèle, outils et attente d’une personne. Un
+
+00:06:38.504 --> 00:06:40.263
+pointillé dit qui a attendu qui.
+
+00:06:40.583 --> 00:06:44.687
+Dépliez une ligne pour voir chaque outil. Le signe approximatif marque un
+
+00:06:44.687 --> 00:06:45.361
+coût estimé.
+
+00:06:45.681 --> 00:06:50.027
+De là, vous arrêtez, reprenez, relancez, comparez, imprimez, ou demandez à
+
+00:06:50.027 --> 00:06:51.377
+l’Assistant de réparer.
+
+00:06:52.467 --> 00:06:56.496
+Ici, la fenêtre des chiffres prouvés indique d’où vient chaque nombre de la
+
+00:06:56.496 --> 00:06:56.925
+réponse.
+
+00:06:57.245 --> 00:07:00.973
+Trois sont retrouvés. Le dernier, l’agent l’a écrit lui-même : il est
+
+00:07:00.973 --> 00:07:01.405
+signalé.
+
+00:07:01.725 --> 00:07:05.554
+Le dossier de preuve rassemble les faits : modèles appelés, outils, accords
+
+00:07:05.554 --> 00:07:07.699
+donnés, et ce qui est sorti de la machine.
+
+00:07:08.019 --> 00:07:11.709
+Il contient des empreintes signées, pas vos textes, et se télécharge.
+
+00:07:12.800 --> 00:07:16.910
+La boîte des validations rassemble tout ce qui attend votre réponse, les
+
+00:07:16.910 --> 00:07:18.965
+demandes les plus anciennes en tête.
+
+00:07:19.285 --> 00:07:23.011
+Une question, un accord pour une action, la validation d’une étape, un
+
+00:07:23.011 --> 00:07:24.768
+point d’arrêt ou un skill appris.
+
+00:07:25.088 --> 00:07:29.278
+Vous pouvez corriger un texte avant de le transmettre, ou refuser avec une
+
+00:07:29.278 --> 00:07:29.675
+raison.
+
+00:07:29.995 --> 00:07:32.853
+Une notification prévient quand une demande arrive.
+
+00:07:33.967 --> 00:07:38.173
+Le budget est un plafond de coût et de jetons par exécution. Les jetons
+
+00:07:38.173 --> 00:07:41.135
+sont les morceaux de texte facturés par le modèle.
+
+00:07:41.455 --> 00:07:45.141
+La jauge prévient à quatre-vingts pour cent, et l’exécution s’arrête au
+
+00:07:45.141 --> 00:07:46.959
+prochain contrôle à cent pour cent.
+
+00:07:47.279 --> 00:07:51.289
+Pour les boucles et le harnais, fixez toujours un nombre maximal de tours.
+
+00:07:52.400 --> 00:07:56.577
+La section Coûts et résultats compare les sept, trente ou quatre-vingt-dix
+
+00:07:56.577 --> 00:07:58.779
+derniers jours à la période précédente.
+
+00:07:59.099 --> 00:08:03.123
+À regarder en premier signale un poste trop lourd, des échecs fréquents ou
+
+00:08:03.123 --> 00:08:04.048
+une forte hausse.
+
+00:08:04.368 --> 00:08:07.653
+Vous voyez aussi les agents les plus chers et les économies.
+
+00:08:07.973 --> 00:08:11.508
+Vous masquez ou réordonnez les cartes. L’optimiseur propose des
+
+00:08:11.508 --> 00:08:15.099
+corrections, sans jamais changer seul les droits ni les modèles.
+
+00:08:16.200 --> 00:08:20.348
+Une exécution peut réussir et répondre à côté : notez-la utile ou pas
+
+00:08:20.348 --> 00:08:21.491
+utile, avec un mot.
+
+00:08:21.811 --> 00:08:25.980
+Vous pouvez être prévenu quand un pipeline échoue trop, par exemple trente
+
+00:08:25.980 --> 00:08:28.403
+pour cent sur les dix dernières exécutions.
+
+00:08:28.723 --> 00:08:32.620
+Enfin, chaque exécution terminée peut partir vers votre outil de
+
+00:08:32.620 --> 00:08:34.995
+supervision, au standard OpenTelemetry.
+
+00:08:35.315 --> 00:08:38.323
+Par défaut, ni consigne ni résultat ne quitte la machine.
+
+00:08:39.433 --> 00:08:43.859
+Évaluer rejoue un jeu de cas. Un modèle juge note chaque réponse sur dix,
+
+00:08:43.859 --> 00:08:45.556
+avec un seuil de conformité.
+
+00:08:45.876 --> 00:08:49.247
+Un cas qui perd un point ou se met à échouer est une régression.
+
+00:08:49.567 --> 00:08:53.908
+La campagne continue si vous fermez la fenêtre, et ses exécutions comptent
+
+00:08:53.908 --> 00:08:54.964
+dans votre budget.
+
+00:08:55.284 --> 00:08:59.444
+Le banc d’essai compare des modèles côte à côte, et l’historique permet de
+
+00:08:59.444 --> 00:09:00.681
+revenir à une version.
+
+00:09:01.767 --> 00:09:05.757
+Un paquet est un fichier qui reproduit une équipe sur une autre machine :
+
+00:09:05.757 --> 00:09:08.380
+pipelines, agents, skills approuvés et réglages.
+
+00:09:08.700 --> 00:09:12.400
+Les clés et les jetons ne partent jamais, et les bases de connaissance
+
+00:09:12.400 --> 00:09:13.457
+restent à réindexer.
+
+00:09:13.777 --> 00:09:18.127
+À l’import, si le nom existe déjà, écraser supprime l’ancien pipeline et
+
+00:09:18.127 --> 00:09:20.604
+son historique, et il n’y a pas d’aperçu.
+
+00:09:20.924 --> 00:09:25.410
+Les outils arrivent inactifs. La même fenêtre exporte vers d’autres outils,
+
+00:09:25.410 --> 00:09:27.025
+ou en application autonome.
+
+00:09:28.133 --> 00:09:32.324
+Importer accepte aussi un projet ou un dossier d’agents, et en fait un seul
+
+00:09:32.324 --> 00:09:32.827
+pipeline.
+
+00:09:33.147 --> 00:09:37.109
+Les liens sont déduits des noms, des instructions et de l’arborescence :
+
+00:09:37.109 --> 00:09:39.696
+des fichiers numérotés se suivent, par exemple.
+
+00:09:40.016 --> 00:09:43.972
+Ces règles ne comprennent pas le sens : relisez toujours le schéma dans le
+
+00:09:43.972 --> 00:09:44.347
+Studio.
+
+00:09:45.433 --> 00:09:49.564
+La base est sauvegardée à chaque démarrage, une fois par jour, et avant une
+
+00:09:49.564 --> 00:09:52.153
+mise à jour. Vous pouvez restaurer une version.
+
+00:09:52.473 --> 00:09:55.353
+Ces copies sont sur le même disque : copiez-les ailleurs.
+
+00:09:55.673 --> 00:09:59.216
+Fermez l’application avant de toucher à la base à la main, et faites
+
+00:09:59.216 --> 00:10:00.153
+d’abord une copie.
+
