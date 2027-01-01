@@ -31,7 +31,7 @@ These templates also work in the parameters of a "Tool" step. After an agent, `{
 | Shortcut | Action |
 |---|---|
 | `Ctrl+K` | Command palette |
-| `Ctrl+1` … `Ctrl+8` | Go to the sections (Studio, Dashboard, Monitoring, Assistant, Knowledge, Settings, Tools, Business rules) |
+| `Ctrl+1` … `Ctrl+9` | Go to the sections (Studio, Dashboard, Monitoring, Assistant, Knowledge, Settings, Tools, Business rules, Environments) |
 | `Entrée` | Send a message in the Assistant (`Maj+Entrée`: new line) |
 | `Ctrl+.` | Focus mode: hide the menu and panels |
 | `?` | Show the shortcuts |

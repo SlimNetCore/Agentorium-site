@@ -10,6 +10,13 @@ Une règle vaut pour toute la page : ce qui contrôle, compte ou calcule est fai
 |---|---|---|
 | **Règles métier** | des jeux de règles publiés que le moteur applique, que les agents lisent et que les pipelines exécutent sans modèle | [Menu Métier](metier.md) |
 
+## Déploiement
+
+| Fonction | En une phrase | Lire |
+|---|---|---|
+| **Environnements** | un agent demande, la plateforme met l'application en service sur une machine Linux, vérifie, et remet la version précédente en cas d'échec ; la clé ne lui est jamais montrée | [Déployer une application](deploiement.md) |
+| **Déploiement par un service** | la même chose par GitHub Actions, GitLab, Kubernetes, Google Cloud Run, Azure Container Apps ou AWS ECS ; la production reçoit le commit ou l'image passés par la recette | [Déployer par un service](deploiement-services.md) |
+
 ## Écritures contrôlées
 
 Tout est éteint au départ, et ne vaut que pour les étapes « HTTP » et « Outil » marquées « écrit ».

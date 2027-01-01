@@ -10,6 +10,13 @@ One rule applies to the whole page: whatever checks, counts or computes is done 
 |---|---|---|
 | **Business rules** | published rule sets that the engine applies, that agents read and that pipelines run without a model | [Business menu](metier.md) |
 
+## Deployment {#déploiement}
+
+| Feature | In one sentence | Read |
+|---|---|---|
+| **Environments** | an agent asks, the platform puts the application into service on a Linux machine, checks it, and puts the previous version back on failure; the key is never shown to the agent | [Deploying an application](deploiement.md) |
+| **Deployment through a service** | the same through GitHub Actions, GitLab, Kubernetes, Google Cloud Run, Azure Container Apps or AWS ECS; production gets the commit or image that passed staging | [Deploying through a service](deploiement-services.md) |
+
 ## Controlled writes {#écritures-contrôlées}
 
 Everything is off at first, and applies only to “HTTP” and “Tool” steps marked as writing.

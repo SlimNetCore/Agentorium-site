@@ -39,6 +39,8 @@
 - [Grandes bases dans PostgreSQL](grandes-bases.md)
 - [Tables : jeu d'essai fictif et prédiction expliquée](predire.md)
 - [Les outils maison](outils-maison.md)
+- [Déployer une application](deploiement.md)
+- [Déployer par GitHub, GitLab, Kubernetes ou un cloud](deploiement-services.md)
 - [Suivi, budget et évaluation](suivi.md)
 - [Export, import et sauvegardes](export-import.md)
 - [Le mode serveur (sans interface, Docker)](serveur.md)

@@ -39,6 +39,8 @@
 - [Large knowledge bases in PostgreSQL](grandes-bases.md)
 - [Tables: fictitious test dataset and explained prediction](predire.md)
 - [Custom tools](outils-maison.md)
+- [Deploying an application](deploiement.md)
+- [Deploying through GitHub, GitLab, Kubernetes or a cloud](deploiement-services.md)
 - [Monitoring, budget and evaluation](suivi.md)
 - [Export, import and backups](export-import.md)
 - [Server mode (no interface, Docker)](serveur.md)

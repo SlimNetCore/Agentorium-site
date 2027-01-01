@@ -67,6 +67,11 @@
   <div class="card c-orange reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>Validations dans l’application exportée</h3><p>Une case ajoute à la page un bloc « À valider », et les routes correspondantes à l’API.</p></div>
  </div>
  <p class="muted" style="margin-top:1.5rem">Limites : ces garanties ne valent pas pour un agent doté d’outils, et il n’y a ni annulation d’une écriture ni transaction sur plusieurs étapes. <a href="docs/studio.html#étapes-qui-écrivent">Les étapes qui écrivent, en détail →</a></p>
+ <div class="split" id="deploiement" style="margin-top:3rem">
+  <div class="txt"><span class="eyebrow">Déploiement</span><h2>Vos agents mettent en service, sous votre accord.</h2><p>Un agent finit son travail et demande à le mettre en recette ou en production. Il ne reçoit jamais la clé : c'est le programme qui contrôle, demande l'accord d'une personne, lance et vérifie.</p><ul class="checks"><li>Une machine Linux avec Docker, GitHub Actions, GitLab, Kubernetes, Google Cloud Run, Azure Container Apps ou AWS ECS</li><li>La personne lit ce qui part, où, et ce que cela remplace, avant d'accorder</li><li>La production n'accepte, si vous le réglez, que ce qui est déjà passé par la recette</li><li>La nouvelle version ne tient pas ? La précédente est remise</li></ul><p><a href="docs/deploiement.html">Déployer une application →</a> · <a href="docs/deploiement-services.html">GitHub, GitLab, Kubernetes et les clouds →</a></p></div>
+  <figure class="shot reveal" style="margin:0"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="theme-light" src="img/deploiement-light.webp" alt="La page Environnements : une recette sur Kubernetes, une production sur Google Cloud Run et un site déployé par GitHub Actions." width="1512" height="1096" loading="lazy"><img class="theme-dark" src="img/deploiement-dark.webp" alt="La page Environnements : une recette sur Kubernetes, une production sur Google Cloud Run et un site déployé par GitHub Actions." width="1512" height="1096" loading="lazy"></figure>
+ </div>
 </div></section>
 
 <section class="band" id="relations"><div class="wrap">

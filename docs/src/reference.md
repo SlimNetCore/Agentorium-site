@@ -31,7 +31,7 @@ Ces gabarits servent aussi aux paramètres d'une étape « Outil ». Après un a
 | Raccourci | Action |
 |---|---|
 | `Ctrl+K` | Palette de commandes |
-| `Ctrl+1` … `Ctrl+8` | Aller aux rubriques (Studio, Dashboard, Suivi, Assistant, Connaissance, Paramètres, Outils, Métier) |
+| `Ctrl+1` … `Ctrl+9` | Aller aux rubriques (Studio, Dashboard, Suivi, Assistant, Connaissance, Paramètres, Outils, Métier, Environnements) |
 | `Entrée` | Envoyer un message dans l'Assistant (`Maj+Entrée` : aller à la ligne) |
 | `Ctrl+.` | Mode concentration : masquer le menu et les panneaux |
 | `?` | Afficher les raccourcis |
