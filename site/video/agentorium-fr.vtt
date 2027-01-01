@@ -1,101 +1,176 @@
 WEBVTT
 
-00:00:00.900 --> 00:00:04.782
-Un agent d'intelligence artificielle peut écrire : « c'est fait ». Sans
+00:00:00.900 --> 00:00:05.691
+Imaginez un collègue qui vous dit : « c'est fait ». Vous ouvrez le dossier…
 
-00:00:04.782 --> 00:00:05.657
-avoir rien fait.
+00:00:05.691 --> 00:00:10.290
+et il n'y a rien. Avec un agent d'intelligence artificielle, cela arrive
 
-00:00:05.997 --> 00:00:10.648
-Agentorium est né de ce constat. Le modèle propose, le programme vérifie.
+00:00:10.290 --> 00:00:13.803
+aussi. Il écrit très bien, même quand il n'a rien fait.
 
-00:00:11.950 --> 00:00:16.319
-Dessinez votre équipe d'agents sur un canevas, et reliez-les : délégation,
+00:00:14.353 --> 00:00:19.264
+Agentorium est né de ce constat, et il tient en une phrase : le modèle
 
-00:00:16.319 --> 00:00:19.566
-travail en parallèle, relecture, accord d'une personne.
+00:00:19.264 --> 00:00:24.175
+propose, et le programme vérifie. Laissez-moi vous montrer ce que cela
 
-00:00:19.906 --> 00:00:24.031
-Chaque agent a son propre modèle. En ligne, ou sur votre machine avec
+00:00:24.175 --> 00:00:24.666
+change.
 
-00:00:24.031 --> 00:00:24.450
-Ollama.
+00:00:26.367 --> 00:00:31.556
+Tout commence par un dessin. Un agent, c'est un assistant à qui vous donnez
 
-00:00:25.750 --> 00:00:28.075
-Lancez, et suivez chaque étape en direct.
+00:00:31.556 --> 00:00:36.469
+un rôle précis : écrire, coder, relire. Vous les posez sur une page, et
 
-00:00:29.383 --> 00:00:32.114
-Et voici ce qui rend Agentorium particulier.
+00:00:36.469 --> 00:00:41.243
+vous les reliez. Celui-ci confie le travail, ceux-là avancent en même
 
-00:00:33.417 --> 00:00:37.721
-Des règles qui décident sans modèle. Vous les écrivez dans une table, et un
+00:00:41.243 --> 00:00:44.842
+temps, et le dernier attend l'accord d'une personne.
 
-00:00:37.721 --> 00:00:39.902
-moteur les applique sur votre machine.
+00:00:45.392 --> 00:00:50.389
+Chaque agent a son propre modèle, c'est-à-dire le cerveau qu'il utilise. Un
 
-00:00:40.242 --> 00:00:43.933
-Un écran à six cent vingt euros ? Ligne deux : accord du responsable.
+00:00:50.389 --> 00:00:55.254
+modèle puissant, en ligne, pour le plus difficile. Et un modèle qui reste
 
-00:00:44.273 --> 00:00:48.251
-Et s'il manque une information, le moteur répond : « à examiner ». Jamais
+00:00:55.254 --> 00:00:59.185
+sur votre machine, quand les données ne doivent pas sortir.
 
-00:00:48.251 --> 00:00:49.286
-un choix au hasard.
+00:01:00.900 --> 00:01:07.390
+Ensuite, vous lancez… et vous regardez. Qui travaille, sur quoi, avec quel
 
-00:00:50.583 --> 00:00:54.903
-Le résultat est contrôlé par le programme. Dites ce qui doit être livré :
+00:01:07.390 --> 00:01:12.828
+outil, et combien cela coûte. Rien ne se passe dans votre dos.
 
-00:00:54.903 --> 00:00:57.389
-il vérifie que le fichier existe vraiment.
+00:01:14.533 --> 00:01:19.354
+Jusqu'ici, d'autres outils savent le faire. Voici maintenant ce qui rend
 
-00:00:57.729 --> 00:01:01.590
-Chaque chiffre est comparé aux sources. Un chiffre sans source est signalé.
+00:01:19.354 --> 00:01:20.893
+Agentorium particulier.
 
-00:01:01.930 --> 00:01:05.406
-Et chaque exécution laisse un dossier scellé : qui l'a lancée, quels
+00:01:22.600 --> 00:01:28.102
+D'abord, les décisions. Accepter une dépense, par exemple, ce n'est pas une
 
-00:01:05.406 --> 00:01:07.605
-modèles, quels outils, et ce qui est sorti.
+00:01:28.102 --> 00:01:33.237
+affaire d'inspiration : il y a une règle. Alors vous l'écrivez dans un
 
-00:01:08.917 --> 00:01:12.824
-Vos secrets sont masqués avant l'envoi au modèle. Les données personnelles
+00:01:33.237 --> 00:01:38.299
+tableau, ligne par ligne, et c'est un programme qui l'applique. Aucun
 
-00:01:12.824 --> 00:01:14.250
-aussi, si vous le demandez.
+00:01:38.299 --> 00:01:39.766
+modèle n'intervient.
 
-00:01:14.590 --> 00:01:16.638
-Et un journal montre ce qui est sorti.
+00:01:40.316 --> 00:01:44.990
+Prenons un écran à six cent vingt euros. Le programme lit le tableau,
 
-00:01:17.950 --> 00:01:22.191
-Une étape peut écrire dans vos applications sans doublon. La même clé ne
+00:01:44.990 --> 00:01:49.732
+s'arrête à la ligne deux, et répond : il faut l'accord du responsable.
 
-00:01:22.191 --> 00:01:24.606
-part qu'une fois, même après une reprise.
+00:01:49.732 --> 00:01:53.255
+Demain, pour le même achat, la réponse sera la même.
 
-00:01:24.946 --> 00:01:28.253
-Vous pouvez exiger un accord avant, ou faire un essai à blanc.
+00:01:53.805 --> 00:01:57.981
+Et s'il manque une information ? Il ne devine pas. Il répond « à
 
-00:01:29.550 --> 00:01:33.646
-Après chaque exécution, l'optimiseur repère les tours perdus, et propose
+00:01:57.981 --> 00:02:00.853
+examiner », et une personne prend le relais.
 
-00:01:33.646 --> 00:01:34.499
-une correction.
+00:02:02.567 --> 00:02:07.698
+Ensuite, le résultat. Vous dites ce qui doit être livré, un rapport par
 
-00:01:34.839 --> 00:01:38.765
-Vous l'appliquez d'un clic, et l'effet est mesuré à l'exécution suivante.
+00:02:07.698 --> 00:02:12.685
+exemple. À la fin, le programme va voir lui-même si le fichier existe
 
-00:01:40.050 --> 00:01:44.225
-Et un pipeline peut partir en application : une page, une interface de
+00:02:12.685 --> 00:02:15.938
+vraiment. Il ne croit pas l'agent sur parole.
 
-00:01:44.225 --> 00:01:48.221
-programmation, et vos règles avec lui. Elle tourne sans Agentorium.
+00:02:16.488 --> 00:02:21.247
+Il fait la même chose avec les chiffres. Chaque montant de la réponse est
 
-00:01:49.517 --> 00:01:53.500
-Agentorium. Des équipes d'agents que vous dessinez, que vous suivez, et que
+00:02:21.247 --> 00:02:26.136
+recherché dans les sources. S'il ne s'y trouve pas, il est signalé… et vous
 
-00:01:53.500 --> 00:01:54.615
-vous pouvez vérifier.
+00:02:26.136 --> 00:02:28.157
+savez exactement quoi vérifier.
 
-00:01:54.955 --> 00:01:57.494
-Gratuit, pour Windows, Linux et macOS.
+00:02:28.707 --> 00:02:33.789
+Et chaque exécution laisse un dossier scellé. Qui l'a lancée, avec quels
+
+00:02:33.789 --> 00:02:38.942
+modèles, quels outils, et ce qui est sorti. Si quelqu'un pose la question
+
+00:02:38.942 --> 00:02:41.271
+dans six mois, la réponse est là.
+
+00:02:42.967 --> 00:02:47.042
+Parlons maintenant de vos secrets. Un mot de passe traîne dans un
+
+00:02:47.042 --> 00:02:51.306
+document ? Il est remplacé par une étiquette avant de partir vers le
+
+00:02:51.306 --> 00:02:55.257
+modèle. Et si vous le demandez, les noms et les adresses aussi.
+
+00:02:55.807 --> 00:03:00.407
+Un journal garde la trace de tout ce qui est sorti. Vous n'avez pas à nous
+
+00:03:00.407 --> 00:03:02.210
+croire : vous pouvez le lire.
+
+00:03:03.900 --> 00:03:08.308
+Un agent peut aussi écrire dans vos applications. Créer une commande, par
+
+00:03:08.308 --> 00:03:12.717
+exemple. Mais que se passe-t-il si le courant saute au mauvais moment ? À
+
+00:03:12.717 --> 00:03:17.125
+la reprise, la commande ne part pas deux fois : la plateforme se souvient
+
+00:03:17.125 --> 00:03:18.514
+de ce qui a été envoyé.
+
+00:03:19.064 --> 00:03:23.286
+Et vous gardez la main. Vous pouvez demander à donner votre accord d'abord,
+
+00:03:23.286 --> 00:03:27.396
+ou faire un essai à blanc : vous voyez ce qui partirait… et rien ne part.
+
+00:03:29.100 --> 00:03:33.465
+Et puis, une équipe, ça s'améliore. Après chaque exécution, l'optimiseur
+
+00:03:33.465 --> 00:03:37.890
+cherche les tours perdus : un agent qui relit trois fois le même fichier,
+
+00:03:37.890 --> 00:03:40.739
+par exemple. Et il vous propose une correction.
+
+00:03:41.289 --> 00:03:46.140
+Vous l'appliquez d'un clic. La fois suivante, il mesure si c'est vraiment
+
+00:03:46.140 --> 00:03:49.131
+mieux. Si ce n'est pas le cas, vous le voyez.
+
+00:03:50.833 --> 00:03:55.915
+Enfin, quand tout fonctionne, vous pouvez en faire une vraie application.
+
+00:03:55.915 --> 00:04:01.066
+Une page pour vos collègues, une porte d'entrée pour vos logiciels, et vos
+
+00:04:01.066 --> 00:04:05.451
+règles à l'intérieur. Elle tourne toute seule, sans Agentorium.
+
+00:04:07.167 --> 00:04:13.098
+Voilà Agentorium. Des équipes d'agents que vous dessinez, que vous suivez…
+
+00:04:13.098 --> 00:04:16.064
+et surtout, que vous pouvez vérifier.
+
+00:04:16.614 --> 00:04:21.646
+C'est gratuit, pour Windows, Linux et macOS. Prenez votre temps, et
+
+00:04:21.646 --> 00:04:23.750
+commencez par un seul agent.
 

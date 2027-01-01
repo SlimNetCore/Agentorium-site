@@ -1,95 +1,167 @@
 WEBVTT
 
-00:00:00.900 --> 00:00:04.740
-An AI agent can write: it's done. Without having done anything.
+00:00:00.900 --> 00:00:05.136
+Imagine a colleague who tells you: it's done. You open the folder… and
 
-00:00:05.080 --> 00:00:09.325
-Agentorium starts from there. The model proposes, the program checks.
+00:00:05.136 --> 00:00:09.614
+there is nothing in it. With an AI agent, that happens too. It writes very
 
-00:00:10.617 --> 00:00:14.700
-Draw your team of agents on a canvas, and connect them: delegation,
+00:00:09.614 --> 00:00:11.792
+well, even when it has done nothing.
 
-00:00:14.700 --> 00:00:17.017
-parallel work, review, human approval.
+00:00:12.342 --> 00:00:17.423
+Agentorium was born from that, and it fits in one sentence: the model
 
-00:00:17.357 --> 00:00:22.029
-Each agent has its own model. Online, or on your own machine with Ollama.
+00:00:17.423 --> 00:00:22.430
+proposes, and the program checks. Let me show you what that changes.
 
-00:00:23.317 --> 00:00:25.514
-Run it, and follow every step live.
+00:00:24.133 --> 00:00:28.822
+It all starts with a drawing. An agent is an assistant to which you give a
 
-00:00:26.817 --> 00:00:29.355
-And here is what makes Agentorium different.
+00:00:28.822 --> 00:00:33.573
+precise role: writing, coding, reviewing. You place them on a page, and you
 
-00:00:30.650 --> 00:00:34.804
-Rules that decide without a model. You write them in a table, and an engine
+00:00:33.573 --> 00:00:38.261
+connect them. This one hands over the work, those move forward at the same
 
-00:00:34.804 --> 00:00:36.410
-applies them on your machine.
+00:00:38.261 --> 00:00:41.619
+time, and the last one waits for a person's approval.
 
-00:00:36.750 --> 00:00:41.209
-A six hundred and twenty euro monitor? Line two: manager approval.
+00:00:42.169 --> 00:00:47.259
+Each agent has its own model: the brain it uses. A powerful one, online,
 
-00:00:41.549 --> 00:00:46.124
-And if a piece of information is missing, the engine answers: to review.
+00:00:47.259 --> 00:00:52.561
+for the hardest part. And one that stays on your own machine, when the data
 
-00:00:46.124 --> 00:00:47.522
-Never a random choice.
+00:00:52.561 --> 00:00:53.621
+must not leave.
 
-00:00:48.817 --> 00:00:53.354
-The result is checked by the program. Say what must be delivered, and it
+00:00:55.333 --> 00:01:00.345
+Then you press run… and you watch. Who is working, on what, with which
 
-00:00:53.354 --> 00:00:55.686
-verifies that the file really exists.
+00:01:00.345 --> 00:01:04.783
+tool, and how much it costs. Nothing happens behind your back.
 
-00:00:56.026 --> 00:01:00.014
-Every figure is compared with its sources. A figure without a source is
+00:01:06.467 --> 00:01:12.169
+So far, other tools can do this. Now, here is what makes Agentorium
 
-00:01:00.014 --> 00:01:00.463
-flagged.
+00:01:12.169 --> 00:01:13.020
+different.
 
-00:01:00.803 --> 00:01:04.856
-And every run leaves a sealed record: who started it, which models, which
+00:01:14.733 --> 00:01:19.965
+First, decisions. Approving an expense, for instance, is not a matter of
 
-00:01:04.856 --> 00:01:06.243
-tools, and what went out.
+00:01:19.965 --> 00:01:25.414
+inspiration: there is a rule. So you write it in a table, line by line, and
 
-00:01:07.550 --> 00:01:12.007
-Your secrets are masked before anything is sent to the model. Personal data
+00:01:25.414 --> 00:01:28.538
+a program applies it. No model is involved.
 
-00:01:12.007 --> 00:01:13.374
-too, if you ask for it.
+00:01:29.088 --> 00:01:34.298
+Take a six hundred and twenty euro monitor. The program reads the table,
 
-00:01:13.714 --> 00:01:15.314
-And a log shows what went out.
+00:01:34.298 --> 00:01:39.726
+stops at line two, and answers: the manager must approve. Tomorrow, for the
 
-00:01:16.617 --> 00:01:21.416
-A step can write to your applications without duplicates. The same key is
+00:01:39.726 --> 00:01:42.837
+same purchase, the answer will be the same.
 
-00:01:21.416 --> 00:01:23.849
-sent only once, even after a restart.
+00:01:43.387 --> 00:01:48.649
+And if a piece of information is missing? It does not guess. It answers: to
 
-00:01:24.189 --> 00:01:27.218
-You can require an approval first, or do a dry run.
+00:01:48.649 --> 00:01:50.894
+review, and a person takes over.
 
-00:01:28.517 --> 00:01:33.359
-After each run, the optimizer spots the wasted turns, and suggests a fix.
+00:01:52.600 --> 00:01:57.845
+Then, the result. You say what must be delivered: a report, for example. At
 
-00:01:33.699 --> 00:01:37.561
-You apply it in one click, and the effect is measured on the next run.
+00:01:57.845 --> 00:02:02.600
+the end, the program goes and checks for itself that the file really
 
-00:01:38.850 --> 00:01:43.358
-And a pipeline can ship as an application: a web page, a programming
+00:02:02.600 --> 00:02:06.027
+exists. It does not take the agent's word for it.
 
-00:01:43.358 --> 00:01:47.469
-interface, and your rules with it. It runs without Agentorium.
+00:02:06.577 --> 00:02:11.711
+It does the same with figures. Every amount in the answer is looked up in
 
-00:01:48.783 --> 00:01:53.649
-Agentorium. Teams of agents that you design, that you follow, and that you
+00:02:11.711 --> 00:02:16.844
+the sources. If it is not there, it is flagged… and you know exactly what
 
-00:01:53.649 --> 00:01:54.373
-can verify.
+00:02:16.844 --> 00:02:17.477
+to check.
 
-00:01:54.713 --> 00:01:57.358
-Free, for Windows, Linux and macOS.
+00:02:18.027 --> 00:02:22.526
+And every run leaves a sealed record. Who started it, with which models,
+
+00:02:22.526 --> 00:02:27.089
+which tools, and what went out. If someone asks in six months, the answer
+
+00:02:27.089 --> 00:02:27.651
+is there.
+
+00:02:29.367 --> 00:02:34.250
+Now, let's talk about your secrets. A password was left in a document? It
+
+00:02:34.250 --> 00:02:39.066
+is replaced by a label before anything goes to the model. And if you ask
+
+00:02:39.066 --> 00:02:41.207
+for it, names and addresses too.
+
+00:02:41.757 --> 00:02:46.512
+A log keeps track of everything that went out. You don't have to believe
+
+00:02:46.512 --> 00:02:47.833
+us: you can read it.
+
+00:02:49.533 --> 00:02:54.859
+An agent can also write to your applications. Create an order, for example.
+
+00:02:54.859 --> 00:02:59.971
+But what if the power goes out at the wrong moment? When it resumes, the
+
+00:02:59.971 --> 00:03:04.373
+order is not sent twice: the platform remembers what was sent.
+
+00:03:04.923 --> 00:03:09.915
+And you stay in control. You can ask to approve first, or do a dry run: you
+
+00:03:09.915 --> 00:03:12.510
+see what would be sent… and nothing is.
+
+00:03:14.200 --> 00:03:19.655
+And then, a team can improve. After each run, the optimizer looks for
+
+00:03:19.655 --> 00:03:25.426
+wasted turns: an agent that reads the same file three times, for example.
+
+00:03:25.426 --> 00:03:27.165
+And it suggests a fix.
+
+00:03:27.715 --> 00:03:31.979
+You apply it in one click. The next time, it measures whether things really
+
+00:03:31.979 --> 00:03:34.481
+got better. If they did not, you can see it.
+
+00:03:36.167 --> 00:03:40.868
+Finally, when everything works, you can turn it into a real application. A
+
+00:03:40.868 --> 00:03:45.189
+page for your colleagues, a way in for your software, and your rules
+
+00:03:45.189 --> 00:03:48.175
+inside. It runs on its own, without Agentorium.
+
+00:03:49.867 --> 00:03:54.443
+That is Agentorium. Teams of agents that you design, that you follow… and
+
+00:03:54.443 --> 00:03:56.387
+above all, that you can verify.
+
+00:03:56.937 --> 00:04:03.293
+It is free, for Windows, Linux and macOS. Take your time, and start with a
+
+00:04:03.293 --> 00:04:04.410
+single agent.
 
