@@ -70,7 +70,7 @@ La section **Coûts et résultats** du tableau de bord sert à décider où agir
 - **Taux de réussite par pipeline** : réussies et en échec, tendance en points, coût par exécution réussie.
 - **Agents les plus chers** sur la période, tous pipelines confondus, avec leur part du total.
 - **Économies** :
-  - *Cache de prompt* : jetons d'entrée que le cache a évité de facturer (90 % des lectures du cache, moins le surcoût de 25 % des écritures) et leur valeur au tarif du modèle. Mesuré pour les modèles Anthropic, à partir des exécutions lancées après la mise à jour qui l'a introduit.
+  - *Cache de prompt* : jetons d'entrée que le cache a évité de facturer (90 % des lectures du cache, moins le surcoût des écritures : 25 %, ou 100 % quand elles durent une heure) et leur valeur au tarif du modèle. Les jetons d'entrée et les coûts affichés en tiennent déjà compte, **Claude Code (abonnement)** compris ; avec un abonnement, le coût reste un équivalent au tarif public, pas une facture. Mesuré pour les modèles Anthropic, à partir des exécutions lancées après la mise à jour qui l'a introduit.
   - *Compaction* : jetons retirés de l'historique quand il a été résumé. C'est un minimum, chaque appel suivant de l'agent en profite aussi.
 
 ## Validations : une seule boîte

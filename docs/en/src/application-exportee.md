@@ -22,6 +22,7 @@ These are the same as in Agentorium's knowledge chat:
 - **edit** a sent question, **regenerate** (also with more context), **stop**, **copy**, rate 👍 / 👎;
 - **export** the conversation as Markdown;
 - conversation **history**, kept in the user's browser (40 at most); light or dark theme;
+- **[answer recall](confiance.md#rappel-des-réponses)**: when a conversation is reopened, a note appears under the answers whose document has changed (not in the widget);
 - several agents: a selector appears as soon as there are two or more.
 
 ## Embed the chat in an existing application {#intégrer-le-chat-dans-une-application-existante}

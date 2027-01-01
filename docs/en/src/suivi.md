@@ -70,7 +70,7 @@ The **Costs and results** section of the dashboard helps you decide where to act
 - **Success rate per pipeline**: succeeded and failed, trend in points, cost per successful run.
 - **Most expensive agents** over the period, all pipelines combined, with their share of the total.
 - **Savings**:
-  - *Prompt cache*: input tokens that the cache avoided billing (90% of cache reads, minus the 25% extra cost of writes) and their value at the model's price. Measured for Anthropic models, from runs started after the update that introduced it.
+  - *Prompt cache*: input tokens that the cache avoided billing (90% of cache reads, minus the extra cost of writes: 25%, or 100% when they last one hour) and their value at the model's price. The input tokens and costs shown already take it into account, **Claude Code (subscription)** included; with a subscription, the cost is still an equivalent at the public price, not an invoice. Measured for Anthropic models, from runs started after the update that introduced it.
   - *Compaction*: tokens removed from the history when it was summarized. This is a minimum; every later call by the agent also benefits.
 
 ## Approvals: a single inbox {#validations--une-seule-boîte}

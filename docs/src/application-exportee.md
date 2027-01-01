@@ -31,6 +31,7 @@ Ce sont celles du chat de connaissance d'Agentorium :
 - **modifier** une question envoyée, **régénérer** (aussi avec plus de contexte), **arrêter**, **copier**, noter 👍 / 👎 ;
 - **exporter** la conversation en Markdown ;
 - **historique** des conversations, conservé dans le navigateur de l'utilisateur (40 au plus) ; thème clair ou sombre ;
+- **[rappel des réponses](confiance.md#rappel-des-réponses)** : en rouvrant une conversation, une mention apparaît sous les réponses dont le document a changé (pas dans le widget) ;
 - plusieurs agents : un sélecteur apparaît dès qu'il y en a deux ou plus.
 
 ## Intégrer le chat dans une application existante

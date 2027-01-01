@@ -1,6 +1,6 @@
 # Confiance : prouver ce que les agents ont fait
 
-Un agent peut se tromper sans le dire : inventer un chiffre, annoncer un fichier qu'il n'a pas écrit, agir sans qu'on sache plus tard qui l'a permis. Cette page décrit six fonctions qui répondent à ce problème. Elles ont un point commun : **c'est le programme qui contrôle, jamais un modèle d'IA.**
+Un agent peut se tromper sans le dire : inventer un chiffre, annoncer un fichier qu'il n'a pas écrit, agir sans qu'on sache plus tard qui l'a permis. Cette page décrit sept fonctions qui répondent à ce problème. Elles ont un point commun : **c'est le programme qui contrôle, jamais un modèle d'IA.**
 
 Les réglages sont dans **Connecteurs & Paramètres**, groupe **Confiance**.
 
@@ -8,6 +8,7 @@ Les réglages sont dans **Connecteurs & Paramètres**, groupe **Confiance**.
 |---|---|---|
 | Chiffres prouvés | chaque chiffre d'une réponse est cherché dans les résultats d'outils | administrateur |
 | Références prouvées | chaque lien, fichier, identifiant ou date d'une réponse est cherché de la même façon | administrateur |
+| Rappel des réponses | quand un document change, les réponses qui s'appuyaient dessus sont signalées | administrateur |
 | Contrat de livraison | ce qu'un agent doit avoir rendu est contrôlé avant de continuer | qui modifie le pipeline |
 | Dossier de preuve | un registre scellé de chaque exécution | administrateur |
 | Autonomie qui se gagne | une demande d'accord toujours acceptée peut être levée, puis remise | administrateur |
@@ -75,6 +76,37 @@ Trois cas sont tenus pour prouvés sans figurer dans un résultat :
 - les noms de personnes, d'organisations et de lieux ne sont pas contrôlés ;
 - une date sans année (« le 12 mars ») ou un mois seul n'est pas lu ;
 - les réponses du chat ne sont pas relues ; pour le chat, voir [Ne répondre qu'avec une source](skills-knowledge.md#sans-source).
+
+## Rappel des réponses
+
+Une réponse tirée d'un document reste dans une conversation, un courriel, une décision. Si le document change ensuite, rien ne le dit. Agentorium retrouve les réponses qui s'appuyaient sur l'ancien passage et prévient la personne qui les a reçues, comme un fabricant rappelle un produit.
+
+**Où le voir.** **Connaissance & Chat** → bouton **Réponses à revoir**, avec leur nombre. Pour chacune : la question, la réponse donnée, le document, l'ancien passage et le nouveau, mots changés en évidence. La conversation le dit aussi, sous la réponse. Une seule notification arrive, même si beaucoup de réponses sont touchées.
+
+| Ce qui s'affiche | Quand |
+|---|---|
+| **Contredite** | un chiffre, un montant ou une date écrits dans la réponse ont disparu du passage |
+| **À relire** | le passage a changé autrement |
+| **Document supprimé** | le document n'est plus dans la base |
+
+Un passage seulement déplacé ou remis en page ne déclenche rien, et un document renommé est suivi.
+
+**Que faire.** **Reposer la question** la replace dans la zone de saisie, sans l'envoyer. **Toujours valable** garde la réponse : elle suit désormais le nouveau passage. **Ouvrir le document** montre l'original. **Ne plus suivre** supprime la copie gardée pour le rappel ; supprimer la conversation fait de même. Si le document revient à son ancien texte, le rappel se ferme seul.
+
+**Ce qui est suivi :** les réponses du chat de connaissance, celles du chat d'une application exportée, et la réponse finale des agents d'un pipeline qui ont cherché dans une base. Si la réponse cite ses sources (`[1]`), seuls ces passages comptent ; sinon, ceux qui partagent avec elle un nombre ou au moins quatre mots importants, douze au plus.
+
+**Qui voit quoi.** Chacun voit ses propres réponses. Un administrateur voit, dans la carte **Rappel des réponses**, la liste de tout le monde : document, agent et personne, jamais la question ni la réponse. Le texte d'une base sensible, ou rangée dans PostgreSQL, n'est pas recopié : l'écran dit que le passage a changé, sans le montrer.
+
+**Les réglages** (carte « Rappel des réponses ») : allumé au départ, 365 jours de garde. Éteint, plus rien n'est retenu ni signalé.
+
+**Limites à connaître :**
+
+- le programme compare des mots et des chiffres, il ne comprend pas le sens : une phrase reformulée à l'identique est signalée « À relire » ;
+- un paragraphe **ajouté** à côté du passage ne le change pas : il n'est pas signalé, même s'il pose une exception ;
+- seules les réponses données **depuis** l'arrivée de cette fonction sont suivies ;
+- le rappel arrive quand la base est réindexée, pas à l'instant où le document change ;
+- les réponses de l'Assistant, du widget public et des applications de pipeline exportées ne sont pas suivies ; celles d'un pipeline lancé par un déclencheur n'ont pas de destinataire et n'apparaissent que dans la liste de l'administrateur ;
+- au-delà de 20 000 réponses, les plus anciennes ne sont plus suivies.
 
 ## Contrat de livraison
 

@@ -1,6 +1,6 @@
 # Trust: prove what the agents did {#confiance--prouver-ce-que-les-agents-ont-fait}
 
-An agent can be wrong without saying so: make up a figure, announce a file it did not write, act without anyone knowing later who allowed it. This page describes six features that address this problem. They have one thing in common: **the program does the checking, never an AI model.**
+An agent can be wrong without saying so: make up a figure, announce a file it did not write, act without anyone knowing later who allowed it. This page describes seven features that address this problem. They have one thing in common: **the program does the checking, never an AI model.**
 
 The settings are in **Connectors & Settings**, **Trust** group.
 
@@ -8,6 +8,7 @@ The settings are in **Connectors & Settings**, **Trust** group.
 |---|---|---|
 | Proven figures | each figure in an answer is looked up in the tool results | administrator |
 | Proven references | each link, file, identifier or date in an answer is looked up the same way | administrator |
+| Answer recall | when a document changes, the answers that relied on it are flagged | administrator |
 | Delivery contract | what an agent must have delivered is checked before moving on | whoever edits the pipeline |
 | Proof record | a sealed ledger of each run | administrator |
 | Earned autonomy | an approval request that is always accepted can be lifted, then restored | administrator |
@@ -75,6 +76,37 @@ Three cases are treated as proven without appearing in a result:
 - names of people, organisations and places are not checked;
 - a date without a year ("12 March") or a month on its own is not read;
 - chat answers are not reread; for the chat, see [Answer only with a source](skills-knowledge.md#sans-source).
+
+## Answer recall {#rappel-des-réponses}
+
+An answer drawn from a document stays in a conversation, an email, a decision. If the document changes afterwards, nothing says so. Agentorium finds the answers that relied on the old passage and tells the person who received them, the way a manufacturer recalls a product.
+
+**Where to see it.** **Knowledge & Chat** → **Answers to review** button, with their number. For each one: the question, the answer given, the document, the old passage and the new one, with changed words highlighted. The conversation says so too, under the answer. Only one notification arrives, even when many answers are affected.
+
+| What is shown | When |
+|---|---|
+| **Contradicted** | a figure, an amount or a date written in the answer has disappeared from the passage |
+| **To re-read** | the passage has changed in another way |
+| **Document deleted** | the document is no longer in the base |
+
+A passage that was only moved or laid out differently triggers nothing, and a renamed document is followed.
+
+**What to do.** **Ask again** puts the question back in the input box, without sending it. **Still valid** keeps the answer: it now follows the new passage. **Open the document** shows the original. **Stop following** deletes the copy kept for the recall; deleting the conversation does the same. If the document goes back to its old text, the recall closes on its own.
+
+**What is followed:** the answers of the knowledge chat, those of an exported application's chat, and the final answer of pipeline agents that searched a base. If the answer cites its sources (`[1]`), only those passages count; otherwise, those that share a number or at least four important words with it, twelve at most.
+
+**Who sees what.** Each person sees their own answers. An administrator sees everyone's list in the **Answer recall** card: document, agent and person, never the question or the answer. The text of a sensitive base, or of one stored in PostgreSQL, is not copied: the screen says that the passage has changed without showing it.
+
+**The settings** ("Answer recall" card): on by default, kept for 365 days. When off, nothing is kept or flagged any more.
+
+**Limits to know:**
+
+- the program compares words and figures, it does not understand meaning: a sentence reworded to say the same thing is flagged "To re-read";
+- a paragraph **added** next to the passage does not change it: it is not flagged, even if it states an exception;
+- only answers given **since** this feature arrived are followed;
+- the recall comes when the base is reindexed, not the instant the document changes;
+- answers from the Assistant, the public widget and exported pipeline applications are not followed; those of a pipeline started by a trigger have no recipient and appear only in the administrator's list;
+- beyond 20,000 answers, the oldest are no longer followed.
 
 ## Delivery contract {#contrat-de-livraison}
 
