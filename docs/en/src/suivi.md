@@ -131,7 +131,7 @@ The **Customize** button hides or reorders the blocks; the choice is kept on the
 |---|---|
 | **Costs and activity** | cost or tokens per day, success rate per pipeline, most expensive agents, savings |
 | **Statistics per agent** | passes, tokens, cost per agent |
-| **Pipeline optimizer** | suggested fixes; "Apply the fix", "Optimize now", "Analyze with AI" (uses tokens). It never changes rights or models on its own |
+| **Pipeline optimizer** | suggested fixes; "Apply the fix", "Optimize now", "Analyze with AI" (uses tokens). It never changes rights or models on its own. It also spots answers refused by a check (figures or references with no source, facts with no quotation, format not followed) and adds the matching rule; the next run says whether it helped, otherwise it is removed. [Double answers](confiance.md#double-réponse) that contradict each other are flagged, to be looked at by hand |
 | **Run efficiency** | tokens, tokens "Lost to failures and stops", file rereads, level compared with the median |
 | **Models, costs and footprint per agent** | estimated cost, energy, and CO2; "Carbon intensity of electricity", 380 g/kWh at first |
 | **Autonomous agent decisions** | what agents decided on their own in autonomous mode |
@@ -146,3 +146,11 @@ In the Studio, **Evaluate** button: a set of cases, a judge model, a **Complianc
 - Campaigns run on the server side: closing the window does not stop them.
 - An **Approval** link in the pipeline blocks the evaluation, since it waits for a person.
 - An [instance](instances.md) has its own set of tests.
+
+**Ready-made criteria.** Above the cases, a row of buttons offers criteria the judge knows how to score: "Answers the request", "Complete", "Makes nothing up", "Says what it does not know", "Format followed", "Easy to read", "Concise", "Suitable tone". One click adds the criterion to every case, a second click removes it; the sentence can still be edited in each case, next to your own criteria (one per line).
+
+![The Evaluation window: ready-made criteria and sources for the judge](images/evaluation-juge.png)
+
+**Show the judge what the tools found.** By default the judge reads only the request and the answer: it cannot tell whether a fact was made up. This option, off by default, also gives it the results of the run's tools (each one shortened, without what the agents say to each other). The "Makes nothing up" criterion then becomes meaningful. These results are sent to the judge model's provider, with the same confidentiality guardrails as everything else.
+
+The set of tests is also used to [improve an agent's instructions](voix-images-economies.md#amélioration-des-consignes): the campaign tries rewrites and suggests the best-scored one.

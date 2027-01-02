@@ -72,6 +72,9 @@ The settings are in **Connectors & Settings**, **Trust** group.
 |---|---|---|
 | **Proven figures** | each figure in an answer is looked up in the tool results, the request and the instructions; a figure with no source is flagged, or sent back to the agent | [Trust](confiance.md#chiffres-prouvés) |
 | **Proven references** | each link, address, file name, identifier and date in an answer is looked up the same way; a reference with no source is flagged, or sent back to the agent | [Trust](confiance.md#références-prouvées) |
+| **Double answer** | the same request gets a second answer; the platform compares the yes/no values, numbers and choices, and removes the value on which they differ: only doubtful cases go to a person | [Trust](confiance.md#double-réponse) |
+| **The optimizer reads the checks** | a refused answer (figure, reference, fact, format) becomes a rule added to the agent's instructions, measured at the next run | [Monitoring](suivi.md#les-cartes-du-dashboard) |
+| **Judge: ready-made criteria and sources** | eight criteria in one click, and an option to show the judge what the tools found: it can then tell whether a fact was made up | [Evaluate a pipeline](suivi.md#évaluer-un-pipeline) |
 | **Answer only with a source** | an option of a base: a question unrelated to it gets "this is not in the documents consulted", without calling the model | [Knowledge bases](skills-knowledge.md#sans-source) |
 | **Answer recall** | when a document changes, the answers that relied on the old passage are flagged, with the text before and the text now | [Trust](confiance.md#rappel-des-réponses) |
 | **Delivery contract** | you say what an agent must have delivered (file, size, pages, text); the platform checks for itself and sends the agent back to work | [Trust](confiance.md#contrat-de-livraison) |

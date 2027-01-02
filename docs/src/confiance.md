@@ -77,6 +77,42 @@ Trois cas sont tenus pour prouvés sans figurer dans un résultat :
 - une date sans année (« le 12 mars ») ou un mois seul n'est pas lu ;
 - les réponses du chat ne sont pas relues ; pour le chat, voir [Ne répondre qu'avec une source](skills-knowledge.md#sans-source).
 
+## Double réponse
+
+Un modèle qui se trompe le fait avec le même aplomb que lorsqu'il a raison : rien, dans une réponse seule, ne dit lequel des deux cas se présente. La double réponse pose donc la même question **deux fois**, et c'est la plateforme qui compare.
+
+Dans le **Studio**, comportement d'un agent, allumez **Double réponse** :
+
+![Le réglage Double réponse d'un agent](images/double-reponse.png)
+
+1. l'agent répond comme d'habitude ;
+2. la même demande part une seconde fois : vers **un autre modèle** que vous choisissez, ou vers **le même modèle réglé autrement** (une autre température) ;
+3. la plateforme compare les **valeurs fermées** des deux réponses : un oui ou un non, un nombre, un choix dans une liste. La comparaison est une égalité, faite par le programme : aucun modèle ne juge.
+
+Si les deux réponses s'accordent, rien ne change. Si elles diffèrent sur une valeur, celle-ci est **retirée de la sortie** et son champ est nommé dans `doutes` :
+
+```json
+{ "urgent": null, "resume": "Écran bloqué depuis lundi.", "doutes": ["urgent"] }
+```
+
+`doutes` est toujours présent, vide quand tout concorde. Une étape « Règles » ou une condition peut donc envoyer à une personne les seuls cas douteux et laisser passer les autres : c'est ce qui permet de traiter un grand nombre de messages sans tout relire. Avec **Arrêter l'étape en cas de doute**, l'étape échoue à la place.
+
+**Ce qu'il faut.** L'agent doit avoir un **format de sortie** ou **Faits prouvés** : sans cela il n'y a aucune valeur fermée à comparer, et le suivi le dit. Un texte libre n'est jamais comparé, car deux tournures justes diffèrent.
+
+**Où le voir.** Dans **Suivi des agents**, l'agent montre la seconde réponse demandée, puis « les deux réponses s'accordent » ou « Doute », avec les deux valeurs. L'**Optimiseur de pipeline** signale un agent dont les réponses se contredisent plusieurs fois dans une même exécution.
+
+**Ce que cela coûte.** Deux appels au lieu d'un pour cet agent, et des cas de plus à regarder : ceux où les deux réponses diffèrent.
+
+**Ce qu'on peut en attendre.** Un ordre de grandeur, mesuré sur 600 messages inventés à trier par oui ou non avec un petit modèle local : seul, il se trompait sans le dire 58 fois. Avec une seconde réponse, 27 de ces erreurs ont été arrêtées par le désaccord, soit près de la moitié, et 31 sont passées quand même. En échange, 11 % de messages en plus sont allés à une personne avec un second modèle, 14 % avec le même modèle réglé autrement. Ces chiffres dépendent du modèle et de la tâche : mesurez sur vos propres cas, avec un [jeu d'essais](suivi.md#évaluer-un-pipeline).
+
+**Limites à connaître :**
+
+- deux réponses qui s'accordent peuvent être fausses toutes les deux : la double réponse réduit les erreurs que personne ne voit, elle ne les supprime pas. Un autre modèle se trompe plus rarement au même endroit que le même modèle ;
+- elle vaut pour un agent qui **lit et répond sans outil** (tri, lecture d'un message, extraction). Si l'agent s'est servi d'un outil pour répondre, la seconde réponse n'est pas demandée et le suivi le dit : elle n'aurait pas ce que l'outil a rendu, et relancer l'outil referait son action ;
+- si la seconde réponse manque (panne, budget atteint, format non respecté), aucune valeur n'est confirmée : toutes partent dans `doutes` ;
+- les sous-agents et le chef d'orchestre ne sont pas concernés ;
+- elle fonctionne de la même façon dans une application exportée.
+
 ## Rappel des réponses
 
 Une réponse tirée d'un document reste dans une conversation, un courriel, une décision. Si le document change ensuite, rien ne le dit. Agentorium retrouve les réponses qui s'appuyaient sur l'ancien passage et prévient la personne qui les a reçues, comme un fabricant rappelle un produit.

@@ -72,6 +72,9 @@ Les réglages sont dans **Connecteurs & Paramètres**, groupe **Confiance**.
 |---|---|---|
 | **Chiffres prouvés** | chaque chiffre d'une réponse est cherché dans les résultats d'outils, la demande et les consignes ; un chiffre sans source est signalé, ou rendu à l'agent | [Confiance](confiance.md#chiffres-prouvés) |
 | **Références prouvées** | chaque lien, adresse, nom de fichier, identifiant et date d'une réponse est cherché de la même façon ; une référence sans source est signalée, ou rendue à l'agent | [Confiance](confiance.md#références-prouvées) |
+| **Double réponse** | la même demande reçoit une seconde réponse ; la plateforme compare les oui/non, les nombres et les choix, et retire la valeur sur laquelle elles diffèrent : seuls les cas douteux vont à une personne | [Confiance](confiance.md#double-réponse) |
+| **L'optimiseur lit les contrôles** | une réponse refusée (chiffre, référence, fait, format) devient une règle ajoutée aux consignes de l'agent, mesurée à l'exécution suivante | [Suivi](suivi.md#les-cartes-du-dashboard) |
+| **Juge : critères tout prêts et sources** | huit critères en un clic, et une option pour montrer au juge ce que les outils ont trouvé : il peut alors dire si un fait a été inventé | [Évaluer un pipeline](suivi.md#évaluer-un-pipeline) |
 | **Ne répondre qu'avec une source** | option d'une base : une question sans rapport avec elle reçoit « ce n'est pas dans les documents consultés », sans appel au modèle | [Bases de connaissance](skills-knowledge.md#sans-source) |
 | **Rappel des réponses** | quand un document change, les réponses qui s'appuyaient sur l'ancien passage sont signalées, avec le texte d'avant et celui d'aujourd'hui | [Confiance](confiance.md#rappel-des-réponses) |
 | **Contrat de livraison** | vous dites ce qu'un agent doit avoir rendu (fichier, taille, pages, texte) ; la plateforme regarde elle-même et renvoie l'agent au travail | [Confiance](confiance.md#contrat-de-livraison) |

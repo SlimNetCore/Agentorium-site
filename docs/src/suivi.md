@@ -131,7 +131,7 @@ Le bouton **Personnaliser** masque ou réordonne les blocs ; le choix est gardé
 |---|---|
 | **Coûts et activité** | coût ou jetons par jour, taux de réussite par pipeline, agents les plus chers, économies |
 | **Statistiques par agent** | passages, jetons, coût par agent |
-| **Optimiseur de pipeline** | des corrections proposées ; « Appliquer la correction », « Optimiser maintenant », « Analyser avec l'IA » (consomme des jetons). Il ne change jamais seul les droits ni les modèles |
+| **Optimiseur de pipeline** | des corrections proposées ; « Appliquer la correction », « Optimiser maintenant », « Analyser avec l'IA » (consomme des jetons). Il ne change jamais seul les droits ni les modèles. Il repère aussi les réponses refusées par un contrôle (chiffres ou références sans source, faits sans citation, format non respecté) et ajoute la règle qui convient ; l'exécution suivante dit si elle a servi, sinon elle est retirée. Des [doubles réponses](confiance.md#double-réponse) qui se contredisent sont signalées, à regarder à la main |
 | **Efficacité des exécutions** | jetons, jetons « perdus en échecs et arrêts », relectures de fichiers, niveau par rapport à la médiane |
 | **Modèles, coûts et empreinte par agent** | coût, énergie et CO2 estimés ; « Intensité carbone de l'électricité », 380 g/kWh au départ |
 | **Décisions autonomes des agents** | ce que les agents ont décidé seuls en mode autonome |
@@ -146,3 +146,11 @@ Dans le Studio, bouton **Évaluer** : un jeu de cas, un modèle juge, un **seuil
 - Les campagnes tournent côté serveur : fermer la fenêtre ne les arrête pas.
 - Un lien **Validation** dans le pipeline bloque l'évaluation, puisqu'il attend une personne.
 - Une [instance](instances.md) a son propre jeu d'essais.
+
+**Critères tout prêts.** Au-dessus des cas, une rangée de boutons propose des critères que le juge sait noter : « Répond à la demande », « Complet », « N'invente rien », « Dit ce qu'il ne sait pas », « Format respecté », « Facile à lire », « Concis », « Ton adapté ». Un clic ajoute le critère à tous les cas, un second le retire ; la phrase reste modifiable dans chaque cas, à côté de vos propres critères (un par ligne).
+
+![La fenêtre Évaluation : critères tout prêts et sources pour le juge](images/evaluation-juge.png)
+
+**Montrer au juge ce que les outils ont trouvé.** Au départ, le juge ne lit que la consigne et la réponse : il ne peut pas dire si un fait a été inventé. Cette option, éteinte au départ, lui donne aussi les résultats des outils de l'exécution (chacun raccourci, sans ce que les agents se disent entre eux). Le critère « N'invente rien » prend alors tout son sens. Ces résultats partent chez le fournisseur du modèle juge, avec les mêmes garde-fous de confidentialité que le reste.
+
+Le jeu d'essais sert aussi à [améliorer la consigne d'un agent](voix-images-economies.md#amélioration-des-consignes) : la campagne essaie des réécritures et propose la mieux notée.

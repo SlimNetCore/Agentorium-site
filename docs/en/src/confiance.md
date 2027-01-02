@@ -77,6 +77,42 @@ Three cases are treated as proven without appearing in a result:
 - a date without a year ("12 March") or a month on its own is not read;
 - chat answers are not reread; for the chat, see [Answer only with a source](skills-knowledge.md#sans-source).
 
+## Double answer {#double-réponse}
+
+A model that is wrong sounds exactly as sure as when it is right: nothing in a single answer tells you which case you are in. The double answer therefore asks the same question **twice**, and the platform does the comparing.
+
+In the **Studio**, in an agent's behaviour, turn on **Double answer**:
+
+![The Double answer setting of an agent](images/double-reponse.png)
+
+1. the agent answers as usual;
+2. the same request is sent a second time: to **another model** of your choice, or to **the same model set differently** (another temperature);
+3. the platform compares the **closed values** of the two answers: a yes or a no, a number, a choice from a list. The comparison is an equality, done by the program: no model judges.
+
+If the two answers agree, nothing changes. If they differ on a value, that value is **removed from the output** and its field is named in `doutes`:
+
+```json
+{ "urgent": null, "resume": "Screen frozen since Monday.", "doutes": ["urgent"] }
+```
+
+`doutes` is always present, and empty when everything matches. A "Rules" step or a condition can therefore send only the doubtful cases to a person and let the others through: this is what makes it possible to handle a large number of messages without rereading them all. With **Stop the step when in doubt**, the step fails instead.
+
+**What it needs.** The agent must have an **output format** or **Proven facts**: without one there is no closed value to compare, and the monitoring says so. Free text is never compared, because two correct wordings differ.
+
+**Where to see it.** In **Agent monitoring**, the agent shows the second answer being requested, then "the two answers agree" or "Doubt", with both values. The **Pipeline optimizer** flags an agent whose answers contradict each other several times in one run.
+
+**What it costs.** Two calls instead of one for this agent, and more cases to look at: those where the two answers differ.
+
+**What to expect.** An order of magnitude, measured on 600 made-up messages to sort by yes or no with a small local model: alone, it was silently wrong 58 times. With a second answer, 27 of those errors were stopped by the disagreement, close to half, and 31 still went through. In exchange, 11% more messages went to a person with a second model, 14% with the same model set differently. These figures depend on the model and the task: measure on your own cases, with a [set of tests](suivi.md#évaluer-un-pipeline).
+
+**Limits to know:**
+
+- two answers that agree can both be wrong: the double answer reduces the errors nobody sees, it does not remove them. Another model is less likely to be wrong in the same place than the same model;
+- it is meant for an agent that **reads and answers without tools** (sorting, reading a message, extraction). If the agent used a tool to answer, the second answer is not requested and the monitoring says so: it would not have what the tool returned, and running the tool again would repeat its action;
+- if the second answer is missing (outage, budget reached, format not followed), no value is confirmed: all of them go into `doutes`;
+- sub-agents and the orchestrator are not concerned;
+- it works the same way in an exported application.
+
 ## Answer recall {#rappel-des-réponses}
 
 An answer drawn from a document stays in a conversation, an email, a decision. If the document changes afterwards, nothing says so. Agentorium finds the answers that relied on the old passage and tells the person who received them, the way a manufacturer recalls a product.
