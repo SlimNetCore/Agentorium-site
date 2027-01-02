@@ -1,278 +1,512 @@
 WEBVTT
 
-00:00:01.100 --> 00:00:04.789
-Bienvenue : voici une visite complète du guide d'Agentorium, de
+00:00:01.100 --> 00:00:05.152
+Bonjour, et bienvenue. Nous allons parcourir ensemble tout le guide
 
-00:00:04.789 --> 00:00:06.839
-l'installation jusqu'aux tutoriels.
+00:00:05.152 --> 00:00:09.688
+d'Agentorium, de l'installation jusqu'aux tutoriels. Il n'y a rien à savoir
 
-00:00:07.159 --> 00:00:10.966
-Chapitre un : ce que fait la plateforme, comment lire ce guide, et les
+00:00:09.688 --> 00:00:13.921
+avant de commencer : je vous expliquerai chaque mot quand il arrivera.
 
-00:00:10.966 --> 00:00:12.108
-nouveautés en résumé.
+00:00:14.471 --> 00:00:19.129
+Ce premier chapitre pose le décor. Nous verrons ce que fait la plateforme,
 
-00:00:13.200 --> 00:00:17.963
-Agentorium est une application de bureau pour Windows, Linux et macOS. Elle
+00:00:19.129 --> 00:00:22.969
+comment lire ce guide sans s'y perdre, et ce qui est nouveau.
 
-00:00:17.963 --> 00:00:21.456
-sert à créer, régler et suivre des équipes d'agents IA.
+00:00:24.567 --> 00:00:29.019
+Commençons par le commencement. Agentorium est une application qui
 
-00:00:21.776 --> 00:00:26.063
-Vous dessinez l'équipe sur un canevas, le Studio. Vous reliez les agents et
+00:00:29.019 --> 00:00:34.011
+s'installe sur votre ordinateur, sous Windows, Linux ou macOS. Elle sert à
 
-00:00:26.063 --> 00:00:27.835
-choisissez le modèle de chacun.
+00:00:34.011 --> 00:00:39.003
+créer des équipes d'agents. Et un agent, c'est un assistant d'intelligence
 
-00:00:28.155 --> 00:00:32.580
-Puis vous lancez, et vous suivez l'exécution en direct. Ici, Alice délègue
+00:00:39.003 --> 00:00:43.860
+artificielle à qui vous confiez un rôle précis : rédiger, coder, relire,
 
-00:00:32.580 --> 00:00:35.152
-à un développeur, dont le travail est relu.
+00:00:43.860 --> 00:00:44.670
+par exemple.
 
-00:00:36.267 --> 00:00:40.270
-Pour décrire une équipe, il y a le Studio. Pour la faire collaborer, des
+00:00:45.220 --> 00:00:49.521
+Cette équipe, vous la dessinez. Sur une grande page qu'on appelle le
 
-00:00:40.270 --> 00:00:43.051
-relations : délégation, revue, boucle et d'autres.
+00:00:49.521 --> 00:00:54.011
+Studio, vous posez vos agents, vous tirez des traits entre eux, et vous
 
-00:00:43.371 --> 00:00:47.519
-Le mode harnais confie le pilotage à un orchestrateur. Et l'Assistant
+00:00:54.011 --> 00:00:58.249
+choisissez pour chacun son modèle, c'est-à-dire le cerveau qu'il va
 
-00:00:47.519 --> 00:00:50.645
-construit le pipeline à partir de votre description.
+00:00:58.249 --> 00:00:58.819
+utiliser.
 
-00:00:50.965 --> 00:00:54.985
-Vous choisissez votre modèle, et vous donnez aux agents des compétences et
+00:00:59.369 --> 00:01:04.528
+Puis vous lancez, et vous regardez le travail avancer en direct. Ici, par
 
-00:00:54.985 --> 00:00:55.637
-du contexte.
+00:01:04.528 --> 00:01:09.828
+exemple, Alice reçoit la demande. Elle la confie à un développeur. Et quand
 
-00:00:55.957 --> 00:00:59.968
-Vous maîtrisez les coûts avec des budgets, et la qualité avec l'évaluation.
+00:01:09.828 --> 00:01:15.129
+il a terminé, une autre personne de l'équipe, un agent lui aussi, relit son
 
-00:01:01.067 --> 00:01:05.050
-Un paquet exporte tout, et des sauvegardes copient la base. Des garde-fous
+00:01:15.129 --> 00:01:15.694
+travail.
 
-00:01:05.050 --> 00:01:06.933
-masquent les secrets avant l'envoi.
+00:01:17.300 --> 00:01:21.662
+Voici les grandes familles de fonctions. Le Studio sert à décrire l'équipe.
 
-00:01:07.253 --> 00:01:11.446
-Vous pouvez prouver ce que les agents ont fait, et tenir un registre pour
+00:01:21.662 --> 00:01:25.966
+Les relations disent comment elle travaille : l'un délègue à l'autre, l'un
 
-00:01:11.446 --> 00:01:13.227
-le règlement européen sur l'IA.
+00:01:25.966 --> 00:01:30.270
+relit l'autre, ou bien on recommence jusqu'à ce que le résultat convienne.
 
-00:01:13.547 --> 00:01:17.459
-Sur une table, la plateforme fabrique un jeu d'essai fictif et une
+00:01:30.820 --> 00:01:35.097
+Vous ne voulez pas tout diriger vous-même ? Le mode harnais confie le
 
-00:01:17.459 --> 00:01:21.312
-prédiction expliquée. En équipe, il y a des comptes et des rôles.
+00:01:35.097 --> 00:01:39.560
+pilotage à un agent orchestrateur, un peu comme un chef de projet. Et si
 
-00:01:21.632 --> 00:01:25.882
-Enfin, vous livrez un chat ou un pipeline dans un dossier autonome, avec
+00:01:39.560 --> 00:01:44.209
+vous préférez parler plutôt que dessiner, l'Assistant construit le pipeline
 
-00:01:25.882 --> 00:01:27.712
-son interface de programmation.
+00:01:44.209 --> 00:01:48.734
+à partir de votre description. Un pipeline, c'est simplement votre équipe
 
-00:01:28.800 --> 00:01:32.485
-Vous débutez ? Lisez l'installation et les concepts, puis suivez les
+00:01:48.734 --> 00:01:50.346
+et l'ordre de son travail.
 
-00:01:32.485 --> 00:01:34.219
-dix-huit tutoriels dans l'ordre.
+00:01:50.896 --> 00:01:55.454
+Ensuite, vous choisissez les modèles, et vous donnez aux agents ce qu'il
 
-00:01:34.539 --> 00:01:38.414
-On part d'un seul agent, on construit une équipe, puis on apprend à
+00:01:55.454 --> 00:01:59.885
+leur faut pour bien faire : des compétences, c'est-à-dire des méthodes
 
-00:01:38.414 --> 00:01:40.555
-l'exploiter et à prouver son travail.
+00:01:59.885 --> 00:02:03.177
+écrites, et du contexte, c'est-à-dire vos documents.
 
-00:01:40.875 --> 00:01:44.950
-Vous connaissez déjà la plateforme ? Voyez les nouveautés. Une option à
+00:02:03.727 --> 00:02:08.810
+Enfin, vous gardez la main sur deux choses : ce que cela coûte, grâce aux
 
-00:01:44.950 --> 00:01:48.107
-retrouver ? L'aide-mémoire. Un problème ? Le dépannage.
+00:02:08.810 --> 00:02:13.963
+budgets, et ce que cela vaut, grâce à l'évaluation, qui note les réponses.
 
-00:01:49.200 --> 00:01:53.857
-Le guide est un site fabriqué avec l'outil mdBook. Installé une fois, il se
+00:02:15.567 --> 00:02:19.975
+Votre travail est aussi mis à l'abri. Un paquet permet de tout emporter
 
-00:01:53.857 --> 00:01:56.837
-sert sur votre machine et se recharge tout seul.
+00:02:19.975 --> 00:02:24.570
+ailleurs, et des sauvegardes copient la base. De leur côté, les garde-fous
 
-00:01:57.157 --> 00:02:01.534
-On peut aussi construire des pages fixes, à ouvrir sans serveur. Et chaque
+00:02:24.570 --> 00:02:29.041
+masquent vos secrets, un mot de passe par exemple, avant que quoi que ce
 
-00:02:01.534 --> 00:02:04.432
-modification poussée sur GitHub republie le site.
+00:02:29.041 --> 00:02:30.842
+soit ne parte vers un modèle.
 
-00:02:05.533 --> 00:02:09.743
-Passons aux nouveautés depuis la version zéro point un point huit, en bref.
+00:02:31.392 --> 00:02:35.687
+Vous pouvez également prouver ce que les agents ont fait, après coup. Et
 
-00:02:09.743 --> 00:02:12.381
-La liste complète est dans la fenêtre À propos.
+00:02:35.687 --> 00:02:39.864
+tenir le registre que demande le règlement européen sur l'intelligence
 
-00:02:12.701 --> 00:02:16.858
-Une règle vaut partout : ce qui contrôle, compte ou calcule est fait par le
+00:02:39.864 --> 00:02:42.907
+artificielle. Nous y consacrerons tout un chapitre.
 
-00:02:16.858 --> 00:02:18.909
-programme, jamais par un modèle d'IA.
+00:02:43.457 --> 00:02:47.346
+Si vous avez une table de données, la plateforme sait en faire deux
 
-00:02:19.229 --> 00:02:23.195
-Première nouveauté, le menu Métier : des règles publiées, que les agents
+00:02:47.346 --> 00:02:51.583
+choses : une copie fictive, pour travailler sans exposer personne, et une
 
-00:02:23.195 --> 00:02:25.949
-lisent et que les pipelines exécutent sans modèle.
+00:02:51.583 --> 00:02:55.588
+prédiction, avec ses raisons. Et si vous êtes plusieurs, chacun a son
 
-00:02:27.033 --> 00:02:31.178
-Quand une étape écrit ailleurs, vous pouvez la contrôler. Tout est éteint
+00:02:55.588 --> 00:02:56.691
+compte et son rôle.
 
-00:02:31.178 --> 00:02:34.585
-au départ, pour les étapes HTTP ou Outil marquées « écrit ».
+00:02:57.241 --> 00:03:01.874
+Pour finir, vous pouvez livrer ce que vous avez construit : un chat ou un
 
-00:02:34.905 --> 00:02:39.288
-L'écriture unique évite d'écrire deux fois. L'essai à blanc montre ce qui
+00:03:01.874 --> 00:03:06.508
+pipeline, dans un dossier autonome. Il est accompagné de son interface de
 
-00:02:39.288 --> 00:02:41.689
-partirait, et un accord peut être exigé.
+00:03:06.508 --> 00:03:10.887
+programmation, la porte par laquelle vos autres logiciels peuvent lui
 
-00:02:42.009 --> 00:02:46.157
-Les jetons ne sont jamais réaffichés. Les faits prouvés citent leur source.
+00:03:10.887 --> 00:03:11.331
+parler.
 
-00:02:46.157 --> 00:02:49.476
-L'application exportée peut garder les validations humaines.
+00:03:12.933 --> 00:03:17.628
+Par où commencer ? Cela dépend de vous. Si vous débutez, lisez
 
-00:02:50.567 --> 00:02:54.659
-Côté saisie, un micro écrit vos paroles sans rien envoyer, et un mot de
+00:03:17.628 --> 00:03:23.231
+l'installation, puis les concepts. Ensuite, suivez les dix-huit tutoriels,
 
-00:02:54.659 --> 00:02:57.713
-passe tapé est masqué avant d'être affiché ou envoyé.
+00:03:23.231 --> 00:03:27.168
+dans l'ordre. Prenez le temps de les faire vraiment.
 
-00:02:58.033 --> 00:03:02.408
-Avec Ollama, l'Assistant envoie une demande plus courte, mieux adaptée à un
+00:03:27.718 --> 00:03:32.941
+Le chemin est progressif. On commence avec un seul agent. Puis on construit
 
-00:03:02.408 --> 00:03:03.516
-petit modèle local.
+00:03:32.941 --> 00:03:38.164
+une équipe. Et à la fin, on apprend à la faire tourner tous les jours, et à
 
-00:03:03.836 --> 00:03:08.545
-Pour l'entreprise : chiffrement HTTPS et base chiffrée, connexion SAML ou
+00:03:38.164 --> 00:03:39.557
+prouver son travail.
 
-00:03:08.545 --> 00:03:11.964
-LDAP, paquets signés dès qu'un certificat est fourni.
+00:03:40.107 --> 00:03:44.712
+Et si vous connaissez déjà la plateforme, allez droit au but. Les
 
-00:03:12.284 --> 00:03:16.823
-S'y ajoutent une description OpenAPI et un outil en ligne de commande, un
+00:03:44.712 --> 00:03:49.884
+nouveautés, pour voir ce qui a changé. L'aide-mémoire, pour retrouver une
 
-00:03:16.823 --> 00:03:20.305
-serveur par organisation, Kubernetes et des sauvegardes.
+00:03:49.884 --> 00:03:53.639
+option. Et le dépannage, quand quelque chose résiste.
 
-00:03:21.400 --> 00:03:25.624
-Les agents envoient des e-mails aux destinataires choisis, et lisent des
+00:03:55.233 --> 00:03:59.841
+Un mot sur le guide lui-même. C'est un petit site, fabriqué avec un outil
 
-00:03:25.624 --> 00:03:28.205
-fichiers sur S3, SharePoint ou Google Drive.
+00:03:59.841 --> 00:04:04.576
+qui s'appelle mdBook. Une fois cet outil installé, vous pouvez l'ouvrir sur
 
-00:03:28.525 --> 00:03:32.970
-La planification accepte plusieurs heures par jour, et un catalogue partage
+00:04:04.576 --> 00:04:08.805
+votre machine, et il se met à jour tout seul quand une page change.
 
-00:03:32.970 --> 00:03:35.459
-des pipelines vérifiés avant installation.
+00:04:09.355 --> 00:04:13.268
+Vous pouvez aussi en faire des pages fixes, qui s'ouvrent sans aucun
 
-00:03:35.779 --> 00:03:39.923
-On parle au micro, on fait lire des images, et on améliore les consignes.
+00:04:13.268 --> 00:04:17.354
+serveur. Et chaque modification envoyée sur GitHub publie de nouveau le
 
-00:03:39.923 --> 00:03:42.819
-Cache, envois différés et budgets font payer moins.
+00:04:17.354 --> 00:04:20.289
+site. Vous lisez donc toujours la dernière version.
 
-00:03:43.933 --> 00:03:47.549
-Les chiffres prouvés cherchent chaque chiffre d'une réponse dans ses
+00:04:21.900 --> 00:04:26.687
+Passons aux nouveautés depuis la version zéro point un point huit. Je vous
 
-00:03:47.549 --> 00:03:50.952
-sources. Un contrat de livraison vérifie ce qu'un agent a rendu.
+00:04:26.687 --> 00:04:31.474
+donne l'essentiel. La liste complète se trouve dans la fenêtre À propos de
 
-00:03:51.272 --> 00:03:55.219
-Un dossier de preuve scellé note chaque exécution, sans garder de contenu.
+00:04:31.474 --> 00:04:32.380
+l'application.
 
-00:03:55.539 --> 00:03:59.876
-L'autonomie se gagne, sur décision d'un administrateur. Et un registre
+00:04:32.930 --> 00:04:37.955
+Gardez une idée en tête, parce qu'elle explique presque tout le reste : ce
 
-00:03:59.876 --> 00:04:03.347
-classe chaque usage, avec un niveau de risque indicatif.
+00:04:37.955 --> 00:04:42.844
+qui contrôle, ce qui compte et ce qui calcule est fait par le programme.
 
-00:04:04.433 --> 00:04:08.337
-Un jeu d'essai fictif garde les colonnes et les proportions d'une vraie
+00:04:42.844 --> 00:04:46.171
+Jamais par un modèle d'intelligence artificielle.
 
-00:04:08.337 --> 00:04:10.151
-table, sans aucune de ses lignes.
+00:04:46.721 --> 00:04:51.516
+Et c'est justement le cas de la première nouveauté, le menu Métier. Vous y
 
-00:04:10.471 --> 00:04:14.341
-La prédiction répond oui, non ou à examiner, avec ses raisons. Elle est
+00:04:51.516 --> 00:04:56.182
+écrivez vos règles, et vous les publiez. Ensuite, les agents peuvent les
 
-00:04:14.341 --> 00:04:16.359
-mesurée sur des lignes mises de côté.
+00:04:56.182 --> 00:05:00.848
+lire, et les pipelines les exécutent, sans aucun modèle. La même demande
 
-00:04:16.679 --> 00:04:20.817
-Pour la qualité, chacun peut noter une exécution utile ou non. Une alerte,
+00:05:00.848 --> 00:05:02.922
+donne toujours la même décision.
 
-00:04:20.817 --> 00:04:24.060
-coupée au départ, signale les pipelines qui échouent trop.
+00:05:04.533 --> 00:05:09.702
+Deuxième nouveauté : mieux contrôler ce que les agents écrivent ailleurs,
 
-00:04:25.167 --> 00:04:29.216
-Vos agents peuvent appeler un agent d'une autre plateforme, seulement s'il
+00:05:09.702 --> 00:05:14.799
+dans une autre application par exemple. Cela concerne les étapes HTTP ou
 
-00:04:29.216 --> 00:04:31.076
-est inscrit par un administrateur.
+00:05:14.799 --> 00:05:19.826
+Outil que vous avez marquées « écrit ». Et au départ, tout est éteint :
 
-00:04:31.396 --> 00:04:35.596
-Sous Windows, un agent peut piloter les applications permises, mais c'est
+00:05:19.826 --> 00:05:21.666
+c'est vous qui choisissez.
 
-00:04:35.596 --> 00:04:36.516
-coupé au départ.
+00:05:22.216 --> 00:05:27.067
+L'écriture unique évite de créer deux fois la même chose, même si l'on
 
-00:04:36.836 --> 00:04:41.024
-Le catalogue gagne six connecteurs, dont Slack et Stripe, et cinq modèles
+00:05:27.067 --> 00:05:32.195
+recommence. L'essai à blanc montre ce qui partirait, sans rien envoyer. Et
 
-00:04:41.024 --> 00:04:42.745
-de pipelines, comme la veille.
+00:05:32.195 --> 00:05:36.768
+pour les cas délicats, vous pouvez exiger l'accord d'une personne.
 
-00:04:43.833 --> 00:04:47.348
-Les protections se règlent dans les garde-fous généraux, par un
+00:05:37.318 --> 00:05:42.183
+Autour de cela, quelques protections. Les jetons d'accès ne sont plus
 
-00:04:47.348 --> 00:04:51.364
-administrateur. Tout est éteint au départ, sauf le masquage des secrets.
+00:05:42.183 --> 00:05:47.470
+jamais réaffichés. Les faits prouvés citent leur source. Et une application
 
-00:04:51.684 --> 00:04:55.741
-Vous cochez les genres de données, ajoutez vos termes d'entreprise, et
+00:05:47.470 --> 00:05:52.053
+exportée peut garder, elle aussi, l'étape où une personne valide.
 
-00:04:55.741 --> 00:04:57.828
-pouvez installer un détecteur local.
+00:05:53.667 --> 00:05:58.091
+Du côté de la saisie, vous pouvez parler au lieu d'écrire. Le micro
 
-00:04:58.148 --> 00:05:02.431
-Un document confidentiel est masqué avant l'envoi, et un dossier peut être
+00:05:58.091 --> 00:06:02.647
+transforme vos paroles en texte, et il n'envoie rien tout seul : vous
 
-00:05:02.431 --> 00:05:03.588
-interdit aux agents.
+00:06:02.647 --> 00:06:07.599
+relisez, puis vous validez. Et si vous tapez un mot de passe, il est masqué
 
-00:05:03.908 --> 00:05:08.445
-Enfin, un banc de mesure revérifie la détection. Un serveur MCP qui change
+00:06:07.599 --> 00:06:09.977
+avant même d'être affiché ou envoyé.
 
-00:05:08.445 --> 00:05:10.713
-ses outils est bloqué jusqu'à accord.
+00:06:10.527 --> 00:06:14.499
+Si vous utilisez Ollama, qui fait tourner les modèles sur votre machine,
 
-00:05:11.800 --> 00:05:16.061
-En équipe, on commente un pipeline, et la double authentification ajoute un
+00:06:14.499 --> 00:06:18.362
+l'Assistant envoie maintenant une demande plus courte. Un petit modèle
 
-00:05:16.061 --> 00:05:17.197
-code à six chiffres.
+00:06:18.362 --> 00:06:20.238
+local s'y retrouve beaucoup mieux.
 
-00:05:17.517 --> 00:05:21.856
-L'interface existe en français, en anglais et en arabe. Les applications
+00:06:20.788 --> 00:06:26.137
+Pour les entreprises, la liste s'allonge. Les échanges passent en HTTPS et
 
-00:05:21.856 --> 00:05:25.773
-exportées affichent mieux les réponses, comme dans la plateforme.
+00:06:26.137 --> 00:06:31.559
+la base peut être chiffrée. On se connecte avec l'annuaire de la maison, en
 
-00:05:26.093 --> 00:05:29.999
-Enfin, une relecture complète a corrigé quatre-vingt-dix-huit défauts. Les
+00:06:31.559 --> 00:06:36.547
+SAML ou en LDAP. Et les paquets d'installation sont signés, dès qu'un
 
-00:05:29.999 --> 00:05:33.219
-limites connues restent écrites dans les chapitres concernés.
+00:06:36.547 --> 00:06:38.137
+certificat est fourni.
+
+00:06:38.687 --> 00:06:44.193
+Pour les équipes techniques, il y a aussi une description OpenAPI, un outil
+
+00:06:44.193 --> 00:06:49.259
+en ligne de commande, un serveur par organisation, l'installation sur
+
+00:06:49.259 --> 00:06:51.534
+Kubernetes, et des sauvegardes.
+
+00:06:53.133 --> 00:06:57.527
+Les agents sortent aussi un peu plus de chez eux. Ils envoient des e-mails,
+
+00:06:57.527 --> 00:07:01.510
+seulement aux destinataires que vous avez choisis. Et ils lisent des
+
+00:07:01.510 --> 00:07:04.497
+fichiers rangés sur S3, SharePoint ou Google Drive.
+
+00:07:05.047 --> 00:07:09.455
+Vous pouvez programmer un pipeline à plusieurs heures dans la même journée.
+
+00:07:09.455 --> 00:07:13.510
+Et un catalogue permet de partager des pipelines entre vous, avec une
+
+00:07:13.510 --> 00:07:15.802
+vérification avant chaque installation.
+
+00:07:16.352 --> 00:07:21.261
+Vous pouvez parler au micro, faire lire une image, ou demander de l'aide
+
+00:07:21.261 --> 00:07:25.693
+pour améliorer une consigne. Et pour payer moins, trois leviers :
+
+00:07:25.693 --> 00:07:30.602
+réutiliser ce qui a déjà été envoyé, c'est le cache, différer les envois
+
+00:07:30.602 --> 00:07:33.534
+qui peuvent attendre, et fixer des budgets.
+
+00:07:35.133 --> 00:07:39.777
+Venons-en à la confiance. Quand un agent annonce un chiffre, la plateforme
+
+00:07:39.777 --> 00:07:44.484
+le cherche dans ses sources : ce sont les chiffres prouvés. Et quand il dit
+
+00:07:44.484 --> 00:07:49.128
+avoir rendu un travail, le contrat de livraison va vérifier que ce travail
+
+00:07:49.128 --> 00:07:49.567
+existe.
+
+00:07:50.117 --> 00:07:54.553
+Chaque exécution laisse un dossier de preuve, scellé. Il dit ce qui s'est
+
+00:07:54.553 --> 00:07:57.773
+passé, mais il ne garde pas le contenu de vos textes.
+
+00:07:58.323 --> 00:08:03.026
+Enfin, deux outils pour ceux qui dirigent. L'autonomie se gagne : un agent
+
+00:08:03.026 --> 00:08:07.538
+toujours approuvé peut un jour se passer de votre accord, mais c'est un
+
+00:08:07.538 --> 00:08:12.114
+administrateur qui le décide. Et un registre range chaque usage selon un
+
+00:08:12.114 --> 00:08:14.402
+niveau de risque, à titre indicatif.
+
+00:08:16.000 --> 00:08:20.775
+Trois nouveautés concernent les réponses elles-mêmes. D'abord, les
+
+00:08:20.775 --> 00:08:25.983
+références. Un lien, un nom de fichier, un numéro de dossier : un modèle
+
+00:08:25.983 --> 00:08:31.192
+peut les inventer, et rien ne le montre. La plateforme les cherche donc,
+
+00:08:31.192 --> 00:08:33.290
+elle aussi, dans les sources.
+
+00:08:33.840 --> 00:08:38.462
+Ensuite, vous pouvez exiger qu'une base de documents ne réponde qu'avec une
+
+00:08:38.462 --> 00:08:42.777
+source. Si la question n'a aucun rapport avec vos documents, le modèle
+
+00:08:42.777 --> 00:08:47.214
+n'est même pas appelé. Le chat répond simplement : ce n'est pas dans les
+
+00:08:47.214 --> 00:08:48.447
+documents consultés.
+
+00:08:48.997 --> 00:08:54.023
+Et enfin, le rappel des réponses. Une réponse juste en mars peut devenir
+
+00:08:54.023 --> 00:08:59.259
+fausse en juin, parce que le document a changé. Ce jour-là, la personne qui
+
+00:08:59.259 --> 00:09:01.144
+l'avait reçue est prévenue.
+
+00:09:02.733 --> 00:09:06.348
+Avec les tables, imaginez que vous vouliez montrer vos données à un
+
+00:09:06.348 --> 00:09:10.233
+prestataire. Le jeu d'essai fictif garde les mêmes colonnes et les mêmes
+
+00:09:10.233 --> 00:09:13.092
+proportions, mais pas une seule de vos vraies lignes.
+
+00:09:13.642 --> 00:09:18.560
+La prédiction, elle, répond oui, non, ou à examiner. Elle donne ses
+
+00:09:18.560 --> 00:09:23.991
+raisons. Et pour savoir ce qu'elle vaut, on la mesure sur des lignes mises
+
+00:09:23.991 --> 00:09:26.413
+de côté, qu'elle n'a jamais vues.
+
+00:09:26.963 --> 00:09:31.628
+Et pour suivre la qualité dans la durée, chacun peut dire si une exécution
+
+00:09:31.628 --> 00:09:36.229
+lui a été utile, ou non. Une alerte peut aussi signaler les pipelines qui
+
+00:09:36.229 --> 00:09:39.318
+échouent trop souvent. Elle est coupée au départ.
+
+00:09:40.933 --> 00:09:45.490
+La plateforme s'ouvre vers l'extérieur, avec prudence. Vos agents peuvent
+
+00:09:45.490 --> 00:09:50.171
+faire appel à un agent qui vit sur une autre plateforme. Mais uniquement si
+
+00:09:50.171 --> 00:09:52.043
+un administrateur l'a inscrit.
+
+00:09:52.593 --> 00:09:56.755
+Sous Windows, un agent peut même utiliser des applications à l'écran,
+
+00:09:56.755 --> 00:10:01.158
+celles que vous autorisez, et seulement celles-là. C'est coupé au départ.
+
+00:10:01.708 --> 00:10:06.178
+Et le catalogue s'enrichit : six connecteurs de plus, dont Slack et Stripe,
+
+00:10:06.178 --> 00:10:10.290
+et cinq modèles de pipelines prêts à l'emploi, comme la veille sur un
+
+00:10:10.290 --> 00:10:10.647
+sujet.
+
+00:10:11.197 --> 00:10:15.948
+Dernière ouverture, le déploiement. Un agent demande la mise en service
+
+00:10:15.948 --> 00:10:20.834
+d'une application, et c'est la plateforme qui l'installe, qui vérifie, et
+
+00:10:20.834 --> 00:10:25.652
+qui remet la version précédente en cas d'échec. La clé ne lui est jamais
+
+00:10:25.652 --> 00:10:28.596
+montrée. Le dernier chapitre y est consacré.
+
+00:10:30.200 --> 00:10:34.892
+Côté protection des données, tout se règle au même endroit : les garde-fous
+
+00:10:34.892 --> 00:10:39.271
+généraux, réservés à l'administrateur. Au départ, seul le masquage des
+
+00:10:39.271 --> 00:10:42.900
+secrets est allumé. Le reste, c'est à vous de le demander.
+
+00:10:43.450 --> 00:10:47.322
+Vous cochez les genres de données à protéger, des noms ou des adresses, par
+
+00:10:47.322 --> 00:10:51.091
+exemple. Vous ajoutez les mots propres à votre entreprise. Et vous pouvez
+
+00:10:51.091 --> 00:10:53.931
+installer un détecteur qui travaille sur votre machine.
+
+00:10:54.481 --> 00:10:58.581
+Vos documents aussi peuvent être étiquetés. S'il est confidentiel, un
+
+00:10:58.581 --> 00:11:02.977
+document est masqué avant l'envoi. Et un dossier entier peut être interdit
+
+00:11:02.977 --> 00:11:03.631
+aux agents.
+
+00:11:04.181 --> 00:11:09.015
+Enfin, comment savoir si cela fonctionne ? Un banc de mesure permet de
+
+00:11:09.015 --> 00:11:13.988
+contrôler la détection, autant de fois que vous voulez. Et si un serveur
+
+00:11:13.988 --> 00:11:18.892
+d'outils, qu'on appelle un serveur MCP, change ce qu'il propose, il est
+
+00:11:18.892 --> 00:11:20.826
+bloqué jusqu'à votre accord.
+
+00:11:22.433 --> 00:11:26.282
+Pour le travail à plusieurs, on peut maintenant laisser des commentaires
+
+00:11:26.282 --> 00:11:29.863
+sur un pipeline. Et la double authentification ajoute un code à six
+
+00:11:29.863 --> 00:11:31.733
+chiffres au moment de se connecter.
+
+00:11:32.283 --> 00:11:37.016
+L'interface existe en français, en anglais et en arabe. Et les applications
+
+00:11:37.016 --> 00:11:41.117
+que vous exportez présentent les réponses aussi clairement que la
+
+00:11:41.117 --> 00:11:42.442
+plateforme elle-même.
+
+00:11:42.992 --> 00:11:47.062
+Un dernier point, par honnêteté. Une relecture complète a corrigé
+
+00:11:47.062 --> 00:11:51.758
+quatre-vingt-dix-huit défauts. Il reste des limites, et nous ne les cachons
+
+00:11:51.758 --> 00:11:55.953
+pas : elles sont écrites dans chaque chapitre concerné. Au chapitre
+
+00:11:55.953 --> 00:11:58.395
+suivant, nous préparons l'installation.
 

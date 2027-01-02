@@ -1,473 +1,740 @@
 WEBVTT
 
-00:00:01.100 --> 00:00:04.492
-Chapitre dix : les instances, les sous-agents et l'Assistant.
+00:00:01.100 --> 00:00:05.708
+Chapitre dix : les instances, les sous-agents et l'Assistant.
 
-00:00:04.812 --> 00:00:08.927
-Réutiliser un pipeline, découper une longue tâche, et construire en le
+00:00:06.258 --> 00:00:10.695
+Réutiliser un même pipeline, partager une longue tâche entre des copies
 
-00:00:08.927 --> 00:00:10.337
-demandant avec des mots.
+00:00:10.695 --> 00:00:14.882
+d'un agent, et construire une équipe en la décrivant avec vos mots.
 
-00:00:11.433 --> 00:00:15.636
-Une instance, c'est le même pipeline, avec ses propres réglages, dossier et
+00:00:16.467 --> 00:00:21.685
+Votre pipeline, cette équipe d'agents reliés, marche bien. Et un deuxième
 
-00:00:15.636 --> 00:00:16.084
-mémoire.
+00:00:21.685 --> 00:00:27.046
+projet en a besoin. Allez-vous le recopier ? Non, vous créez une instance :
 
-00:00:16.404 --> 00:00:20.454
-Exemple : le pipeline qui mène d'un ticket Jira à une demande de fusion
+00:00:27.046 --> 00:00:31.978
+le même pipeline, avec ses propres réglages, son propre dossier et sa
 
-00:00:20.454 --> 00:00:21.652
-sert à trois projets.
+00:00:31.978 --> 00:00:33.050
+propre mémoire.
 
-00:00:21.972 --> 00:00:26.156
-Boutique, intranet et mobile ont chacun leur instance. Corrigez un agent
+00:00:33.601 --> 00:00:38.436
+Par exemple, un pipeline part d'un ticket, une demande enregistrée dans
 
-00:00:26.156 --> 00:00:28.073
-une fois, les trois en profitent.
+00:00:38.436 --> 00:00:43.476
+Jira, et va jusqu'à proposer une modification du code. Vous le voulez pour
 
-00:00:29.167 --> 00:00:32.836
-Les agents, les liens et la définition des paramètres sont communs.
+00:00:43.476 --> 00:00:44.429
+trois projets.
 
-00:00:33.156 --> 00:00:36.121
-Ce qui change d'un projet à l'autre est propre à l'instance.
+00:00:44.979 --> 00:00:50.000
+Une boutique, un intranet et une application mobile : chacun reçoit son
 
-00:00:36.441 --> 00:00:40.111
-Chacune lit aussi la mémoire commune, où l'on peut partager une note.
+00:00:50.000 --> 00:00:55.304
+instance. Et le jour où vous améliorez un agent, vous le corrigez une seule
 
-00:00:41.200 --> 00:00:45.280
-Dans le Studio, ouvrez Actions, Instances, puis Gérer. Donnez à chaque
+00:00:55.304 --> 00:00:55.657
+fois.
 
-00:00:45.280 --> 00:00:47.728
-instance un nom et un espace, son dossier.
+00:00:57.267 --> 00:01:02.019
+Qu'est-ce qui est partagé ? Les agents et leurs consignes, les liens entre
 
-00:00:48.048 --> 00:00:51.269
-Il y en a deux cents au plus, avec des noms uniques et courts.
+00:01:02.019 --> 00:01:06.129
+eux, et la définition des paramètres, autrement dit la liste des
 
-00:00:51.589 --> 00:00:55.923
-Changer l'espace ne déplace aucun fichier. Retirer une instance efface sa
+00:01:06.129 --> 00:01:10.817
+informations à fournir au lancement. Changez-les, et toutes les instances
 
-00:00:55.923 --> 00:00:57.883
-mémoire, ses accès et ses essais.
+00:01:10.817 --> 00:01:11.331
+suivent.
 
-00:00:58.203 --> 00:01:01.531
-Son dossier reste. Le retrait est refusé tant qu'elle tourne.
+00:01:11.881 --> 00:01:17.098
+Ce qui varie appartient à l'instance : son dossier de travail, sa mémoire,
 
-00:01:01.851 --> 00:01:04.965
-On ne duplique pas une instance seule, mais tout le pipeline.
+00:01:17.098 --> 00:01:22.033
+les valeurs que vous donnez au lancement, ou encore le modèle utilisé.
 
-00:01:06.067 --> 00:01:10.304
-Une barre apparaît alors sous le nom du pipeline, avec un compteur et un
+00:01:22.583 --> 00:01:27.411
+Chaque instance lit aussi la mémoire commune du pipeline. Une note utile à
 
-00:01:10.304 --> 00:01:11.187
-onglet Général.
+00:01:27.411 --> 00:01:29.500
+tous peut y être rendue commune.
 
-00:01:11.507 --> 00:01:15.792
-Chaque instance a son onglet. À partir de sept, une liste avec recherche
+00:01:31.100 --> 00:01:35.861
+Comment en créer une ? Dans le Studio, ouvrez le panneau Actions, puis
 
-00:01:15.792 --> 00:01:16.328
-s'ajoute.
+00:01:35.861 --> 00:01:40.487
+Instances, puis Gérer. Ajoutez une instance, donnez-lui un nom et un
 
-00:01:16.648 --> 00:01:20.693
-L'éclair désigne celle qui reçoit les lancements automatiques, et un rappel
+00:01:40.487 --> 00:01:44.364
+espace, c'est-à-dire un nom de dossier, puis enregistrez.
 
-00:01:20.693 --> 00:01:22.365
-signale qu'une autre travaille.
+00:01:44.914 --> 00:01:49.132
+Vous pouvez en créer jusqu'à deux cents par pipeline. Le nom et l'espace
 
-00:01:22.685 --> 00:01:25.779
-Surtout : les boutons du Studio agissent sur l'onglet affiché.
+00:01:49.132 --> 00:01:53.408
+font soixante caractères au plus, et deux instances d'un même pipeline ne
 
-00:01:26.867 --> 00:01:30.794
-Les garde-fous d'une instance remplacent ceux du pipeline, en plus strict
+00:01:53.408 --> 00:01:54.990
+peuvent pas porter le même.
 
-00:01:30.794 --> 00:01:31.816
-ou en moins strict.
+00:01:55.540 --> 00:02:00.298
+Deux gestes demandent attention. Changer l'espace ne déplace aucun
 
-00:01:32.136 --> 00:01:36.457
-Les généraux et la politique de l'espace s'appliquent toujours. En équipe,
+00:02:00.298 --> 00:02:05.632
+fichier : l'ancien dossier reste où il est. Et retirer une instance efface
 
-00:01:36.457 --> 00:01:38.792
-un administrateur peut réserver l'accès.
+00:02:05.632 --> 00:02:10.318
+sa mémoire, ses droits d'accès, son jeu d'essais et l'état de son
 
-00:01:39.112 --> 00:01:42.268
-Ses réglages valent aussi pour les sous-agents et les lancements
+00:02:10.318 --> 00:02:11.183
+déclencheur.
 
-00:01:42.268 --> 00:01:42.909
-automatiques.
+00:02:11.733 --> 00:02:16.331
+En revanche, son dossier et ses exécutions passées sont conservés. Et tant
 
-00:01:43.229 --> 00:01:47.249
-On la lance à la main, par déclencheur, par le serveur ou dans une
+00:02:16.331 --> 00:02:20.370
+qu'une de ses exécutions tourne ou attend, le retrait est refusé.
 
-00:01:47.249 --> 00:01:49.928
-application exportée. Sinon, Général tourne.
+00:02:20.920 --> 00:02:25.810
+Enfin, on ne duplique pas une seule instance. Dupliquer le pipeline copie
 
-00:01:51.033 --> 00:01:55.304
-Deux instances peuvent tourner ensemble, chacune occupant une place parmi
+00:02:25.810 --> 00:02:29.696
+ses instances, dans des dossiers marqués comme des copies.
 
-00:01:55.304 --> 00:01:56.943
-les exécutions en parallèle.
+00:02:31.300 --> 00:02:36.350
+Dès que votre pipeline a des instances, une barre apparaît sous son nom, en
 
-00:01:57.263 --> 00:02:01.316
-Attention : deux exécutions de la même instance partagent le même dossier.
+00:02:36.350 --> 00:02:41.332
+haut du Studio. Elle affiche un compteur, par exemple trois instances dont
 
-00:02:01.636 --> 00:02:05.612
-Le nettoyage automatique ne touche jamais à leurs fichiers. Surveillez
+00:02:41.332 --> 00:02:45.911
+deux en cours, et un onglet Général, qui représente le pipeline sans
 
-00:02:05.612 --> 00:02:06.521
-l'espace disque.
+00:02:45.911 --> 00:02:46.517
+instance.
 
-00:02:06.841 --> 00:02:11.137
-Créez une instance par cible durable, pas par demande, avec un nom d'espace
+00:02:47.067 --> 00:02:52.336
+Viennent ensuite les onglets, un par instance. À partir de sept instances,
 
-00:02:11.137 --> 00:02:12.111
-court et parlant.
+00:02:52.336 --> 00:02:56.181
+un bouton ouvre la liste complète, avec une recherche.
 
-00:02:13.200 --> 00:02:17.006
-Un sous-agent est une copie temporaire d'un agent, qui traite une partie
+00:02:56.731 --> 00:03:01.031
+Un petit éclair désigne l'instance qui reçoit les lancements automatiques.
 
-00:02:17.006 --> 00:02:17.957
-d'un long travail.
+00:03:01.031 --> 00:03:05.274
+Et si vous regardez une instance au repos pendant qu'une autre travaille,
 
-00:02:18.277 --> 00:02:22.441
-Exemple : Alice doit analyser quatre modules : paiement, catalogue, comptes
+00:03:05.274 --> 00:03:07.831
+un rappel vous le signale et vous y conduit.
 
-00:02:22.441 --> 00:02:23.163
-et livraison.
+00:03:08.381 --> 00:03:12.866
+Retenez surtout ceci : les boutons du Studio agissent sur l'onglet affiché.
 
-00:02:23.483 --> 00:02:27.392
-Quatre copies travaillent en même temps, chacune avec un contexte court,
+00:03:12.866 --> 00:03:16.394
+Depuis l'onglet d'une instance, c'est elle que vous lancez.
 
-00:02:27.392 --> 00:02:28.859
-puis rendent leur résultat.
+00:03:18.000 --> 00:03:22.497
+Pour régler une instance, affichez son onglet. Donnez-lui si besoin ses
 
-00:02:29.179 --> 00:02:32.613
-Inutile pour une tâche courte, ou des étapes qui se suivent.
+00:03:22.497 --> 00:03:26.678
+propres garde-fous. Ils remplacent alors ceux du pipeline pour ses
 
-00:02:33.700 --> 00:02:37.433
-Le sous-agent est une copie du même agent, que l'agent décide de créer.
+00:03:26.678 --> 00:03:31.239
+exécutions : elle peut donc être plus stricte, mais aussi moins stricte.
 
-00:02:37.753 --> 00:02:41.767
-Ailleurs, on appelle un autre agent, un orchestrateur, ou tout un autre
+00:03:31.789 --> 00:03:35.724
+Les garde-fous généraux et la politique de l'espace, eux, s'appliquent
 
-00:02:41.767 --> 00:02:42.276
-pipeline.
+00:03:35.724 --> 00:03:39.828
+toujours. Et dans un espace d'équipe, un administrateur peut réserver une
 
-00:02:42.596 --> 00:02:46.686
-Et le lien nommé Délégation est une simple suite : le second reçoit la
+00:03:39.828 --> 00:03:42.807
+instance à certains groupes ou à certaines personnes.
 
-00:02:46.686 --> 00:02:47.737
-sortie du premier.
+00:03:43.357 --> 00:03:47.162
+Ces réglages valent aussi pour les sous-agents, pour l'orchestrateur et
 
-00:02:48.833 --> 00:02:51.991
-Cela se règle agent par agent, et c'est éteint au départ.
+00:03:47.162 --> 00:03:49.896
+pour les lancements automatiques de cette instance.
 
-00:02:52.311 --> 00:02:56.183
-Dans la fiche de l'agent, sous Comportement, choisissez de un à huit
+00:03:50.446 --> 00:03:55.588
+On la lance à la main, avec un déclencheur, à travers l'API du serveur, ou
 
-00:02:56.183 --> 00:03:00.396
-sous-agents en parallèle, puis enregistrez. À zéro, il fait tout lui-même.
+00:03:55.588 --> 00:04:00.800
+depuis une application exportée, qui demande alors son identifiant. Si vous
 
-00:03:00.716 --> 00:03:02.999
-Un agent sur Ollama ne peut pas en créer.
+00:04:00.800 --> 00:04:05.317
+n'indiquez aucune instance, c'est le pipeline général qui tourne.
 
-00:03:04.100 --> 00:03:07.996
-La plateforme ne découpe jamais elle-même : elle ajoute une règle à la
+00:04:06.933 --> 00:04:11.067
+Deux instances peuvent travailler en même temps, chacune dans son dossier,
 
-00:03:07.996 --> 00:03:10.223
-consigne, et c'est le modèle qui décide.
+00:04:11.067 --> 00:04:14.530
+et chacune occupe une place parmi les exécutions en parallèle.
 
-00:03:10.543 --> 00:03:14.351
-Nommez les parties : « analyse séparément les modules paiement, catalogue,
+00:04:15.080 --> 00:04:19.725
+Une précaution, cependant. Deux exécutions de la même instance partagent le
 
-00:03:14.351 --> 00:03:15.535
-comptes et livraison ».
+00:04:19.725 --> 00:04:24.370
+même dossier, et rien ne les empêche d'écrire dans les mêmes fichiers. Pour
 
-00:03:15.855 --> 00:03:19.706
-Vérifiez qu'elles sont indépendantes, et assez nombreuses : par défaut,
+00:04:24.370 --> 00:04:29.015
+traiter plusieurs demandes à la fois, créez plusieurs instances, ou laissez
 
-00:03:19.706 --> 00:03:21.551
-l'agent découpe à partir de trois.
+00:04:29.015 --> 00:04:30.563
+les exécutions se suivre.
 
-00:03:21.871 --> 00:03:25.780
-S'il ne découpe jamais alors que la tâche s'y prête, abaissez ce seuil à
+00:04:31.113 --> 00:04:35.707
+Les fichiers d'une instance restent d'une exécution à l'autre, car le
 
-00:03:25.780 --> 00:03:26.052
-deux.
+00:04:35.707 --> 00:04:40.701
+nettoyage automatique n'y touche jamais. C'est voulu. Ils peuvent grossir :
 
-00:03:27.167 --> 00:03:31.301
-Il reprend de son parent le modèle, la consigne, les outils, les garde-fous
+00:04:40.701 --> 00:04:42.498
+surveillez l'espace disque.
 
-00:03:31.301 --> 00:03:32.073
-et la mémoire.
+00:04:43.048 --> 00:04:48.415
+Un bon repère : une instance par cible durable, comme un client ou un
 
-00:03:32.393 --> 00:03:36.351
-Il ne reçoit pas la conversation, seulement ce que le parent lui écrit.
+00:04:48.415 --> 00:04:54.014
+projet, et non une par demande. Nommez son dossier de façon parlante, en
 
-00:03:36.351 --> 00:03:38.580
-Aucun skill n'est appris de son travail.
+00:04:54.014 --> 00:04:55.103
+quelques mots.
 
-00:03:38.900 --> 00:03:42.441
-Il travaille dans le même dossier : confiez-lui des fichiers différents.
+00:04:56.700 --> 00:05:01.315
+Passons aux sous-agents. Seul, un agent traite les parties d'une longue
 
-00:03:42.761 --> 00:03:46.830
-Le parent reçoit chaque réponse ou erreur et décide de la suite. L'arrêter
+00:05:01.315 --> 00:05:05.996
+tâche l'une après l'autre. Un sous-agent est une copie temporaire de cet
 
-00:03:46.830 --> 00:03:48.095
-arrête ses sous-agents.
+00:05:05.996 --> 00:05:10.351
+agent, créée pendant l'exécution, qui se charge d'une seule partie.
 
-00:03:48.415 --> 00:03:51.060
-Au-delà du plafond, les demandes restent à faire.
+00:05:10.901 --> 00:05:15.872
+Prenons Alice, un agent qui doit analyser quatre modules d'un logiciel : le
 
-00:03:52.167 --> 00:03:56.478
-Après une panne de réseau ou de modèle, il est relancé une fois, seul, avec
+00:05:15.872 --> 00:05:19.318
+paiement, le catalogue, les comptes et la livraison.
 
-00:03:56.478 --> 00:03:58.375
-le rappel de ce qu'il avait fait.
+00:05:19.868 --> 00:05:24.179
+Quatre copies travaillent en même temps. Chacune garde en tête sa seule
 
-00:03:58.695 --> 00:04:02.977
-Un arrêt voulu n'est pas retenté : annulation, jetons épuisés ou limite de
+00:05:24.179 --> 00:05:27.943
+partie, puis rend son résultat à Alice, qui rassemble le tout.
 
-00:04:02.977 --> 00:04:03.324
-tours.
+00:05:28.493 --> 00:05:32.535
+Cela n'apporte rien à une tâche courte, ou à des étapes qui dépendent l'une
 
-00:04:03.644 --> 00:04:07.356
-S'il échoue encore, le parent peut le reprendre là où il s'est arrêté.
+00:05:32.535 --> 00:05:33.128
+de l'autre.
 
-00:04:07.676 --> 00:04:12.046
-Vous aussi, en cliquant sa pastille en erreur. Mais si son agent a fini, le
+00:05:34.733 --> 00:05:38.683
+Ne confondez pas. Un sous-agent, c'est une copie du même agent, et c'est
 
-00:04:12.046 --> 00:04:13.969
-parent ne relira pas ce résultat.
+00:05:38.683 --> 00:05:42.193
+l'agent lui-même qui décide de la créer pendant qu'il travaille.
 
-00:04:15.067 --> 00:04:19.077
-Dans Quotas et autonomie, quatre réglages valent pour toute la plateforme.
+00:05:42.743 --> 00:05:46.674
+C'est différent de déléguer à un autre agent, différent aussi de
 
-00:04:19.397 --> 00:04:23.514
-Les niveaux : au départ deux, un sous-agent peut donc en créer à son tour.
+00:05:46.674 --> 00:05:51.156
+l'orchestrateur, ce chef d'équipe qui appelle les agents en mode harnais.
 
-00:04:23.514 --> 00:04:26.629
-En même temps : quatre, même si l'agent en demande huit.
+00:05:51.156 --> 00:05:55.639
+Et différent encore d'un sous-pipeline, qui est un autre pipeline entier,
 
-00:04:26.949 --> 00:04:31.242
-Les jetons d'un appel sont partagés à parts égales ; qui épuise sa part est
+00:05:55.639 --> 00:05:56.990
+placé comme une étape.
 
-00:04:31.242 --> 00:04:31.643
-arrêté.
+00:05:57.540 --> 00:06:02.735
+Enfin, ne vous fiez pas au nom du lien appelé Délégation. C'est une simple
 
-00:04:31.963 --> 00:04:36.202
-Un pipeline ajoute des maximums par délégation, affichés en mode harnais
+00:06:02.735 --> 00:06:06.876
+suite : le second agent reçoit ce que le premier a produit.
 
-00:04:36.202 --> 00:04:39.557
-mais toujours appliqués. La plus petite limite l'emporte.
+00:06:08.467 --> 00:06:13.967
+C'est éteint au départ. Vous autorisez les sous-agents agent par agent, là
 
-00:04:40.667 --> 00:04:44.277
-Sur le canevas, des pastilles apparaissent sous l'agent et ouvrent leur
+00:06:13.967 --> 00:06:15.305
+où cela a du sens.
 
-00:04:44.277 --> 00:04:45.701
-console, sans pause séparée.
+00:06:15.855 --> 00:06:21.091
+Ouvrez la fiche de l'agent dans le Studio. Sous Comportement, réglez les
 
-00:04:46.021 --> 00:04:49.157
-Dans le suivi, l'onglet Cascade les décale sous leur parent.
+00:06:21.091 --> 00:06:26.327
+sous-agents en parallèle sur un nombre de un à huit, puis enregistrez. À
 
-00:04:49.477 --> 00:04:53.019
-Leur coût compte dans l'exécution et s'ajoute aux chiffres de leur agent.
+00:06:26.327 --> 00:06:28.364
+zéro, il fait tout lui-même.
 
-00:04:54.133 --> 00:04:57.952
-En mode harnais, l'orchestrateur appelle les agents, jusqu'à trois à la
+00:06:28.914 --> 00:06:33.395
+Une limite à connaître : un agent qui tourne sur Ollama, qui fait tourner
 
-00:04:57.952 --> 00:05:00.533
-fois, et ne lit que : il ne fait pas le travail.
+00:06:33.395 --> 00:06:37.325
+des modèles sur votre machine, ne peut pas créer de sous-agents.
 
-00:05:00.853 --> 00:05:04.440
-Un agent qu'il appelle ne peut pas appeler d'autres agents, mais peut créer
+00:06:38.933 --> 00:06:43.155
+Autoriser ne suffit pas, car la plateforme ne découpe jamais le travail
 
-00:05:04.440 --> 00:05:05.205
-ses sous-agents.
+00:06:43.155 --> 00:06:47.317
+elle-même. Elle ajoute une règle à la consigne de l'agent, et c'est le
 
-00:05:05.525 --> 00:05:10.074
-Commencez avec un seul agent autorisé, et fixez un coût maximal avant, car
+00:06:47.317 --> 00:06:48.387
+modèle qui décide.
 
-00:05:10.074 --> 00:05:11.733
-le parallèle consomme vite.
+00:06:48.937 --> 00:06:53.691
+Aidez-le en nommant les parties. Au lieu de demander d'analyser le projet,
 
-00:05:12.053 --> 00:05:15.829
-Puis regardez la Cascade : le découpage a-t-il fait gagner du temps ?
+00:06:53.691 --> 00:06:58.444
+demandez d'analyser séparément les modules paiement, catalogue, comptes et
 
-00:05:16.933 --> 00:05:21.074
-L'Assistant est un chat intégré : il répond, lit vos fichiers, lance des
+00:06:58.444 --> 00:06:59.086
+livraison.
 
-00:05:21.074 --> 00:05:23.547
+00:06:59.636 --> 00:07:04.139
+Vérifiez que ces parties sont indépendantes, car un sous-agent ne voit ni
+
+00:07:04.139 --> 00:07:08.765
+la conversation de l'agent qui l'a créé, ni le travail des autres. Et qu'il
+
+00:07:08.765 --> 00:07:12.281
+y en a assez : par défaut, le découpage commence à trois.
+
+00:07:12.831 --> 00:07:16.492
+Si l'agent ne découpe toujours pas alors que la tâche s'y prête, vous
+
+00:07:16.492 --> 00:07:18.190
+pouvez abaisser ce seuil à deux.
+
+00:07:19.800 --> 00:07:25.805
+Que sait un sous-agent ? Il reprend de son parent, l'agent qui l'a créé, le
+
+00:07:25.805 --> 00:07:30.770
+modèle, la consigne, les outils, les garde-fous et la mémoire.
+
+00:07:31.320 --> 00:07:35.994
+Mais il ne reçoit pas la conversation. Il n'a que la demande que son parent
+
+00:07:35.994 --> 00:07:40.356
+lui écrit. Et aucun skill, c'est-à-dire aucun savoir-faire enregistré,
+
+00:07:40.356 --> 00:07:42.662
+n'est appris à partir de son travail.
+
+00:07:43.212 --> 00:07:47.046
+Il travaille aussi dans le même dossier que son parent. Deux sous-agents
+
+00:07:47.046 --> 00:07:50.828
+pourraient écrire dans le même fichier en même temps : confiez-leur des
+
+00:07:50.828 --> 00:07:51.893
+fichiers différents.
+
+00:07:52.443 --> 00:07:57.505
+À la fin, le parent reçoit chaque réponse, ou la mention d'une erreur, et
+
+00:07:57.505 --> 00:08:02.705
+décide de la suite. Un échec ne fait donc pas échouer le parent. Et si vous
+
+00:08:02.705 --> 00:08:05.895
+arrêtez le parent, ses sous-agents s'arrêtent.
+
+00:08:06.445 --> 00:08:10.137
+Au-delà du maximum, les sous-agents demandés sont listés comme restant à
+
+00:08:10.137 --> 00:08:10.445
+faire.
+
+00:08:12.033 --> 00:08:16.588
+Et en cas de panne ? Si le modèle est injoignable ou que le réseau coupe,
+
+00:08:16.588 --> 00:08:21.204
+il est relancé une fois, automatiquement, avec le rappel de ce qu'il avait
+
+00:08:21.204 --> 00:08:21.828
+déjà fait.
+
+00:08:22.378 --> 00:08:27.568
+En revanche, un arrêt voulu n'est pas retenté. Par exemple si vous annulez,
+
+00:08:27.568 --> 00:08:32.550
+si sa réserve de jetons est épuisée, ou s'il atteint sa limite de tours.
+
+00:08:32.550 --> 00:08:36.632
+Les jetons sont les morceaux de texte que le modèle traite.
+
+00:08:37.182 --> 00:08:41.926
+S'il échoue une seconde fois, son parent reçoit l'erreur et peut relancer
+
+00:08:41.926 --> 00:08:44.655
+ce même sous-agent, là où il s'est arrêté.
+
+00:08:45.205 --> 00:08:49.668
+Vous le pouvez aussi, en cliquant sur sa pastille en erreur, puis sur le
+
+00:08:49.668 --> 00:08:54.255
+bouton de reprise. Une réserve : si son agent a déjà terminé, les fichiers
+
+00:08:54.255 --> 00:08:58.780
+et le compte rendu s'ajoutent à l'exécution, mais le parent ne relira pas
+
+00:08:58.780 --> 00:08:59.524
+ce résultat.
+
+00:09:01.133 --> 00:09:05.496
+Dans les paramètres, l'écran Quotas et autonomie réunit quatre limites.
+
+00:09:05.496 --> 00:09:10.105
+Elles valent pour toute la plateforme et s'appliquent dès l'enregistrement.
+
+00:09:10.655 --> 00:09:15.625
+D'abord les niveaux : au départ il y en a deux, un sous-agent peut donc
+
+00:09:15.625 --> 00:09:20.104
+créer à son tour ses propres sous-agents. Ensuite, le nombre qui
+
+00:09:20.104 --> 00:09:24.863
+travaillent en même temps : quatre. Si un agent en demande huit, ils
+
+00:09:24.863 --> 00:09:26.683
+passent quatre par quatre.
+
+00:09:27.233 --> 00:09:32.079
+Vient le budget de jetons d'un appel, partagé à parts égales entre ses
+
+00:09:32.079 --> 00:09:37.270
+sous-agents. Celui qui épuise sa part est arrêté. La quatrième est le seuil
+
+00:09:37.270 --> 00:09:38.170
+de découpage.
+
+00:09:38.720 --> 00:09:43.083
+Un pipeline ajoute ses propres maximums par délégation. Ses champs ne
+
+00:09:43.083 --> 00:09:47.699
+s'affichent qu'en mode harnais, mais ils s'appliquent à tout agent appelé
+
+00:09:47.699 --> 00:09:51.936
+par un autre. Et entre toutes ces limites, c'est la plus petite qui
+
+00:09:51.936 --> 00:09:52.568
+l'emporte.
+
+00:09:54.167 --> 00:09:58.800
+Pendant l'exécution, de petites pastilles apparaissent sous l'agent, dans
+
+00:09:58.800 --> 00:10:03.370
+le Studio. Un clic ouvre la console du sous-agent. Pas de pause séparée.
+
+00:10:03.920 --> 00:10:07.798
+Dans le suivi, l'onglet Cascade montre le déroulé dans le temps. Les
+
+00:10:07.798 --> 00:10:11.905
+sous-agents y sont décalés sous leur parent, et vous pouvez déplier leur
+
+00:10:11.905 --> 00:10:13.560
+ligne pour voir leurs outils.
+
+00:10:14.110 --> 00:10:18.191
+Côté coût, chaque sous-agent compte dans le total de l'exécution, et sa
+
+00:10:18.191 --> 00:10:20.950
+consommation s'ajoute aux chiffres de son agent.
+
+00:10:22.533 --> 00:10:27.053
+En mode harnais, l'orchestrateur appelle les agents un par un, ou jusqu'à
+
+00:10:27.053 --> 00:10:29.405
+trois à la fois. Lui ne fait que lire.
+
+00:10:29.955 --> 00:10:33.573
+Un agent qu'il appelle ne peut pas appeler d'autres agents. Il peut
+
+00:10:33.573 --> 00:10:37.190
+cependant créer ses propres sous-agents, si vous l'y avez autorisé.
+
+00:10:37.740 --> 00:10:41.919
+Pour débuter, n'autorisez d'abord qu'un seul agent, celui qui porte les
+
+00:10:41.919 --> 00:10:46.275
+tâches larges. Et fixez avant un coût maximal par exécution, car plusieurs
+
+00:10:46.275 --> 00:10:49.100
+copies qui travaillent ensemble consomment vite.
+
+00:10:49.650 --> 00:10:53.544
+Puis ouvrez la Cascade : le découpage a-t-il fait gagner du temps ?
+
+00:10:55.133 --> 00:10:59.209
+L'Assistant, c'est un chat avec un agent intégré. Il répond à vos
+
+00:10:59.209 --> 00:11:03.411
+questions, lit les fichiers de votre espace de travail, exécute des
+
+00:11:03.411 --> 00:11:06.107
 commandes autorisées et cherche sur le web.
 
-00:05:23.867 --> 00:05:28.152
-Il construit aussi : choisissez un fournisseur et un modèle, puis demandez
+00:11:06.657 --> 00:11:11.160
+Il sait aussi construire. Choisissez un fournisseur et un modèle, puis
 
-00:05:28.152 --> 00:05:31.568
-un rédacteur et un relecteur qui bouclent jusqu'à l'accord.
+00:11:11.160 --> 00:11:15.791
+décrivez l'équipe voulue : par exemple, un rédacteur et un relecteur qui
 
-00:05:31.888 --> 00:05:35.788
-Chaque action s'affiche en carte, vous pouvez arrêter, et un message écrit
+00:11:15.791 --> 00:11:19.007
+échangent jusqu'à ce que le rapport soit approuvé.
 
-00:05:35.788 --> 00:05:37.264
-entre-temps attend son tour.
+00:11:19.557 --> 00:11:23.889
+Chaque action s'affiche sous forme de carte. Vous pouvez arrêter à tout
 
-00:05:37.584 --> 00:05:40.016
-À la fin, le pipeline s'ouvre dans le Studio.
+00:11:23.889 --> 00:11:28.343
+instant. Et si vous écrivez pendant qu'il travaille, votre message attend
 
-00:05:41.100 --> 00:05:45.547
-Avec un petit modèle Ollama local, seuls les outils utiles au message sont
+00:11:28.343 --> 00:11:29.502
+la fin de son tour.
 
-00:05:45.547 --> 00:05:46.028
-envoyés.
+00:11:30.052 --> 00:11:35.487
+À la fin, un bouton ouvre le pipeline dans le Studio. Avec une option
 
-00:05:46.348 --> 00:05:49.950
-Si son contexte est trop petit, l'écran le dit et explique comment
+00:11:35.487 --> 00:11:38.637
+activée au départ, il s'ouvre tout seul.
 
-00:05:49.950 --> 00:05:50.551
-l'agrandir.
+00:11:40.233 --> 00:11:44.734
+Vous utilisez un modèle Ollama installé sur votre machine ? L'Assistant
 
-00:05:50.871 --> 00:05:55.234
-Les conversations sont gardées : fermez la page, la réponse vous attend. La
+00:11:44.734 --> 00:11:49.489
+allège alors sa demande : il n'envoie que les outils et les conseils utiles
 
-00:05:55.234 --> 00:05:57.911
-file d'attente, elle, se perd au rechargement.
+00:11:49.489 --> 00:11:50.503
+à votre message.
 
-00:05:58.231 --> 00:06:02.159
-En équipe, la demande apparaît dans le Suivi des agents : n'y confiez rien
+00:11:51.053 --> 00:11:55.780
+Si le contexte, la mémoire de travail du modèle, est trop petit, l'écran de
 
-00:06:02.159 --> 00:06:02.689
-de secret.
+00:11:55.780 --> 00:11:59.246
+l'Assistant vous le dit et explique comment l'agrandir.
 
-00:06:03.800 --> 00:06:07.585
-Dans le panneau du Studio, chaque pipeline a sa conversation ; l'autre
+00:11:59.796 --> 00:12:04.476
+Vos conversations sont enregistrées : fermez la page, la réponse vous
 
-00:06:07.585 --> 00:06:10.776
-continue en arrière-plan et vous prévient quand elle finit.
+00:12:04.476 --> 00:12:08.951
+attendra. Les messages en file d'attente, eux, sont perdus si vous
 
-00:06:11.096 --> 00:06:15.538
-Pour modifier ou lancer un autre pipeline, ou son agent, elle demande votre
+00:12:08.951 --> 00:12:10.172
+rechargez la page.
 
-00:06:15.538 --> 00:06:18.499
-accord. Sans personne pour répondre, c'est refusé.
+00:12:10.722 --> 00:12:15.231
+En équipe, chacun ne voit que ses conversations dans cette rubrique. Mais
 
-00:06:18.819 --> 00:06:22.680
-Demandez une création, et la conversation suit le nouveau pipeline.
+00:12:15.231 --> 00:12:19.741
+attention : chaque demande est aussi une exécution, visible dans le suivi
 
-00:06:23.000 --> 00:06:26.720
-Hors du Studio, sans pipeline désigné, ce verrou n'existe pas ; et
+00:12:19.741 --> 00:12:23.879
+des agents. N'y confiez rien que vos collègues ne doivent pas lire.
 
-00:06:26.720 --> 00:06:28.355
-l'instance n'est pas retenue.
+00:12:25.467 --> 00:12:29.582
+Dans le panneau Assistant du Studio, chaque pipeline a sa propre
 
-00:06:29.467 --> 00:06:33.716
-Le pipeline ouvert n'est joint que si vous le désignez, par son nom ou « ce
+00:12:29.582 --> 00:12:34.405
+conversation. En changeant de pipeline, vous la retrouvez. L'autre continue
 
-00:06:33.716 --> 00:06:36.379
-pipeline ». Une pastille montre ce qui partira.
+00:12:34.405 --> 00:12:38.650
+en arrière-plan, et une notification vous prévient quand il finit.
 
-00:06:36.699 --> 00:06:41.230
-Si vous changez de sujet, il propose d'envoyer à part, ce qui économise des
+00:12:39.200 --> 00:12:43.673
+Une conversation agit librement sur son pipeline. Mais pour modifier ou
 
-00:06:41.230 --> 00:06:43.163
-jetons. S'il hésite, il demande.
+00:12:43.673 --> 00:12:48.210
+lancer un autre pipeline, ou l'agent d'un autre, on vous demande d'abord
 
-00:06:43.483 --> 00:06:47.481
-L'arobase joint un agent, un pipeline ou les cinq extraits d'une base ; la
+00:12:48.210 --> 00:12:52.809
+votre accord. En mode autonome, sans personne pour répondre, l'action est
 
-00:06:47.481 --> 00:06:50.885
-barre oblique propose une vingtaine de commandes toutes prêtes.
+00:12:52.809 --> 00:12:53.314
+refusée.
 
-00:06:51.205 --> 00:06:54.640
-Le trombone joint jusqu'à dix fichiers, pas pendant qu'il travaille.
+00:12:53.864 --> 00:12:58.467
+Et si vous demandez d'en créer un nouveau ? La demande part de zéro, puis
 
-00:06:55.733 --> 00:07:00.034
-En mode Demander, chaque modification attend votre feu vert : autoriser,
+00:12:58.467 --> 00:13:03.196
+la conversation suit ce nouveau pipeline : ajouter un agent parlera de lui.
 
-00:07:00.034 --> 00:07:02.603
-refuser avec une raison, ou tout autoriser.
+00:13:03.746 --> 00:13:08.502
+Une limite : une conversation ouverte depuis l'écran Assistant, sans
 
-00:07:02.923 --> 00:07:07.042
-Accepter les modifications le laisse construire seul, mais il demande
+00:13:08.502 --> 00:13:13.398
+désigner de pipeline, reste générale et n'a pas ce verrou. Et c'est le
 
-00:07:07.042 --> 00:07:10.923
-encore avant de lancer, supprimer ou toucher un réglage sensible.
+00:13:13.398 --> 00:13:16.195
+pipeline qui est retenu, pas l'instance.
 
-00:07:11.243 --> 00:07:13.739
-Plan seulement lit et propose, sans rien modifier.
+00:13:17.800 --> 00:13:22.753
+Le pipeline ouvert n'est joint que si vous le désignez, par son nom ou en
 
-00:07:14.059 --> 00:07:18.321
-Une conversation d'équipe démarre en Demander, en local en Accepter, et
+00:13:22.753 --> 00:13:27.637
+disant ce pipeline. Une pastille, au-dessus de la saisie, vous montre ce
 
-00:07:18.321 --> 00:07:20.843
-seul son propriétaire répond aux demandes.
+00:13:27.637 --> 00:13:30.826
+qui partira, et une croix permet de le retirer.
 
-00:07:21.933 --> 00:07:25.528
-Sous une réponse qui a modifié quelque chose, un bouton annule ces
+00:13:31.376 --> 00:13:35.919
+Si vous passez à un autre sujet, il propose d'envoyer le message à part,
 
-00:07:25.528 --> 00:07:27.053
-changements, une seule fois.
+00:13:35.919 --> 00:13:40.589
+dans une nouvelle conversation, ce qui dépense moins de jetons. Et s'il ne
 
-00:07:27.373 --> 00:07:31.256
-Ce que quelqu'un d'autre a changé depuis n'est jamais écrasé : le compte
+00:13:40.589 --> 00:13:44.249
+sait pas de quel pipeline vous parlez, il vous le demande.
 
-00:07:31.256 --> 00:07:32.173
-rendu le signale.
+00:13:44.799 --> 00:13:49.513
+Avec l'arobase, vous joignez un agent, un pipeline, ou les extraits d'une
 
-00:07:32.493 --> 00:07:36.397
-Mais les fichiers écrits, les commandes, la disposition des nœuds et un
+00:13:49.513 --> 00:13:54.356
+base de connaissances les plus proches de votre question. La barre oblique,
 
-00:07:36.397 --> 00:07:38.211
-pipeline lancé ne s'annulent pas.
+00:13:54.356 --> 00:13:57.068
+elle, propose des commandes toutes prêtes.
 
-00:07:39.300 --> 00:07:43.575
-Sous la saisie : modèle, mode, jetons, coût et remplissage du contexte, en
+00:13:57.618 --> 00:14:02.628
+Enfin, le trombone joint des fichiers, dix au plus par message. Mais pas
 
-00:07:43.575 --> 00:07:44.441
-partie estimés.
+00:14:02.628 --> 00:14:04.298
+pendant qu'il travaille.
 
-00:07:44.761 --> 00:07:48.409
-Quand la conversation s'allonge, les anciens messages sont résumés.
+00:14:05.900 --> 00:14:10.490
+Qui décide des changements ? Vous, en choisissant un mode. En mode
 
-00:07:48.729 --> 00:07:52.672
-Pendant une construction, un Aperçu dessine le pipeline, sans rien
+00:14:10.490 --> 00:14:15.636
+Demander, avant chaque modification, une carte montre ce qu'il veut faire.
 
-00:07:52.672 --> 00:07:53.209
-modifier.
+00:14:15.636 --> 00:14:20.782
+Vous autorisez, vous refusez en donnant si vous voulez une raison, ou vous
 
-00:07:54.300 --> 00:07:58.594
-En équipe, Partager laisse vos collègues lire la conversation, sans pouvoir
+00:14:20.782 --> 00:14:23.494
+autorisez tout pour cette conversation.
 
-00:07:58.594 --> 00:07:59.911
-y écrire ni la changer.
+00:14:24.044 --> 00:14:28.611
+Avec Accepter les modifications, il construit seul. Il demande tout de même
 
-00:08:00.231 --> 00:08:03.954
-L'un d'eux peut la reprendre à son compte : sa copie démarre en mode
+00:14:28.611 --> 00:14:33.177
+avant de lancer ou d'arrêter une exécution, avant de supprimer, et avant de
 
-00:08:03.954 --> 00:08:06.417
-Demander, avec ses droits, jamais les vôtres.
+00:14:33.177 --> 00:14:35.004
+toucher à un réglage sensible.
 
-00:08:06.737 --> 00:08:10.964
-Un bouton rond, en bas à droite, ouvre l'Assistant à côté de tout écran, et
+00:14:35.554 --> 00:14:40.944
+Avec Plan seulement, il lit et propose ce qu'il ferait, sans rien modifier,
 
-00:08:10.964 --> 00:08:12.711
-vous pouvez élargir le panneau.
+00:14:40.944 --> 00:14:42.597
+et attend votre accord.
 
-00:08:13.800 --> 00:08:18.109
-Il lit, construit, règle, propose des outils maison, lance et diagnostique.
+00:14:43.147 --> 00:14:48.660
+En équipe, une conversation démarre en mode Demander ; sur votre poste, en
 
-00:08:18.429 --> 00:08:22.384
-Il ne saisit jamais de clé, agit avec vos droits, et propose une boucle
+00:14:48.660 --> 00:14:53.354
+mode Accepter. Seul le membre qu'il sert répond à ses demandes.
 
-00:08:22.384 --> 00:08:23.443
-plutôt qu'un cycle.
+00:14:54.967 --> 00:15:00.036
+Un résultat ne convient pas ? Sous chaque réponse qui a créé ou modifié
 
-00:08:23.763 --> 00:08:27.792
-Décrivez les rôles, leur collaboration, le critère d'arrêt et les modèles
+00:15:00.036 --> 00:15:05.176
+quelque chose, un bouton permet d'annuler les changements de ce tour. Un
 
-00:08:27.792 --> 00:08:28.179
-voulus.
+00:15:05.176 --> 00:15:07.247
+tour ne s'annule qu'une fois.
 
-00:08:28.499 --> 00:08:30.995
-Enfin, relisez le pipeline avant de le lancer.
+00:15:07.797 --> 00:15:12.047
+Si un collègue a changé l'un de ces éléments depuis, son travail n'est
+
+00:15:12.047 --> 00:15:16.115
+jamais écrasé. L'élément reste tel quel, et le compte rendu vous le
+
+00:15:16.115 --> 00:15:16.601
+signale.
+
+00:15:17.151 --> 00:15:21.405
+Tout ne s'annule pas, cependant. Les fichiers écrits, les commandes
+
+00:15:21.405 --> 00:15:25.977
+exécutées, la disposition des agents à l'écran et un pipeline déjà lancé
+
+00:15:25.977 --> 00:15:27.120
+restent en l'état.
+
+00:15:28.733 --> 00:15:34.390
+Sous la zone de saisie, une barre indique le modèle, le mode, les jetons
+
+00:15:34.390 --> 00:15:40.204
+consommés, le coût, et le remplissage du contexte. Le contexte est estimé,
+
+00:15:40.204 --> 00:15:42.875
+et le coût aussi sans tarif réglé.
+
+00:15:43.425 --> 00:15:47.557
+Une longue conversation finit par prendre trop de place. L'Assistant résume
+
+00:15:47.557 --> 00:15:50.863
+alors les anciens messages et garde les derniers tels quels.
+
+00:15:51.413 --> 00:15:55.856
+Pendant qu'il construit, sur un écran assez large, un aperçu dessine le
+
+00:15:55.856 --> 00:15:59.297
+pipeline à droite et se met à jour. Il ne modifie rien.
+
+00:16:00.900 --> 00:16:05.391
+En équipe, le bouton Partager laisse vos collègues lire la conversation,
+
+00:16:05.391 --> 00:16:09.944
+sans pouvoir écrire ni changer quoi que ce soit. Un second clic arrête le
+
+00:16:09.944 --> 00:16:10.443
+partage.
+
+00:16:10.993 --> 00:16:15.544
+Un collègue peut aussi le reprendre à son compte. Sa copie démarre en mode
+
+00:16:15.544 --> 00:16:20.156
+Demander. L'Assistant y agit avec ses droits à lui, jamais avec les vôtres.
+
+00:16:20.706 --> 00:16:25.675
+Enfin, un bouton rond, en bas à droite, ouvre l'Assistant à côté de ce que
+
+00:16:25.675 --> 00:16:28.965
+vous regardez, et vous pouvez élargir le panneau.
+
+00:16:30.567 --> 00:16:35.303
+En résumé, il lit l'état de la plateforme, construit des agents et des
+
+00:16:35.303 --> 00:16:40.174
+pipelines, les règle, propose des outils maison, les lance et cherche la
+
+00:16:40.174 --> 00:16:41.325
+cause d'un échec.
+
+00:16:41.875 --> 00:16:46.851
+Il ne saisit jamais de clé ni de mot de passe à votre place. Il agit avec
+
+00:16:46.851 --> 00:16:51.691
+vos droits. Et il refuse de relier des agents en rond : il propose à la
+
+00:16:51.691 --> 00:16:53.668
+place une relation de boucle.
+
+00:16:54.218 --> 00:16:58.956
+Pour bien le guider, décrivez les rôles, la façon dont ils travaillent
+
+00:16:58.956 --> 00:17:04.031
+ensemble, et le moment où ils doivent s'arrêter. Précisez aussi les modèles
+
+00:17:04.031 --> 00:17:06.535
+voulus, sinon il prend celui du chat.
+
+00:17:07.085 --> 00:17:10.625
+Puis relisez le pipeline dans le Studio avant de le lancer.
 

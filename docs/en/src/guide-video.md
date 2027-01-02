@@ -1,6 +1,6 @@
 # The guide on video
 
-The whole guide, page by page, in 17 chapters: **2 h 13**. **The voice and the captions are in French**; there is no English version yet.
+The whole guide, page by page, in 18 chapters: **4 h 27**. **The voice and the captions are in French**; there is no English version yet.
 
 The videos need a connection: they are played from the Agentorium website. If they differ, the text of the guide prevails.
 
@@ -22,4 +22,5 @@ The videos need a connection: they are played from the Agentorium website. If th
 <p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-15.mp4">15. Serveur, applications et équipe</a></p>
 <p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-16.mp4">16. Les 18 tutoriels</a></p>
 <p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-17.mp4">17. Exemples et aide-mémoire</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-18.mp4">18. Déployer une application</a></p>
 </div>

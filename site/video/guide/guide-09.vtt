@@ -1,389 +1,584 @@
 WEBVTT
 
-00:00:01.100 --> 00:00:04.471
-Chapitre neuf : lancer un pipeline, puis relier ses agents.
+00:00:01.100 --> 00:00:05.651
+Chapitre neuf. Votre équipe est dessinée : il est temps de la faire
 
-00:00:04.791 --> 00:00:07.095
-Sept relations, puis le harnais autonome.
+00:00:05.651 --> 00:00:09.863
+travailler. Nous verrons aussi comment les agents sont reliés.
 
-00:00:08.200 --> 00:00:11.912
-Cliquez sur Lancer. Avec des instances, l'onglet affiché décide.
+00:00:10.413 --> 00:00:14.842
+Lancer et suivre une exécution, choisir parmi sept relations, puis
 
-00:00:12.232 --> 00:00:16.627
-Donnez un titre et une demande, comme ajouter un export des utilisateurs.
+00:00:14.842 --> 00:00:16.856
+découvrir le harnais autonome.
 
-00:00:16.947 --> 00:00:19.251
-Le pas à pas marque une pause avant chaque agent.
+00:00:18.467 --> 00:00:23.764
+Cliquez sur Lancer, grisé tant qu'il n'y a aucun agent. Avec des instances,
 
-00:00:19.571 --> 00:00:23.432
-Il faut un texte ou un paramètre : des fichiers seuls ne suffisent pas.
+00:00:23.764 --> 00:00:26.449
+l'onglet affiché décide laquelle part.
 
-00:00:24.533 --> 00:00:28.160
-Une estimation du coût vient des dernières réussites, s'il y en a.
+00:00:26.999 --> 00:00:31.834
+Donnez un titre, pour la retrouver, et une demande en langage courant,
 
-00:00:28.480 --> 00:00:32.618
-Erreurs et avertissements sont signalés ; sur une instance, d'après le mode
+00:00:31.834 --> 00:00:36.531
+comme ajouter un export des utilisateurs. Laissé vide, le titre sera
 
-00:00:32.618 --> 00:00:33.280
-du pipeline.
+00:00:36.531 --> 00:00:38.120
+« Exécution manuelle ».
 
-00:00:34.367 --> 00:00:37.804
-Joignez des fichiers, de tout type, par le bouton, en les glissant ou en
+00:00:38.670 --> 00:00:42.755
+Le pas à pas s'arrête avant chaque agent, pour relire et corriger sa
 
-00:00:37.804 --> 00:00:38.377
+00:00:42.755 --> 00:00:43.296
+consigne.
+
+00:00:43.846 --> 00:00:47.428
+Il faut un texte ou un paramètre : des fichiers seuls ne suffisent pas.
+
+00:00:49.033 --> 00:00:53.841
+Une estimation du coût vient des dernières exécutions réussies. La première
+
+00:00:53.841 --> 00:00:58.456
+fois, il n'y en a pas. Elle est donnée en jetons, les petits morceaux de
+
+00:00:58.456 --> 00:01:00.251
+texte que le modèle facture.
+
+00:01:00.801 --> 00:01:05.493
+Les erreurs et avertissements sont signalés. Sur une instance, ils suivent
+
+00:01:05.493 --> 00:01:07.585
+le mode du pipeline, pas le sien.
+
+00:01:09.200 --> 00:01:13.963
+Joignez des documents de tout type, par le bouton, en les glissant ou en
+
+00:01:13.963 --> 00:01:14.757
 les collant.
 
-00:00:38.697 --> 00:00:41.748
-Dix au plus, avec des limites de taille, et jamais vides.
+00:01:15.307 --> 00:01:21.244
+Dix au plus, avec des limites de taille. Un fichier refusé est signalé en
 
-00:00:42.068 --> 00:00:46.015
-Les agents les trouvent dans le dossier de travail, et leur texte est cité
+00:01:21.244 --> 00:01:26.531
+rouge. Comptez vingt mégaoctets par fichier au départ, réglables.
 
-00:00:46.015 --> 00:00:46.548
-en partie.
+00:01:27.081 --> 00:01:31.669
+Les agents les trouvent dans le dossier de travail. Leur texte est cité en
 
-00:00:46.868 --> 00:00:50.879
-Ce texte passe par les garde-fous, mais pas le fichier copié sur le disque.
+00:01:31.669 --> 00:01:34.769
+partie ; le reste, ils doivent l'ouvrir eux-mêmes.
 
-00:00:51.967 --> 00:00:55.316
-Avec la supervision, chaque agent montre état, jetons et coût.
+00:01:35.319 --> 00:01:40.152
+Le texte cité passe par les garde-fous. Le fichier sur le disque, lui, est
 
-00:00:55.636 --> 00:00:59.636
-Dans les échanges à deux, seul l'agent du tour s'allume, et un badge compte
+00:01:40.152 --> 00:01:41.132
+copié tel quel.
 
-00:00:59.636 --> 00:01:00.329
-les passages.
+00:01:42.733 --> 00:01:47.594
+Avec la supervision, chaque agent montre son état, ses jetons et son coût.
 
-00:01:00.649 --> 00:01:04.532
-Sous lui, les boutons Console et Chat, et ses sous-agents en pastilles.
+00:01:47.594 --> 00:01:50.747
+Vous savez d'un coup d'œil où en est le travail.
 
-00:01:04.852 --> 00:01:06.964
-Seul le harnais montre un orchestrateur.
+00:01:51.297 --> 00:01:55.723
+Dans un échange à deux, seul l'agent du tour s'allume, et un badge compte
 
-00:01:08.067 --> 00:01:11.288
-La console montre l'état, la tâche et un journal daté.
+00:01:55.723 --> 00:01:56.511
+ses passages.
 
-00:01:11.608 --> 00:01:14.381
-On pause, arrête ou reprend cet agent, ou on arrête tout.
+00:01:57.061 --> 00:02:02.495
+Sous un agent au travail : Console, Chat, et ses éventuels sous-agents en
 
-00:01:14.701 --> 00:01:17.432
-Chaque pipeline et chaque instance garde les siennes.
+00:02:02.495 --> 00:02:03.239
+pastilles.
 
-00:01:18.533 --> 00:01:22.426
-Votre message passe avant tout, puis l'agent reprend ; pour le retenir,
+00:02:03.789 --> 00:02:09.117
+Seul le harnais affiche un orchestrateur. En graphe fixe, les liens
 
-00:01:22.426 --> 00:01:23.248
-utilisez Pause.
+00:02:09.117 --> 00:02:09.912
+suffisent.
 
-00:01:23.568 --> 00:01:26.981
-Écrivez stop : il abandonne l'action et conclut avec ce qu'il a.
+00:02:11.500 --> 00:02:18.059
+Un agent semble bloqué ? Sa console montre son état, sa tâche, ses fichiers
 
-00:01:27.301 --> 00:01:31.744
-Une tournure vague est interprétée par le modèle. Pour couper net, utilisez
+00:02:18.059 --> 00:02:19.721
+et un journal daté.
 
-00:01:31.744 --> 00:01:32.336
-le bouton.
+00:02:20.271 --> 00:02:25.068
+Vous pouvez le mettre en pause, l'arrêter ou le reprendre, lui seul, ou
 
-00:01:32.656 --> 00:01:35.664
-Écrit à l'orchestrateur, l'ordre vaut pour ses agents.
+00:02:25.068 --> 00:02:29.459
+tout arrêter. Un lien mène aussi au détail complet dans le suivi.
 
-00:01:36.767 --> 00:01:39.305
-À droite : Inspecteur, Activité et Échanges.
+00:02:30.009 --> 00:02:34.782
+Chaque pipeline et chaque instance garde ses consoles : vous les retrouvez
 
-00:01:39.625 --> 00:01:43.039
-Ce qui vous attend s'affiche sur le canevas et dans Validations.
+00:02:34.782 --> 00:02:35.556
+en revenant.
 
-00:01:43.359 --> 00:01:47.262
-Une question se répond ou se délègue ; un accord vaut une fois ou pour la
+00:02:37.167 --> 00:02:42.865
+Votre message passe avant tout : l'agent répond, puis reprend aussitôt.
 
-00:01:47.262 --> 00:01:47.689
-session.
+00:02:42.865 --> 00:02:45.434
+Pour le retenir, utilisez Pause.
 
-00:01:48.009 --> 00:01:51.017
-Une étape s'approuve, ou se rejette pour être corrigée.
+00:02:45.984 --> 00:02:51.295
+Écrivez stop : il abandonne son action et conclut avec ce qu'il a. Demandez
 
-00:01:52.133 --> 00:01:55.312
-Pause suspend tout le pipeline ; arrêter garde ce qui est fait.
+00:02:51.295 --> 00:02:56.536
+de passer aux tests : il s'exécute. La suite du pipeline continue ensuite.
 
-00:01:55.632 --> 00:01:57.936
-Arrêter un agent coupe aussi ceux qu'il a lancés.
+00:02:57.086 --> 00:03:01.933
+Une phrase vague est interprétée par le modèle, qui peut se tromper. Pour
 
-00:01:58.256 --> 00:02:02.108
-Reprendre ne relance que les agents non terminés ; relancer crée une
+00:03:01.933 --> 00:03:06.913
+couper net, utilisez le bouton. Par exemple, demander d'arrêter de relancer
 
-00:02:02.108 --> 00:02:03.184
-nouvelle exécution.
+00:03:06.913 --> 00:03:09.303
+les tests reste une simple consigne.
 
-00:02:03.504 --> 00:02:06.555
-Réparer appelle l'Assistant, et Rejouer n'exécute rien.
+00:03:09.853 --> 00:03:13.272
+Écrit à l'orchestrateur, l'ordre vaut aussi pour ses agents.
 
-00:02:07.667 --> 00:02:11.571
-Quatre exécutions tournent ensemble au départ, les suivantes attendent.
+00:03:14.867 --> 00:03:19.289
+À droite, trois onglets : Inspecteur, Activité et Échanges.
 
-00:02:11.891 --> 00:02:15.994
-Si les fichiers joints ont été nettoyés, la relance est refusée, et la
+00:03:19.839 --> 00:03:24.362
+Ce qui vous attend s'affiche sur le canevas et dans Validations, y compris
 
-00:02:15.994 --> 00:02:17.693
-fenêtre s'ouvre déjà remplie.
+00:03:24.362 --> 00:03:28.518
+le pas à pas. Validations est accessible partout dans l'application.
 
-00:02:18.800 --> 00:02:23.394
-Un déclencheur exige un pipeline actif, et l'application ou le serveur en
+00:03:29.068 --> 00:03:34.119
+Une question : répondez, ou laissez l'agent décider. Un accord : autorisez
 
-00:02:23.394 --> 00:02:23.835
-marche.
+00:03:34.119 --> 00:03:36.714
+une fois, pour la session, ou refusez.
 
-00:02:24.155 --> 00:02:27.436
-Fichiers, messages, tickets et bases de données sont surveillés
+00:03:37.264 --> 00:03:41.980
+Une étape : approuvez-la, après correction au besoin, ou rejetez-la pour
 
-00:02:27.436 --> 00:02:28.165
-régulièrement.
+00:03:41.980 --> 00:03:43.356
+qu'elle soit refaite.
 
-00:02:28.485 --> 00:02:31.664
-Après un arrêt, les messages en retard partent par paquets.
+00:03:44.967 --> 00:03:49.936
+Pause suspend le pipeline après l'action en cours. Arrêter met fin à
 
-00:02:31.984 --> 00:02:35.984
-Ce lancement ne vérifie pas le disque et ne compte dans aucun budget de
+00:03:49.936 --> 00:03:52.859
+l'exécution, en gardant ce qui est fait.
 
-00:02:35.984 --> 00:02:36.379
-membre.
+00:03:53.409 --> 00:03:58.056
+Arrêter un agent coupe aussi ceux qu'il a lancés. Les autres continuent. En
 
-00:02:37.467 --> 00:02:40.965
-Un serveur d'équipe lance aussi par requête, sans fichiers joints.
+00:03:58.056 --> 00:04:01.898
+graphe fixe, ceux qui attendaient sa réponse ne démarrent pas.
 
-00:02:41.285 --> 00:02:43.909
+00:04:02.448 --> 00:04:07.157
+Reprendre ne relance que les agents non terminés. Relancer à l'identique
+
+00:04:07.157 --> 00:04:12.062
+crée une nouvelle exécution. La nouvelle exécution reprend la même demande,
+
+00:04:12.062 --> 00:04:14.090
+avec la configuration actuelle.
+
+00:04:14.640 --> 00:04:20.585
+Après un échec, l'Assistant aide à réparer. Rejouer, lui, n'exécute rien.
+
+00:04:22.200 --> 00:04:26.618
+Quatre exécutions tournent ensemble au départ, un nombre réglable. Les
+
+00:04:26.618 --> 00:04:28.512
+suivantes attendent leur tour.
+
+00:04:29.062 --> 00:04:34.431
+Si les fichiers joints ont été nettoyés, la relance est refusée. La fenêtre
+
+00:04:34.431 --> 00:04:37.366
+s'ouvre remplie : joignez-les de nouveau.
+
+00:04:38.967 --> 00:04:43.857
+Pour partir sans clic, il faut un pipeline actif, et l'application ouverte
+
+00:04:43.857 --> 00:04:45.444
+ou le serveur en marche.
+
+00:04:45.994 --> 00:04:50.247
+Fichiers, appels d'une autre application, e-mails, tickets, bases de
+
+00:04:50.247 --> 00:04:54.939
+données : chacun est surveillé à son rythme. Les fichiers d'un dossier, par
+
+00:04:54.939 --> 00:04:58.004
+exemple, sont regardés toutes les vingt secondes.
+
+00:04:58.554 --> 00:05:02.917
+Après un arrêt, les messages Slack ou Teams en retard partent par paquets,
+
+00:05:02.917 --> 00:05:04.391
+les plus anciens d'abord.
+
+00:05:04.941 --> 00:05:10.375
+Attention : ce lancement ignore l'espace disque et les budgets des membres.
+
+00:05:10.375 --> 00:05:14.506
+Une valeur obligatoire manque ? La fenêtre vous prévient.
+
+00:05:16.100 --> 00:05:20.410
+Un autre programme peut lancer un pipeline sur un serveur d'équipe, par
+
+00:05:20.410 --> 00:05:24.781
+l'API, sans fichiers joints. Une API est une porte d'entrée réservée aux
+
+00:05:24.781 --> 00:05:25.449
+programmes.
+
+00:05:25.999 --> 00:05:29.676
 Une application exportée, elle, les accepte.
 
-00:02:44.229 --> 00:02:47.280
-Tester essaie un agent seul et compare deux réglages.
+00:05:30.226 --> 00:05:33.926
+Tester essaie un agent seul et compare deux réglages, sans notification.
 
-00:02:47.600 --> 00:02:51.120
-Et l'Assistant peut lancer un pipeline, même dans une instance.
+00:05:34.476 --> 00:05:38.249
+Et vous pouvez demander à l'Assistant de lancer un pipeline, même dans une
 
-00:02:52.233 --> 00:02:54.879
-Une relation va d'un agent A vers un agent B.
+00:05:38.249 --> 00:05:38.708
+instance.
 
-00:02:55.199 --> 00:02:58.548
-Quatre règlent l'ordre du flux, trois font échanger deux agents.
+00:05:40.300 --> 00:05:44.923
+Une relation va d'un agent A vers un agent B. Le type de la flèche dit ce
 
-00:02:59.633 --> 00:03:03.132
-Délégation, le lien par défaut : B reçoit le résultat de A.
+00:05:44.923 --> 00:05:46.380
+qui se passe entre eux.
 
-00:03:03.452 --> 00:03:05.607
-Alice spécifie, puis Dev Rust code.
+00:05:46.930 --> 00:05:51.425
+Quatre règlent qui travaille après qui. Trois font échanger deux agents,
 
-00:03:05.927 --> 00:03:08.273
-Les liens de flux ne forment jamais de boucle.
+00:05:51.425 --> 00:05:52.923
+avec des allers-retours.
 
-00:03:09.367 --> 00:03:12.801
-Parallèle : la même entrée part vers plusieurs agents à la fois.
+00:05:54.533 --> 00:06:00.908
+La délégation, le lien par défaut : B reçoit le résultat de A et continue.
 
-00:03:13.121 --> 00:03:17.355
-Dev Rust code pendant que QA prépare ses tests, puis les résultats sont
+00:06:01.458 --> 00:06:06.384
+Alice rédige la spécification, puis Dev Rust la reçoit et écrit le code.
 
-00:03:17.355 --> 00:03:17.772
-réunis.
+00:06:06.384 --> 00:06:09.462
+Comme un collègue qui vous passe son dossier.
 
-00:03:18.867 --> 00:03:21.384
-Validation : B attend l'accord d'une personne.
+00:06:10.012 --> 00:06:14.176
+Les liens de flux ne tournent jamais en rond : la plateforme le refuse.
 
-00:03:21.704 --> 00:03:25.832
-Vous corrigez et approuvez la spécification d'Alice, ou la rejetez pour
+00:06:15.767 --> 00:06:19.777
+Avec Parallèle, A confie la même entrée à plusieurs agents à la fois.
 
-00:03:25.832 --> 00:03:26.995
-qu'Alice la refasse.
+00:06:20.327 --> 00:06:24.402
+Dev Rust code pendant que QA prépare ses tests, puis leurs résultats sont
 
-00:03:28.100 --> 00:03:31.769
-Pour chaque élément : B s'exécute une fois par élément de la liste de A.
+00:06:24.402 --> 00:06:26.300
+réunis. Personne n'attend l'autre.
 
-00:03:32.089 --> 00:03:34.564
-Trois tickets, trois exécutions, puis on réunit.
+00:06:27.900 --> 00:06:31.984
+Avec Validation, B attend l'accord d'une personne sur le travail de A.
 
-00:03:34.884 --> 00:03:37.423
-Cinquante au plus ; sans liste, un seul élément.
+00:06:31.984 --> 00:06:35.310
+Utile quand une erreur à ce stade coûterait cher ensuite.
 
-00:03:38.533 --> 00:03:41.669
-Un lien de flux peut porter une condition sur la sortie.
+00:06:35.860 --> 00:06:40.662
+Vous corrigez et approuvez la spécification d'Alice, ou la rejetez avec vos
 
-00:03:41.989 --> 00:03:45.706
-Si elle contient « urgent », la suite va chez B, sinon chez C, quelles que
+00:06:40.662 --> 00:06:42.583
+remarques, et Alice la refait.
 
-00:03:45.706 --> 00:03:46.811
-soient les majuscules.
+00:06:44.167 --> 00:06:49.248
+Avec « Pour chaque élément », A produit une liste, et B s'exécute une fois
 
-00:03:47.900 --> 00:03:51.356
-Dans les boucles, B est un partenaire appelé pendant l'étape de A.
+00:06:49.248 --> 00:06:50.072
+par élément.
 
-00:03:51.676 --> 00:03:54.471
-Reviewer approuve en commençant par le mot « approuvé ».
+00:06:50.622 --> 00:06:54.908
+Trois tickets, trois exécutions en parallèle, puis les réponses sont
 
-00:03:54.791 --> 00:03:58.503
-Sinon Dev Rust corrige. La limite atteinte, l'étape échoue.
+00:06:54.908 --> 00:06:58.943
+réunies. Vous n'avez pas à savoir d'avance combien il y en aura.
 
-00:03:59.600 --> 00:04:02.629
-Boucle : B vérifie, par exemple en lançant les tests.
+00:06:59.493 --> 00:07:04.453
+Cinquante éléments au plus. Sans liste, la réponse compte pour un seul.
 
-00:04:02.949 --> 00:04:05.595
-Sans le mot d'arrêt, comme « tests O K », A recommence.
+00:07:06.067 --> 00:07:10.005
+Un lien de flux peut porter une condition : la suite dépend d'un mot dans
 
-00:04:05.915 --> 00:04:09.936
-Par défaut, ce mot est « approuvé » en anglais. À la limite, on garde le
+00:07:10.005 --> 00:07:13.835
+la réponse. Vous pouvez aussi suivre la branche seulement si le mot est
 
-00:04:09.936 --> 00:04:10.885
-dernier résultat.
+00:07:13.835 --> 00:07:14.213
+absent.
 
-00:04:12.000 --> 00:04:14.624
-Dialogue : A ouvre, B répond, à tour de rôle.
+00:07:14.763 --> 00:07:20.215
+Si elle contient « urgent », on va chez B, sinon chez C. Les majuscules ne
 
-00:04:14.944 --> 00:04:18.080
-Alice et QA rédigent ainsi les critères d'acceptation.
+00:07:20.215 --> 00:07:21.173
+comptent pas.
 
-00:04:18.400 --> 00:04:22.368
+00:07:22.767 --> 00:07:28.102
+Dans la seconde famille, B est un partenaire que A appelle pendant sa
+
+00:07:28.102 --> 00:07:30.576
+propre étape. D'abord, la revue.
+
+00:07:31.126 --> 00:07:35.444
+Reviewer relit. Pour approuver, sa réponse commence par le mot
+
+00:07:35.444 --> 00:07:38.230
+« approuvé », en français ou en anglais.
+
+00:07:38.780 --> 00:07:44.518
+Sinon, Dev Rust corrige, et Reviewer relit. Limite atteinte sans accord :
+
+00:07:44.518 --> 00:07:49.235
+l'étape échoue. La limite évite des allers-retours sans fin.
+
+00:07:50.833 --> 00:07:56.672
+La boucle vérifie plutôt un fait : Dev Rust code, et QA lance les tests.
+
+00:07:57.222 --> 00:08:01.723
+Tant que la réponse de QA ne contient pas le mot d'arrêt, comme « tests O
+
+00:08:01.723 --> 00:08:03.264
+K », Dev Rust recommence.
+
+00:08:03.814 --> 00:08:08.967
+Sans mot choisi, c'est « approuvé », en anglais. À la limite, on garde le
+
+00:08:08.967 --> 00:08:13.908
+dernier résultat, sans échec. Relisez donc ce résultat avant de vous y
+
+00:08:13.908 --> 00:08:14.261
+fier.
+
+00:08:15.867 --> 00:08:22.121
+Avec le dialogue, personne ne juge : A ouvre, B répond, à tour de rôle.
+
+00:08:22.671 --> 00:08:27.518
+Alice et QA écrivent ainsi les critères qui diront si le travail est
+
+00:08:27.518 --> 00:08:31.367
+réussi. L'une propose, l'autre questionne et complète.
+
+00:08:31.917 --> 00:08:36.472
 Il s'arrête au mot prévu ou à la limite, et rend toute la conversation.
 
-00:04:23.467 --> 00:04:25.515
-Pour choisir, partez de votre besoin.
+00:08:38.067 --> 00:08:46.311
+Partez du besoin. Débattre : dialogue. Continuer : délégation. Plusieurs
 
-00:04:25.835 --> 00:04:29.440
-La revue juge une qualité, et dépasser la limite est un échec.
+00:08:46.311 --> 00:08:53.640
+avis : parallèle. Une liste : pour chaque élément. Un feu vert :
 
-00:04:29.760 --> 00:04:32.917
-La boucle vérifie un fait, avec votre mot, sans échec.
-
-00:04:34.033 --> 00:04:36.167
-Sur le lien, réglez le nombre de tours.
-
-00:04:36.487 --> 00:04:39.196
-Demandez le mot d'arrêt dans les instructions de B.
-
-00:04:39.516 --> 00:04:43.338
-Un agent n'a qu'un partenaire. Changer le type recrée le lien, et la
-
-00:04:43.338 --> 00:04:44.743
-condition peut se perdre.
-
-00:04:45.063 --> 00:04:48.931
-Ce lien de délégation n'est qu'une suite, pas un agent qui délègue de
-
-00:04:48.931 --> 00:04:49.436
-lui-même.
-
-00:04:50.533 --> 00:04:53.221
-Le même ticket en graphe fixe suit l'ordre dessiné.
-
-00:04:53.541 --> 00:04:56.976
-Alice spécifie, Dev Rust et QA travaillent, Reviewer relit.
-
-00:04:57.296 --> 00:04:58.405
-C'est prévisible.
-
-00:04:59.500 --> 00:05:02.465
-En harnais, un orchestrateur virtuel décide qui appeler.
-
-00:05:02.785 --> 00:05:07.585
-Il demande la spécification à Alice, le code à Dev Rust, les tests à QA.
-
-00:05:07.905 --> 00:05:11.825
-Un test échoue ? Il rappelle Dev Rust avec de nouvelles consignes, et
-
-00:05:11.825 --> 00:05:13.132
-décide quand s'arrêter.
-
-00:05:14.233 --> 00:05:16.111
-Le harnais convient aux tâches ouvertes.
-
-00:05:16.431 --> 00:05:20.292
-Par exemple un diagnostic, qui choisit ensuite quel expert appeler.
-
-00:05:20.612 --> 00:05:23.428
-Si le processus est connu, gardez le graphe fixe.
-
-00:05:24.533 --> 00:05:27.243
-Vos liens lui sont présentés comme un organigramme.
-
-00:05:27.563 --> 00:05:31.437
-Il appelle, consulte, tient une liste de tâches et peut demander une
-
-00:05:31.437 --> 00:05:32.064
+00:08:53.640 --> 00:08:54.900
 validation.
 
-00:05:32.384 --> 00:05:34.752
-Il n'écrit rien et ne lance aucune commande.
+00:08:55.450 --> 00:09:00.254
+La revue juge une qualité : est-ce bien écrit ? Dépasser la limite est un
 
-00:05:35.072 --> 00:05:38.208
-Il continue jusqu'à la réponse finale ou à sa limite.
+00:09:00.254 --> 00:09:03.083
+échec. La qualité n'est alors pas garantie.
 
-00:05:39.300 --> 00:05:42.351
-La plateforme tient pour lui le registre des délégations.
+00:09:03.634 --> 00:09:07.986
+La boucle vérifie un fait, avec votre mot, et sans échec.
 
-00:05:42.671 --> 00:05:46.520
-Il survit aux résumés, et une consigne terminée n'est pas relancée telle
+00:09:09.600 --> 00:09:15.648
+Sur le lien, fixez le nombre de tours : de un à vingt, trois au départ.
 
-00:05:46.520 --> 00:05:46.895
-quelle.
+00:09:16.198 --> 00:09:20.991
+Pour une boucle ou un dialogue, choisissez un mot d'arrêt, et demandez-le
 
-00:05:47.215 --> 00:05:50.180
-La fin exige que tout soit fait, ou l'écart expliqué.
+00:09:20.991 --> 00:09:25.849
+dans les instructions de B. Par exemple : réponds « tests O K » uniquement
 
-00:05:50.500 --> 00:05:52.783
-Un agent appelé ne relance pas les autres.
+00:09:25.849 --> 00:09:26.768
+si tout passe.
 
-00:05:53.867 --> 00:05:55.552
-Ouvrez Mode et choisissez Harnais.
+00:09:27.318 --> 00:09:32.490
+Un agent n'a qu'un partenaire. Changer le type recrée le lien : en passant
 
-00:05:55.872 --> 00:05:59.810
-L'orchestrateur prend par défaut le modèle de l'agent d'entrée ; les agents
+00:09:32.490 --> 00:09:35.006
+à la revue, la condition est perdue.
 
-00:05:59.810 --> 00:06:00.651
+00:09:35.556 --> 00:09:39.436
+Le lien de délégation n'est qu'un ordre de passage, pas un agent qui
+
+00:09:39.436 --> 00:09:40.577
+délègue de lui-même.
+
+00:09:42.167 --> 00:09:45.826
+En graphe fixe, notre ticket suit le chemin que vous avez dessiné.
+
+00:09:46.376 --> 00:09:51.788
+Alice spécifie, Dev Rust et QA travaillent, puis Reviewer relit le code.
+
+00:09:52.338 --> 00:09:57.049
+Vous savez d'avance ce qui va se passer. C'est prévisible, et vous pouvez
+
+00:09:57.049 --> 00:09:57.953
+le reproduire.
+
+00:09:59.567 --> 00:10:04.567
+En harnais, un orchestrateur, un chef d'équipe virtuel, décide lui-même qui
+
+00:10:04.567 --> 00:10:09.033
+appeler. Il lit la description de votre équipe, puis il organise le
+
+00:10:09.033 --> 00:10:09.567
+travail.
+
+00:10:10.117 --> 00:10:15.272
+Il demande la spécification à Alice, le code à Dev Rust, les tests à QA.
+
+00:10:15.822 --> 00:10:21.135
+Un test échoue ? Il rappelle Dev Rust avec de nouvelles consignes, et juge
+
+00:10:21.135 --> 00:10:25.875
+quand le travail est fini. Ce retour, vous ne l'aviez pas dessiné.
+
+00:10:27.467 --> 00:10:31.621
+Le harnais convient aux tâches ouvertes, dont on ignore le nombre d'étapes.
+
+00:10:32.171 --> 00:10:36.623
+Pour une panne, ce qu'on découvre décide de l'expert à appeler ensuite. Un
+
+00:10:36.623 --> 00:10:39.572
+chemin tracé d'avance ne pourrait pas le prévoir.
+
+00:10:40.122 --> 00:10:44.193
+Si le processus est connu, gardez le graphe fixe : moins cher et
+
+00:10:44.193 --> 00:10:45.084
+reproductible.
+
+00:10:46.700 --> 00:10:52.505
+Vos liens lui sont présentés comme un organigramme : qui délègue à qui, qui
+
+00:10:52.505 --> 00:10:55.678
+relit qui. Votre dessin reste donc utile.
+
+00:10:56.228 --> 00:11:00.781
+Il appelle les agents, lit les fichiers, tient une liste de tâches et peut
+
+00:11:00.781 --> 00:11:02.258
+demander une validation.
+
+00:11:02.808 --> 00:11:07.162
+Mais il n'écrit aucun fichier et ne lance aucune commande. Vos agents font
+
+00:11:07.162 --> 00:11:07.809
+le travail.
+
+00:11:08.359 --> 00:11:12.034
+Il continue jusqu'à la réponse finale, ou jusqu'à sa limite de tours.
+
+00:11:13.633 --> 00:11:17.899
+Un modèle oublie. La plateforme tient donc elle-même le registre des
+
+00:11:17.899 --> 00:11:22.228
+délégations, la liste des appels faits. Surtout quand l'exécution est
+
+00:11:22.228 --> 00:11:22.667
+longue.
+
+00:11:23.217 --> 00:11:27.340
+Il survit aux résumés de la conversation, et une consigne terminée n'est
+
+00:11:27.340 --> 00:11:31.347
+pas relancée telle quelle. Il évite ainsi de refaire deux fois le même
+
+00:11:31.347 --> 00:11:31.805
+travail.
+
+00:11:32.355 --> 00:11:36.705
+La réponse finale exige que tout soit fait, ou que l'orchestrateur explique
+
+00:11:36.705 --> 00:11:37.169
+l'écart.
+
+00:11:37.719 --> 00:11:40.819
+Un agent appelé n'appelle pas lui-même d'autres agents du pipeline.
+
+00:11:42.433 --> 00:11:44.813
+Ouvrez le bouton Mode et choisissez Harnais.
+
+00:11:45.363 --> 00:11:50.298
+Par défaut, l'orchestrateur prend le modèle de l'agent d'entrée. Les agents
+
+00:11:50.298 --> 00:11:51.351
 gardent le leur.
 
-00:06:01.767 --> 00:06:04.327
-Des limites bornent tours, durée et délégations.
+00:11:52.967 --> 00:11:58.063
+Des bornes évitent les dérives : les tours de l'orchestrateur, et les tours
 
-00:06:04.647 --> 00:06:07.121
-Dépasser la durée fait échouer l'exécution.
+00:11:58.063 --> 00:11:59.762
+et jetons par délégation.
 
-00:06:07.441 --> 00:06:11.254
-Le budget alerte à quatre-vingts pour cent et arrête au-delà, dans les deux
+00:12:00.312 --> 00:12:04.404
+La durée est de trois heures au départ. La dépasser fait échouer
 
-00:06:11.254 --> 00:06:11.559
-modes.
+00:12:04.404 --> 00:12:05.172
+l'exécution.
 
-00:06:11.879 --> 00:06:15.565
-Une instance peut avoir son mode ; les sous-pipelines ne tournent pas en
+00:12:05.722 --> 00:12:10.495
+Le budget alerte à quatre-vingts pour cent et arrête au-delà. Un agent qui
 
-00:06:15.565 --> 00:06:15.975
+00:12:10.495 --> 00:12:15.269
+se répète est arrêté ou arbitré. Après un arrêt pour le budget, la reprise
+
+00:12:15.269 --> 00:12:16.237
+reste possible.
+
+00:12:16.787 --> 00:12:22.197
+Une instance peut avoir son mode. Les sous-pipelines ne tournent pas en
+
+00:12:22.197 --> 00:12:22.807
 harnais.
 
-00:06:17.067 --> 00:06:21.291
-En mode autonome, validations et actions sensibles sont accordées d'office.
+00:12:24.400 --> 00:12:29.499
+En mode autonome, validations et actions sensibles sont accordées d'office,
 
-00:06:21.611 --> 00:06:25.465
-Aux questions, on répond : décide toi-même ; les décisions sont listées à
+00:12:29.499 --> 00:12:34.123
+sans personne. C'est utile pour un travail qui doit avancer la nuit.
 
-00:06:25.465 --> 00:06:25.835
-la fin.
+00:12:34.673 --> 00:12:39.612
+À une question, on répond : décide toi-même. L'orchestrateur liste ensuite
 
-00:06:26.155 --> 00:06:29.841
-Budget et limites restent, et l'accès à un dossier attend toujours une
+00:12:39.612 --> 00:12:40.547
+ses décisions.
 
-00:06:29.841 --> 00:06:30.315
-personne.
+00:12:41.097 --> 00:12:44.791
+Budget et limites restent, et l'accès à un dossier de la machine attend
 
-00:06:30.635 --> 00:06:33.323
-Réservez-le aux actions que vous acceptez toutes.
+00:12:44.791 --> 00:12:45.936
+toujours une personne.
 
-00:06:34.433 --> 00:06:37.719
-Un rôle clair par agent : l'orchestrateur choisit d'après lui.
+00:12:46.486 --> 00:12:50.144
+Réservez-le aux actions que vous acceptez toutes : personne ne pourra
 
-00:06:38.039 --> 00:06:39.617
-Surveillez tours et budget.
+00:12:50.144 --> 00:12:50.992
+refuser à temps.
 
-00:06:39.937 --> 00:06:44.196
-Exigez un accord pour le sensible, ou interdisez l'outil dans la politique
+00:12:52.600 --> 00:12:58.450
+Donnez à chaque agent un rôle clair : l'orchestrateur choisit d'après lui.
 
-00:06:44.196 --> 00:06:44.887
-de l'espace.
+00:12:58.450 --> 00:13:01.059
+Un rôle vague, et il choisit mal.
 
-00:06:45.207 --> 00:06:48.193
-Les sous-agents restent possibles, s'ils sont autorisés.
+00:13:01.609 --> 00:13:03.779
+Limitez les tours et surveillez le budget.
+
+00:13:04.329 --> 00:13:09.025
+Faites confirmer le sensible. Un outil interdit dans la politique de
+
+00:13:09.025 --> 00:13:11.857
+l'espace le reste, même en mode autonome.
+
+00:13:12.407 --> 00:13:16.261
+Les agents appelés peuvent créer des sous-agents, si vous l'avez autorisé.
 

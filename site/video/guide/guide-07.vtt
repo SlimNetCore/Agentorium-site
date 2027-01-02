@@ -1,356 +1,539 @@
 WEBVTT
 
-00:00:01.100 --> 00:00:03.340
-Chapitre sept : exploiter et dépanner.
+00:00:01.100 --> 00:00:04.379
+Chapitre sept : exploiter et dépanner.
 
-00:00:03.660 --> 00:00:07.398
-Sauvegarder, mettre à jour, surveiller, mettre en service, puis résoudre
+00:00:04.929 --> 00:00:09.268
+Le logiciel est installé. Reste à le faire vivre : sauvegarder, mettre à
 
-00:00:07.398 --> 00:00:07.969
-les pannes.
+00:00:09.268 --> 00:00:13.427
+jour, surveiller, mettre en service, puis réparer quand quelque chose
 
-00:00:09.067 --> 00:00:13.262
-Une sauvegarde est une copie complète de la base. Sur un poste, elle se
+00:00:13.427 --> 00:00:13.849
+coince.
 
-00:00:13.262 --> 00:00:15.744
-fait à chaque démarrage, puis chaque jour.
+00:00:15.433 --> 00:00:19.581
+Que se passe-t-il si vos données s'abîment ? C'est là que sert la
 
-00:00:16.064 --> 00:00:19.905
-Une copie est aussi prise avant une mise à jour qui modifie la base, et
+00:00:19.581 --> 00:00:24.366
+sauvegarde, une copie complète de la base. Sur un poste, elle se fait toute
 
-00:00:19.905 --> 00:00:21.312
-avant chaque restauration.
+00:00:24.366 --> 00:00:28.769
+seule à chaque démarrage, puis chaque jour tant que l'application est
 
-00:00:22.400 --> 00:00:26.307
-Sauvegarder maintenant crée une copie jamais effacée toute seule : retirez
+00:00:28.769 --> 00:00:29.279
+ouverte.
 
-00:00:26.307 --> 00:00:27.627
-les anciennes du dossier.
+00:00:29.829 --> 00:00:34.418
+Une copie est aussi prise avant une mise à jour qui doit modifier la base,
 
-00:00:27.947 --> 00:00:31.950
-Une sauvegarde ne contient ni les clés, ni les données des outils maison,
+00:00:34.418 --> 00:00:38.759
+et avant chaque restauration. Vous gardez ainsi un chemin de retour au
 
-00:00:31.950 --> 00:00:34.965
-ni les fichiers produits par les exécutions, ni Docker.
+00:00:38.759 --> 00:00:40.185
+moment le plus délicat.
 
-00:00:35.285 --> 00:00:39.311
-Elle reste sur le même disque : copiez-la ailleurs. Une dernière copie de
+00:00:41.800 --> 00:00:46.186
+Vous pouvez aussi sauvegarder quand vous le voulez, par exemple avant un
 
-00:00:39.311 --> 00:00:41.131
-plus de trois jours est signalée.
+00:00:46.186 --> 00:00:50.695
+gros changement. Cette copie-là n'est jamais effacée toute seule, et aucun
 
-00:00:42.233 --> 00:00:46.770
-Avec la base PostgreSQL, rien n'est copié tout seul, même avant une mise à
+00:00:50.695 --> 00:00:55.081
+bouton ne la supprime. Pensez à retirer les anciennes depuis le dossier.
 
-00:00:46.770 --> 00:00:47.076
-jour.
+00:00:55.631 --> 00:00:59.652
+Attention, une sauvegarde ne contient pas tout. Ni les clés, ni les
 
-00:00:47.396 --> 00:00:51.411
-Planifiez vous-même la copie, par exemple chaque nuit, et sauvegardez aussi
+00:00:59.652 --> 00:01:03.914
+réglages des serveurs d'outils extérieurs, ni les données de vos outils
 
-00:00:51.411 --> 00:00:53.177
-le dossier de données du serveur.
+00:01:03.914 --> 00:01:07.695
+maison, ni les fichiers produits par les exécutions, ni Docker.
 
-00:00:54.267 --> 00:00:58.119
-Pour restaurer un poste, choisissez la copie, confirmez, puis quittez
+00:01:08.245 --> 00:01:12.998
+De plus, elle reste sur le même disque que la base : si le disque tombe,
 
-00:00:58.119 --> 00:01:00.240
-vraiment l'application et relancez-la.
+00:01:12.998 --> 00:01:17.752
+tout part ensemble. Copiez-la ailleurs. Et une dernière copie vieille de
 
-00:01:00.560 --> 00:01:04.734
-En arrière-plan, fermer la fenêtre ne suffit pas : passez par l'icône près
+00:01:17.752 --> 00:01:20.261
+plus de trois jours vous est signalée.
 
-00:01:04.734 --> 00:01:07.216
-de l'horloge. L'ancienne base est conservée.
+00:01:21.867 --> 00:01:26.732
+Certaines installations utilisent une autre base, appelée PostgreSQL. Dans
 
-00:01:07.536 --> 00:01:11.466
-Si l'application s'ouvre vide alors qu'une copie contient des données, un
+00:01:26.732 --> 00:01:31.532
+ce cas, changement important : rien n'est copié tout seul, pas même avant
 
-00:01:11.466 --> 00:01:13.189
-bandeau propose de la restaurer.
+00:01:31.532 --> 00:01:32.584
+une mise à jour.
 
-00:01:14.300 --> 00:01:18.361
-Sur un serveur, l'interface ne restaure pas : arrêtez-le et remplacez le
+00:01:33.134 --> 00:01:37.159
+C'est donc à vous de programmer la copie, par exemple chaque nuit.
 
-00:01:18.361 --> 00:01:19.996
-fichier de la base à la main.
+00:01:37.159 --> 00:01:41.611
+Sauvegardez aussi le dossier de données du serveur, qui n'est pas dans la
 
-00:01:20.316 --> 00:01:24.942
-Écartez aussi les deux fichiers voisins, terminés par wal et shm, qui
+00:01:41.611 --> 00:01:41.916
+base.
 
-00:01:24.942 --> 00:01:26.887
-abîmeraient la nouvelle base.
+00:01:43.500 --> 00:01:48.602
+Restaurer, c'est revenir à une copie. Sur un poste, choisissez-la,
 
-00:01:27.207 --> 00:01:31.361
-Avec PostgreSQL, arrêtez tous les serveurs et lancez la commande de
+00:01:48.602 --> 00:01:54.168
+confirmez, puis quittez l'application et relancez-la. La restauration se
 
-00:01:31.361 --> 00:01:35.825
-restauration, avec la clé maîtresse. L'ancien contenu est d'abord gardé.
+00:01:54.168 --> 00:01:55.559
+fait au démarrage.
 
-00:01:36.933 --> 00:01:41.047
-Rien ne se met à jour sans vous. Le plus simple : sauvegardez, quittez,
+00:01:56.109 --> 00:02:00.381
+Piège classique : si l'application tourne en arrière-plan, fermer la
 
-00:01:41.047 --> 00:01:42.843
-installez par-dessus, relancez.
+00:02:00.381 --> 00:02:05.029
+fenêtre ne la quitte pas. Passez par la petite icône près de l'horloge. Et
 
-00:01:43.163 --> 00:01:46.555
-Les données sont conservées et la base est mise à niveau toute seule.
+00:02:05.029 --> 00:02:07.793
+l'ancienne base est mise de côté, au cas où.
 
-00:01:46.875 --> 00:01:50.919
-Pour revenir en arrière, réinstallez l'ancienne version et restaurez la
+00:02:08.343 --> 00:02:12.788
+Autre cas rassurant : l'application s'ouvre vide, alors qu'une copie
 
-00:01:50.919 --> 00:01:52.571
-copie d'avant la mise à jour.
+00:02:12.788 --> 00:02:17.560
+contient vos données. Un bandeau vous le dit, et propose de la restaurer.
 
-00:01:52.891 --> 00:01:57.029
-Ce retour n'a pas été essayé de bout en bout : testez-le d'abord. Certains
+00:02:19.167 --> 00:02:23.920
+Sur un serveur d'équipe, l'interface ne restaure pas. Avec la base locale,
 
-00:01:57.029 --> 00:01:58.651
+00:02:23.920 --> 00:02:28.739
+il faut arrêter le serveur, mettre de côté le fichier de la base, et copier
+
+00:02:28.739 --> 00:02:30.345
+la sauvegarde à sa place.
+
+00:02:30.895 --> 00:02:35.889
+Mettez aussi de côté ses deux fichiers voisins, terminés par wal et shm,
+
+00:02:35.889 --> 00:02:40.744
+s'ils existent. Ils appartiennent à l'ancienne base, et abîmeraient la
+
+00:02:40.744 --> 00:02:41.369
+nouvelle.
+
+00:02:41.919 --> 00:02:46.156
+Avec PostgreSQL, arrêtez tous les serveurs, puis lancez la commande de
+
+00:02:46.156 --> 00:02:50.212
+restauration, avec les réglages habituels du serveur, clé maîtresse
+
+00:02:50.212 --> 00:02:53.239
+comprise. L'ancien contenu est d'abord enregistré.
+
+00:02:54.833 --> 00:03:00.147
+Rien ne se met à jour sans vous. Le chemin ordinaire tient en quatre
+
+00:03:00.147 --> 00:03:05.774
+gestes : sauvegardez, quittez, installez la nouvelle version par-dessus,
+
+00:03:05.774 --> 00:03:06.868
+puis relancez.
+
+00:03:07.418 --> 00:03:11.563
+Vos données sont rangées hors du dossier du programme, elles sont donc
+
+00:03:11.563 --> 00:03:15.589
+conservées. Et la base s'adapte toute seule à la nouvelle version, à
+
+00:03:15.589 --> 00:03:16.299
+l'ouverture.
+
+00:03:16.849 --> 00:03:20.711
+Et si la nouvelle version vous gêne ? Réinstallez l'ancienne, puis
+
+00:03:20.711 --> 00:03:23.754
+restaurez la copie prise juste avant la mise à jour.
+
+00:03:24.304 --> 00:03:29.185
+Soyez prudent : ce retour en arrière n'a pas été essayé de bout en bout.
+
+00:03:29.185 --> 00:03:33.523
+Testez-le sur un poste d'essai avant d'en avoir besoin. Certains
+
+00:03:33.523 --> 00:03:35.489
 changements ne se défont pas.
 
-00:01:59.767 --> 00:02:03.657
-Le nettoyage automatique est actif au départ : sept jours, et cinq
+00:03:37.100 --> 00:03:41.518
+Les agents produisent des fichiers, et ces fichiers finissent par prendre
 
-00:02:03.657 --> 00:02:06.487
-gigaoctets au plus pour les fichiers des agents.
+00:03:41.518 --> 00:03:45.815
+de la place. Un nettoyage automatique est donc actif dès le départ : il
 
-00:02:06.807 --> 00:02:11.340
-Il épargne les exécutions en cours ou épinglées, votre dossier personnalisé
+00:03:45.815 --> 00:03:48.539
+garde sept jours, et cinq gigaoctets au plus.
 
-00:02:11.340 --> 00:02:15.148
-et les espaces des instances. La trace reste dans l'historique.
+00:03:49.089 --> 00:03:53.381
+Il ne touche jamais aux exécutions en cours, ni à celles que vous avez
 
-00:02:15.468 --> 00:02:19.676
-L'historique est gardé entièrement tant que vous ne fixez pas de durée. Les
+00:03:53.381 --> 00:03:57.795
+épinglées, ni à votre dossier de travail personnalisé. Et même quand les
 
-00:02:19.676 --> 00:02:22.145
-journaux d'audit et d'activité durent un an.
+00:03:57.795 --> 00:04:02.209
+fichiers disparaissent, la trace de l'exécution reste dans l'historique.
 
-00:02:23.233 --> 00:02:27.541
-Sous Windows, l'espace libre est mesuré. Sous trois gigaoctets, lancer à la
+00:04:02.759 --> 00:04:07.386
+L'historique lui-même est gardé en entier tant que vous ne fixez pas de
 
-00:02:27.541 --> 00:02:28.460
-main est refusé.
+00:04:07.386 --> 00:04:12.144
+durée. Les journaux d'audit et d'activité, qui notent ce qui s'est passé,
 
-00:02:28.780 --> 00:02:32.906
-Mais une exécution planifiée ou déclenchée par courriel, Slack ou Teams
+00:04:12.144 --> 00:04:13.317
+sont gardés un an.
 
-00:02:32.906 --> 00:02:33.836
-part quand même.
+00:04:14.933 --> 00:04:19.278
+Un disque plein bloque tout. Sous Windows, la place libre est donc
 
-00:02:34.156 --> 00:02:38.479
-Le plus gros poste est souvent Docker : la plateforme le nettoie et rend la
+00:04:19.278 --> 00:04:24.150
+surveillée. En dessous de cinq gigaoctets, on vous prévient. En dessous de
 
-00:02:38.479 --> 00:02:41.303
-place à Windows. Un bouton le fait tout de suite.
+00:04:24.150 --> 00:04:27.836
+trois, vous ne pouvez plus lancer d'exécution à la main.
 
-00:02:42.400 --> 00:02:46.413
-Les budgets sont des budgets d'argent. Par exécution, un plafond en jetons
+00:04:28.386 --> 00:04:33.122
+Mais retenez cette exception : une exécution programmée, ou déclenchée par
 
-00:02:46.413 --> 00:02:49.504
-ou en coût : le suivi prévient à quatre-vingts pour cent.
+00:04:33.122 --> 00:04:36.513
+un courriel, par Slack ou par Teams, part quand même.
 
-00:02:49.824 --> 00:02:54.484
-Au-delà, l'exécution s'arrête au prochain contrôle et peut être reprise. En
+00:04:37.063 --> 00:04:41.209
+Souvent, le plus gros occupant est Docker, qui fait tourner certains
 
-00:02:54.484 --> 00:02:57.653
-équipe, un budget mensuel par membre et par groupe.
+00:04:41.209 --> 00:04:45.782
+outils. La plateforme fait son ménage et rend la place à Windows. Un bouton
 
-00:02:58.767 --> 00:03:03.123
-Le bilan de santé essaie tout ce dont la plateforme dépend, sans consommer
+00:04:45.782 --> 00:04:47.794
+permet de le faire tout de suite.
 
-00:03:03.123 --> 00:03:06.596
-de jeton : modèles, Docker, connexions, stockage et disque.
+00:04:49.400 --> 00:04:54.285
+Autre ressource à surveiller : l'argent. Les modèles se paient à l'usage,
 
-00:03:06.916 --> 00:03:11.134
-Chaque ligne dit : fonctionne, sans objet, à surveiller ou en panne, avec
+00:04:54.285 --> 00:04:59.036
+alors vous pouvez plafonner chaque exécution, en coût ou en jetons, ces
 
-00:03:11.134 --> 00:03:12.463
-la réparation possible.
+00:04:59.036 --> 00:05:03.787
+petits morceaux de texte que l'on compte. À quatre-vingts pour cent, le
 
-00:03:13.567 --> 00:03:18.195
-Le bouton Anomalies se met à jour chaque minute : serveur MCP muet, modèle
+00:05:03.787 --> 00:05:05.125
+suivi vous prévient.
 
-00:03:18.195 --> 00:03:22.697
-inutilisable, dossier inaccessible, droits manquants, incidents récents.
+00:05:05.675 --> 00:05:10.483
+Au-delà, l'exécution s'arrête au contrôle suivant, et vous pourrez la
 
-00:03:23.017 --> 00:03:26.828
-Selon le cas, vous revérifiez, demandez à l'Assistant de corriger, ou
+00:05:10.483 --> 00:05:15.430
+reprendre. En équipe, il existe en plus un budget par mois, pour chaque
 
-00:03:26.828 --> 00:03:27.988
-marquez comme traité.
+00:05:15.430 --> 00:05:17.102
+membre et chaque groupe.
 
-00:03:28.308 --> 00:03:32.128
-L'application tient aussi un fichier journal, qui ne contient jamais le
+00:05:18.700 --> 00:05:24.167
+Quelque chose ne marche pas, mais quoi ? Le bilan de santé essaie un par un
 
-00:03:32.128 --> 00:03:33.257
-contenu des requêtes.
+00:05:24.167 --> 00:05:29.343
+les éléments dont la plateforme a besoin : les modèles, les outils, les
 
-00:03:34.367 --> 00:03:38.948
-Avec la base locale, une exécution coupée par la fermeture passe en échec,
+00:05:29.343 --> 00:05:33.935
+connexions, le stockage, le disque. Il ne consomme aucun jeton.
 
-00:03:38.948 --> 00:03:40.681
-et rien ne repart tout seul.
+00:05:34.485 --> 00:05:39.339
+Chaque ligne reçoit un verdict clair : fonctionne, sans objet, à
 
-00:03:41.001 --> 00:03:45.274
-Avec PostgreSQL et plusieurs serveurs, un autre la reprend, jusqu'à trois
+00:05:39.339 --> 00:05:44.799
+surveiller, ou en panne. Et quand c'est possible, la réparation vous est
 
-00:03:45.274 --> 00:03:45.567
-fois.
+00:05:44.799 --> 00:05:46.468
+proposée juste à côté.
 
-00:03:45.887 --> 00:03:50.329
-Reprendre relance les agents non terminés. Rejouer n'est qu'une animation :
+00:05:48.067 --> 00:05:52.496
+Le bouton Anomalies, en haut de la fenêtre, veille pendant que vous
 
-00:03:50.329 --> 00:03:51.455
-rien n'est exécuté.
+00:05:52.496 --> 00:05:57.191
+travaillez. Chaque minute, il vérifie et signale par exemple un service
 
-00:03:52.567 --> 00:03:56.788
-Désinstaller retire le programme, mais, d'après le code, ni les données, ni
+00:05:57.191 --> 00:06:01.753
+d'outils muet, un modèle inutilisable, un dossier inaccessible ou des
 
-00:03:56.788 --> 00:03:59.884
-les clés, ni Docker. Ces étapes n'ont pas été essayées.
+00:06:01.753 --> 00:06:02.877
+droits manquants.
 
-00:04:00.204 --> 00:04:03.931
-Retirer les données ou le moteur est définitif : gardez d'abord vos
+00:06:03.427 --> 00:06:07.478
+Selon le cas, vous demandez une nouvelle vérification, vous laissez
 
-00:04:03.931 --> 00:04:04.599
-sauvegardes.
+00:06:07.478 --> 00:06:11.288
+l'Assistant corriger, ou vous marquez le problème comme traité.
 
-00:04:05.700 --> 00:04:10.038
-Avant de remettre la plateforme, déroulez une liste. Vérifiez le poste, le
+00:06:11.838 --> 00:06:16.141
+L'application tient aussi son propre journal, un fichier où elle note ce
 
-00:04:10.038 --> 00:04:13.849
-réseau, le proxy, et prévenez que les paquets ne sont pas signés.
+00:06:16.141 --> 00:06:19.728
+qu'elle fait. Il ne contient jamais le contenu des requêtes.
 
-00:04:14.169 --> 00:04:18.011
-Installez, et pour une équipe, rangez en lieu sûr le jeton, la clé
+00:06:21.333 --> 00:06:25.796
+Que devient un travail interrompu ? Avec la base locale, une exécution
 
-00:04:18.011 --> 00:04:19.524
-maîtresse et la clé d'API.
+00:06:25.796 --> 00:06:30.323
+coupée par la fermeture de l'application passe en échec. Rien ne repart
 
-00:04:19.844 --> 00:04:24.253
-Puis réglez un fournisseur testé, le dossier de travail, un coût maximal et
+00:06:30.323 --> 00:06:30.960
+tout seul.
 
-00:04:24.253 --> 00:04:25.135
-les connexions.
+00:06:31.510 --> 00:06:36.427
+Avec PostgreSQL et plusieurs serveurs, si l'un tombe, un autre reprend son
 
-00:04:26.233 --> 00:04:30.830
-Côté sécurité, décidez les garde-fous, les programmes permis, le conteneur,
+00:06:36.427 --> 00:06:41.145
+exécution. Après trois reprises sans résultat, elle n'est plus relancée
 
-00:04:30.830 --> 00:04:32.975
-le web, les rôles et la mention IA.
+00:06:41.145 --> 00:06:41.543
+seule.
 
-00:04:33.295 --> 00:04:37.305
-Côté exploitation, faites une sauvegarde hors du poste, essayez une
+00:06:42.093 --> 00:06:46.550
+Plusieurs boutons s'offrent à vous. Reprendre relance seulement les agents
 
-00:04:37.305 --> 00:04:39.759
-restauration, et désignez qui met à jour.
+00:06:46.550 --> 00:06:51.066
+qui n'avaient pas fini. Relancer à l'identique crée une nouvelle exécution.
 
-00:04:40.079 --> 00:04:44.105
-En recette, faites tourner un pipeline sur les données du client, avec une
+00:06:51.066 --> 00:06:55.342
+Relancer à partir d'ici repart d'un agent corrigé. Rejouer n'est qu'une
 
-00:04:44.105 --> 00:04:47.097
-validation, et vérifiez qu'aucun voyant n'est en panne.
+00:06:55.342 --> 00:06:55.944
+animation.
 
-00:04:48.200 --> 00:04:52.147
-Un problème ? Commencez par le bilan de santé, puis le bouton Anomalies.
+00:06:57.533 --> 00:07:02.714
+Désinstaller retire le programme. Mais, d'après le code, les données, les
 
-00:04:52.467 --> 00:04:55.795
-Ils trouvent la plupart des causes et proposent la réparation.
+00:07:02.714 --> 00:07:07.895
+clés et le moteur Docker restent sur la machine. Ces étapes n'ont pas été
 
-00:04:56.900 --> 00:05:01.239
-Windows avertit au lancement de l'installateur : le paquet n'est pas signé.
+00:07:07.895 --> 00:07:09.882
+essayées sur un paquet réel.
 
-00:05:01.239 --> 00:05:03.727
-Demandez l'accord de votre équipe sécurité.
+00:07:10.432 --> 00:07:14.954
+Si vous retirez aussi les données ou le moteur, c'est définitif. Copiez
 
-00:05:04.047 --> 00:05:08.584
-Sans Internet, installez d'abord WebView2, le composant d'affichage de
+00:07:14.954 --> 00:07:17.055
+d'abord vos sauvegardes ailleurs.
 
-00:05:08.584 --> 00:05:09.103
-Windows.
+00:07:18.667 --> 00:07:23.155
+Avant de confier la plateforme à ses utilisateurs, déroulez une liste de
 
-00:05:09.423 --> 00:05:13.016
-Application vide ? Suivez le bandeau, ou regardez le dossier des
+00:07:23.155 --> 00:07:27.830
+contrôle. D'abord le terrain : le poste convient-il, le réseau joint-il les
 
-00:05:13.016 --> 00:05:13.689
-sauvegardes.
+00:07:27.830 --> 00:07:32.319
+fournisseurs, le proxy fonctionne-t-il ? Et prévenez la sécurité que les
 
-00:05:14.800 --> 00:05:19.117
-Un serveur ouvert au réseau refuse de démarrer sans clé d'API. Les autres
+00:07:32.319 --> 00:07:34.002
+paquets ne sont pas signés.
 
-00:05:19.117 --> 00:05:21.541
-messages disent quelle variable corriger.
+00:07:34.552 --> 00:07:39.751
+Installez ensuite. Pour une équipe, rangez en lieu sûr le jeton
 
-00:05:22.633 --> 00:05:26.632
-Le cas le plus courant : la clé manque ou est refusée. Saisissez-la,
+00:07:39.751 --> 00:07:45.610
+d'installation, la clé maîtresse et la clé d'API. Sans eux, vous seriez
 
-00:05:26.632 --> 00:05:29.161
-vérifiez-la, ou passez sur un modèle local.
+00:07:45.610 --> 00:07:47.013
+bloqué plus tard.
 
-00:05:29.481 --> 00:05:33.332
-Un modèle interdit par la politique doit y être ajouté. Et si le
+00:07:47.563 --> 00:07:52.642
+Puis configurez : au moins un fournisseur de modèles, testé, le dossier de
 
-00:05:33.332 --> 00:05:36.521
-fournisseur est saturé, la plateforme réessaie seule.
+00:07:52.642 --> 00:07:57.103
+travail, un coût maximal par exécution, et les connexions utiles.
 
-00:05:37.633 --> 00:05:41.580
-Avec Claude Code, les pannes viennent d'un outil absent, non connecté, ou
+00:07:58.700 --> 00:08:03.874
+Vient la sécurité. Décidez ce qui doit être masqué, quels programmes sont
 
-00:05:41.580 --> 00:05:43.201
-d'un nom de modèle trop court.
+00:08:03.874 --> 00:08:09.119
+permis, s'il faut un conteneur et l'accès au web, qui a quel rôle, et s'il
 
-00:05:44.300 --> 00:05:48.783
-Si le moteur Docker manque, installez-le depuis le bilan de santé. S'il ne
+00:08:09.119 --> 00:08:12.238
+faut signaler qu'une réponse vient d'une IA.
 
-00:05:48.783 --> 00:05:50.721
-répond plus, redémarrez Windows.
+00:08:12.788 --> 00:08:17.862
+Côté exploitation, faites une sauvegarde rangée hors du poste, essayez au
 
-00:05:51.833 --> 00:05:55.439
-Un programme installé mais refusé doit être ajouté à la liste.
+00:08:17.862 --> 00:08:22.449
+moins une restauration, et désignez la personne qui mettra à jour.
 
-00:05:55.759 --> 00:05:59.620
-Un agent qui n'a aucun outil a souvent perdu son dossier de travail.
+00:08:22.999 --> 00:08:27.194
+Enfin, la recette, c'est l'essai grandeur nature. Faites tourner un
 
-00:06:00.733 --> 00:06:04.565
-Les arrêts les plus fréquents : disque presque plein, budget atteint,
+00:08:27.194 --> 00:08:31.389
+pipeline sur les données du client, avec une validation humaine, et
 
-00:06:04.565 --> 00:06:08.285
-application fermée. Dans les deux derniers cas, utilisez Reprendre.
+00:08:31.389 --> 00:08:33.894
+vérifiez qu'aucun voyant n'est en panne.
 
-00:06:09.400 --> 00:06:13.438
-Une boucle sans fin attend un mot-clé que personne n'écrit : demandez-le
+00:08:35.500 --> 00:08:40.064
+Et maintenant, le dépannage. Avant de chercher au hasard, faites toujours
 
-00:06:13.438 --> 00:06:14.392
-dans la consigne.
+00:08:40.064 --> 00:08:44.504
+les deux mêmes gestes : lancez le bilan de santé, puis ouvrez le bouton
 
-00:06:14.712 --> 00:06:18.578
-Une revue qui échoue en fin de limite, c'est voulu : une boucle garde le
+00:08:44.504 --> 00:08:45.129
+Anomalies.
 
-00:06:18.578 --> 00:06:19.491
-dernier résultat.
+00:08:45.679 --> 00:08:49.989
+Ils trouvent la plupart des causes, et proposent la réparation. Les
 
-00:06:20.600 --> 00:06:24.917
-Si l'Assistant ne construit rien, prenez un modèle plus capable. S'il est
+00:08:49.989 --> 00:08:53.462
+tableaux qui suivent couvrent les cas les plus connus.
 
-00:06:24.917 --> 00:06:27.341
-indisponible, un pipeline vous est caché.
+00:08:55.067 --> 00:08:59.473
+Premier cas : Windows vous met en garde au lancement de l'installateur.
 
-00:06:27.661 --> 00:06:31.805
-Une restauration sans effet ? L'application tourne encore en arrière-plan.
+00:08:59.473 --> 00:09:03.755
+C'est parce que le paquet n'est pas signé. Demandez l'accord de votre
 
-00:06:31.805 --> 00:06:34.829
-Après un changement de machine, ressaisissez les clés.
+00:09:03.755 --> 00:09:05.928
+équipe sécurité avant de continuer.
 
-00:06:35.933 --> 00:06:39.991
-Depuis Anomalies, exportez les erreurs des trente derniers jours ; en
+00:09:06.478 --> 00:09:10.703
+Le poste n'a pas Internet et l'installation échoue ? Installez d'abord
 
-00:06:39.991 --> 00:06:42.461
-équipe, c'est réservé aux administrateurs.
+00:09:10.703 --> 00:09:14.869
+WebView2, le composant qui permet à Windows d'afficher l'application.
 
-00:06:42.781 --> 00:06:47.464
-Pour obtenir de l'aide, écrivez-nous depuis la page Contact du site, avec
+00:09:15.419 --> 00:09:20.134
+Et si l'application s'ouvre vide, pas de panique. Suivez le bandeau en haut
 
-00:06:47.464 --> 00:06:52.083
-la version, le système, cet export et le journal, sans aucune clé d'API.
+00:09:20.134 --> 00:09:23.843
+de la fenêtre, ou regardez dans le dossier des sauvegardes.
+
+00:09:25.433 --> 00:09:30.587
+Côté serveur, un refus de démarrer est souvent une protection. Par exemple,
+
+00:09:30.587 --> 00:09:35.604
+un serveur ouvert au réseau refuse de démarrer sans clé d'API. Les autres
+
+00:09:35.604 --> 00:09:40.758
+messages indiquent eux aussi ce qu'il faut corriger : le port, le jeton, la
+
+00:09:40.758 --> 00:09:42.476
+clé maîtresse ou la base.
+
+00:09:44.067 --> 00:09:48.696
+Avec les modèles, la panne la plus fréquente est une clé absente ou
+
+00:09:48.696 --> 00:09:53.809
+refusée. Saisissez-la, vérifiez-la, ainsi que l'adresse du proxy s'il y en
+
+00:09:53.809 --> 00:09:56.780
+a un. Ou confiez l'agent à un modèle local.
+
+00:09:57.330 --> 00:10:01.672
+Un modèle refusé par la politique de l'espace doit y être ajouté. Un nom
+
+00:10:01.672 --> 00:10:06.014
+absent de la liste peut se saisir à la main. Et quand le fournisseur est
+
+00:10:06.014 --> 00:10:08.608
+saturé, la plateforme réessaie toute seule.
+
+00:10:10.200 --> 00:10:14.760
+Vous utilisez Claude Code ? Les pannes viennent alors le plus souvent de
+
+00:10:14.760 --> 00:10:19.321
+trois choses : l'outil n'est pas installé, il n'est pas connecté à votre
+
+00:10:19.321 --> 00:10:23.628
+compte, ou le nom du modèle est trop court. Utilisez le nom complet.
+
+00:10:25.233 --> 00:10:30.659
+Le moteur Docker fait tourner les outils maison. S'il manque, installez-le
+
+00:10:30.659 --> 00:10:36.012
+depuis le bilan de santé. Si le message dit que WSL, la partie de Windows
+
+00:10:36.012 --> 00:10:40.045
+qui l'héberge, ne répond plus, redémarrez l'ordinateur.
+
+00:10:41.633 --> 00:10:46.020
+Un programme est bien installé, mais l'agent se le voit refuser ? C'est
+
+00:10:46.020 --> 00:10:50.407
+qu'il n'est pas dans la liste autorisée. Ajoutez-le dans les programmes
+
+00:10:50.407 --> 00:10:50.901
+ajoutés.
+
+00:10:51.451 --> 00:10:56.607
+Un agent dit n'avoir aucun outil ? Souvent, son dossier de travail n'existe
+
+00:10:56.607 --> 00:11:01.625
+pas sur ce poste, par exemple après un import. Les anomalies vous donnent
+
+00:11:01.625 --> 00:11:03.068
+le chemin à corriger.
+
+00:11:04.667 --> 00:11:09.471
+Une exécution qui s'arrête a souvent une cause simple : disque presque
+
+00:11:09.471 --> 00:11:14.550
+plein, budget de l'exécution atteint, ou application fermée. Dans ces deux
+
+00:11:14.550 --> 00:11:19.218
+derniers cas, Reprendre la relance, après avoir relevé le plafond si
+
+00:11:19.218 --> 00:11:23.611
+besoin. Le budget du mois, lui, se règle avec un administrateur.
+
+00:11:25.200 --> 00:11:29.473
+Une boucle, c'est deux agents qui se renvoient le travail jusqu'à un mot
+
+00:11:29.473 --> 00:11:33.806
+convenu. Si elle ne s'arrête jamais, c'est que ce mot n'est jamais écrit.
+
+00:11:33.806 --> 00:11:36.180
+Demandez-le clairement dans la consigne.
+
+00:11:36.730 --> 00:11:41.563
+Une revue qui échoue à la limite de tours, en revanche, c'est voulu. Si
+
+00:11:41.563 --> 00:11:46.260
+vous préférez garder le dernier résultat, utilisez plutôt une boucle.
+
+00:11:47.867 --> 00:11:53.143
+L'Assistant ne construit rien ? Essayez un modèle plus capable, et décrivez
+
+00:11:53.143 --> 00:11:58.350
+les rôles et les liens. Il se dit indisponible ? C'est qu'un pipeline vous
+
+00:11:58.350 --> 00:12:01.235
+est caché : voyez avec un administrateur.
+
+00:12:01.785 --> 00:12:06.488
+Une restauration reste sans effet ? L'application tourne sans doute encore
+
+00:12:06.488 --> 00:12:10.938
+en arrière-plan. Et sur une autre machine, les agents n'ont plus leurs
+
+00:12:10.938 --> 00:12:12.909
+clés : saisissez-les à nouveau.
+
+00:12:14.500 --> 00:12:18.764
+Et si rien de tout cela ne suffit ? Depuis les anomalies, exportez les
+
+00:12:18.764 --> 00:12:23.149
+erreurs des trente derniers jours. En équipe, cet export est réservé aux
+
+00:12:23.149 --> 00:12:24.124
+administrateurs.
+
+00:12:24.674 --> 00:12:29.501
+Écrivez-nous ensuite depuis la page Contact du site. Joignez la version, le
+
+00:12:29.501 --> 00:12:34.135
+système, cet export et un extrait du journal. Et ne mettez jamais de clé
+
+00:12:34.135 --> 00:12:35.744
+d'API dans votre message.
 

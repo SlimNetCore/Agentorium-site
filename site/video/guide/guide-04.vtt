@@ -1,203 +1,314 @@
 WEBVTT
 
-00:00:01.100 --> 00:00:05.038
-Chapitre quatre : les réglages à faire avant de confier la plateforme à
+00:00:01.100 --> 00:00:05.400
+Chapitre quatre. Avant de confier la plateforme à d'autres personnes,
 
-00:00:05.038 --> 00:00:05.537
-d'autres.
+00:00:05.400 --> 00:00:10.073
+quelques réglages méritent votre attention, surtout pour fixer jusqu'où les
 
-00:00:05.857 --> 00:00:09.833
-Nous suivons l'écran des réglages, des modèles jusqu'à la vérification
+00:00:10.073 --> 00:00:11.382
+agents peuvent aller.
 
-00:00:09.833 --> 00:00:10.231
-finale.
+00:00:11.932 --> 00:00:15.352
+Nous parcourons les réglages dans l'ordre, des modèles jusqu'à la
 
-00:00:11.333 --> 00:00:15.237
-Tout se trouve dans Connecteurs et Paramètres, avec un champ de recherche.
+00:00:15.352 --> 00:00:16.036
+vérification.
 
-00:00:15.557 --> 00:00:17.755
-Les rubriques sont rangées en cinq groupes.
+00:00:17.633 --> 00:00:21.381
+Tout se trouve dans Connecteurs et Paramètres. Un champ de recherche
 
-00:00:18.075 --> 00:00:22.171
-Sur un espace d'équipe, ces réglages sont réservés aux administrateurs.
+00:00:21.381 --> 00:00:23.255
+retrouve une rubrique par son nom.
 
-00:00:23.267 --> 00:00:27.238
-Dans Fournisseurs et clés, saisissez la clé, enregistrez, puis testez la
+00:00:23.805 --> 00:00:28.512
+Les rubriques sont rangées en cinq groupes : les modèles d'intelligence
 
-00:00:27.238 --> 00:00:27.789
-connexion.
+00:00:28.512 --> 00:00:33.417
+artificielle, les connexions vers vos autres outils, les agents, l'espace,
 
-00:00:28.109 --> 00:00:32.483
-L'URL du proxy, facultative, fait passer par une passerelle interne.
+00:00:33.417 --> 00:00:35.206
+et l'application elle-même.
 
-00:00:32.803 --> 00:00:35.896
-Si un modèle manque, le crayon permet d'écrire son nom.
+00:00:35.756 --> 00:00:40.081
+Si vous travaillez sur un serveur d'équipe, ne soyez pas surpris de ne pas
 
-00:00:37.000 --> 00:00:41.945
-Anthropic, OpenAI et Gemini demandent une clé. Ollama ne demande rien, son
+00:00:40.081 --> 00:00:43.529
+tout voir : ces réglages sont réservés aux administrateurs.
 
-00:00:41.945 --> 00:00:44.083
-adresse locale est déjà remplie.
+00:00:45.133 --> 00:00:50.069
+Sans modèle, les agents ne peuvent rien faire. Dans Fournisseurs et clés,
 
-00:00:44.403 --> 00:00:48.577
-Claude Code ne se règle pas ici : l'outil doit être installé et connecté
+00:00:50.069 --> 00:00:55.139
+saisissez la clé, enregistrez, puis testez la connexion pour savoir tout de
 
-00:00:48.577 --> 00:00:49.331
-sur le poste.
+00:00:55.139 --> 00:00:56.829
+suite si elle fonctionne.
 
-00:00:49.651 --> 00:00:53.695
-Azure veut la clé et l'adresse de la ressource. Amazon veut la clé et la
+00:00:57.379 --> 00:01:01.566
+Votre entreprise passe par une passerelle à elle ? Indiquez son adresse
 
-00:00:53.695 --> 00:00:54.088
-région.
+00:01:01.566 --> 00:01:05.695
+dans le champ du proxy. Il est facultatif, et elle remplacera celle du
 
-00:00:54.408 --> 00:00:58.355
-Google Vertex veut le fichier du compte de service et l'emplacement.
+00:01:05.695 --> 00:01:06.402
+fournisseur.
 
-00:00:59.467 --> 00:01:02.283
-Ollama permet aussi de télécharger un modèle ici.
+00:01:06.952 --> 00:01:10.953
+Vous ne trouvez pas un modèle dans la liste ? Le petit crayon vous permet
 
-00:01:02.603 --> 00:01:04.672
-Claude Code rappelle comment se connecter.
+00:01:10.953 --> 00:01:12.432
+d'écrire son nom à la main.
 
-00:01:04.992 --> 00:01:07.147
-Azure exige l'adresse de la ressource.
+00:01:14.033 --> 00:01:19.203
+Chaque fournisseur demande des informations différentes. Pour Anthropic,
 
-00:01:07.467 --> 00:01:09.515
-Amazon Bedrock demande la région.
+00:01:19.203 --> 00:01:24.013
+OpenAI et Gemini, une clé suffit. Pour Ollama, qui tourne sur votre
 
-00:01:10.600 --> 00:01:14.461
-Le dossier de travail est l'endroit où les agents lisent et écrivent leurs
+00:01:24.013 --> 00:01:27.890
+machine, rien à saisir : son adresse est déjà remplie.
 
-00:01:14.461 --> 00:01:14.931
-fichiers.
+00:01:28.440 --> 00:01:32.308
+Claude Code ne se règle pas sur cet écran. Il faut que l'outil soit
 
-00:01:15.251 --> 00:01:19.396
-Champ vide, ils utilisent le dossier de l'application. Pour travailler sur
+00:01:32.308 --> 00:01:35.310
+installé sur le poste, et que vous y soyez connecté.
 
-00:01:19.396 --> 00:01:21.693
-un projet existant, indiquez son dossier.
+00:01:35.860 --> 00:01:41.032
+Avec Azure, donnez la clé et l'adresse de votre ressource, et comme nom de
 
-00:01:22.013 --> 00:01:26.011
-Gardez un sous-dossier par exécution : deux exécutions lancées en même
+00:01:41.032 --> 00:01:46.064
+modèle celui du déploiement. Avec Amazon, donnez la clé et la région, la
 
-00:01:26.011 --> 00:01:27.496
-temps ne se mélangent pas.
+00:01:46.064 --> 00:01:48.091
+zone géographique du service.
 
-00:01:27.816 --> 00:01:31.507
-Un dossier sur un chemin réseau ne peut pas servir avec Docker.
+00:01:48.641 --> 00:01:52.763
+Enfin, Google Vertex demande le fichier d'un compte de service et
 
-00:01:32.600 --> 00:01:35.953
-Docker ne sert qu'aux outils maison, aux tests et aux commandes en
+00:01:52.763 --> 00:01:53.651
+l'emplacement.
 
-00:01:35.953 --> 00:01:36.461
-conteneur.
+00:01:55.267 --> 00:01:58.647
+Pour Ollama, le même écran permet aussi de télécharger un modèle.
 
-00:01:36.781 --> 00:01:41.922
-Sous Windows, le bilan de santé propose de l'installer, avec l'accord d'un
+00:01:59.197 --> 00:02:04.068
+Pour Claude Code, aucun champ à remplir : l'écran vous rappelle comment
 
-00:01:41.922 --> 00:01:44.632
-administrateur si WSL n'est pas activé.
+00:02:04.068 --> 00:02:05.097
+vous connecter.
 
-00:01:44.952 --> 00:01:48.600
-Après un éventuel redémarrage, l'installation reprend seule.
+00:02:05.647 --> 00:02:09.890
+Pour Azure, le champ à ne pas oublier est l'adresse de la ressource.
 
-00:01:48.920 --> 00:01:52.575
-Comptez environ cinq cents mégaoctets. Le moteur s'arrête avec
+00:02:10.440 --> 00:02:15.103
+Et Amazon Bedrock demande la région. Laissée vide, c'est une région des
 
-00:01:52.575 --> 00:01:53.400
-l'application.
+00:02:15.103 --> 00:02:15.826
+États-Unis.
 
-00:01:54.500 --> 00:01:57.892
-Au départ, les agents ne lancent qu'une liste de base de programmes.
+00:02:17.433 --> 00:02:22.107
+Deuxième réglage : où les agents rangent-ils leur travail ? C'est le
 
-00:01:58.212 --> 00:02:01.647
-Les conteneurs, Docker, les tests et l'accès web sont éteints.
+00:02:22.107 --> 00:02:27.193
+dossier de travail. Ils y lisent et y écrivent leurs fichiers, par exemple
 
-00:02:01.967 --> 00:02:05.935
-Le masquage des secrets est actif, celui des données personnelles éteint.
+00:02:27.193 --> 00:02:29.530
+le rapport que vous leur demandez.
 
-00:02:06.255 --> 00:02:10.201
-Décidez au minimum des programmes, du web et des données personnelles.
+00:02:30.080 --> 00:02:35.147
+Champ vide, ils utilisent le dossier de l'application. Pour un projet qui
 
-00:02:11.300 --> 00:02:14.820
-Dans Programmes et Docker, vous ajoutez un programme par son nom.
+00:02:35.147 --> 00:02:37.507
+existe déjà, indiquez son dossier.
 
-00:02:15.140 --> 00:02:19.033
-L'accès aux dossiers garde les demandes, et permet d'étiqueter un dossier
+00:02:38.057 --> 00:02:42.003
+Gardez l'option d'un sous-dossier par exécution. Si deux personnes lancent
 
-00:02:19.033 --> 00:02:19.513
+00:02:42.003 --> 00:02:45.256
+un travail en même temps, leurs fichiers ne se mélangent pas.
+
+00:02:45.806 --> 00:02:50.218
+Un cas à éviter : un dossier placé sur un chemin réseau ne peut pas être
+
+00:02:50.218 --> 00:02:51.443
+utilisé avec Docker.
+
+00:02:53.033 --> 00:02:57.230
+Troisième réglage, que vous pouvez peut-être sauter. Docker ne sert qu'aux
+
+00:02:57.230 --> 00:03:00.349
+outils maison, aux tests et aux commandes en conteneur.
+
+00:03:00.899 --> 00:03:05.940
+Vous en avez besoin, sous Windows ? Le bilan de santé vous propose un
+
+00:03:05.940 --> 00:03:11.199
+bouton pour l'installer. Si WSL, la fonction Linux de Windows, n'est pas
+
+00:03:11.199 --> 00:03:15.217
+activé, Windows demandera l'accord d'un administrateur.
+
+00:03:15.767 --> 00:03:19.780
+Il se peut que Windows réclame un redémarrage. Ne recommencez pas tout :
+
+00:03:19.780 --> 00:03:23.513
+l'installation reprend seule au lancement suivant de l'application.
+
+00:03:24.063 --> 00:03:28.538
+Comptez quelques minutes et environ cinq cents mégaoctets. Ensuite, le
+
+00:03:28.538 --> 00:03:32.885
+moteur démarre quand on en a besoin, et s'arrête avec l'application.
+
+00:03:34.500 --> 00:03:39.044
+Quatrième réglage, le plus important pour dormir tranquille : ce que les
+
+00:03:39.044 --> 00:03:43.778
+agents ont le droit de faire. Au départ, ils ne peuvent lancer qu'une liste
+
+00:03:43.778 --> 00:03:46.618
+de base de programmes. Tout autre est refusé.
+
+00:03:47.168 --> 00:03:51.423
+Les commandes en conteneur, l'usage de Docker, les tests à l'écart et
+
+00:03:51.423 --> 00:03:54.939
+l'accès au web sont éteints. C'est à vous de les allumer.
+
+00:03:55.489 --> 00:04:00.263
+Le masquage des secrets, comme les mots de passe, est actif. Celui des
+
+00:04:00.263 --> 00:04:04.901
+données personnelles, comme les coordonnées d'un client, est éteint.
+
+00:04:05.451 --> 00:04:09.716
+Avant d'ouvrir la plateforme, prenez au moins trois décisions : quels
+
+00:04:09.716 --> 00:04:14.290
+programmes ajouter, faut-il l'accès au web, et faut-il masquer les données
+
+00:04:14.290 --> 00:04:15.156
+personnelles ?
+
+00:04:16.767 --> 00:04:21.562
+Concrètement, où cela se passe-t-il ? Dans Programmes et Docker, vous
+
+00:04:21.562 --> 00:04:25.106
+autorisez un programme de plus en écrivant son nom.
+
+00:04:25.656 --> 00:04:29.231
+La rubrique d'accès aux dossiers garde les demandes des agents, qui
+
+00:04:29.231 --> 00:04:32.913
+attendent votre réponse. Vous pouvez aussi y marquer un dossier comme
+
+00:04:32.913 --> 00:04:33.394
 sensible.
 
-00:02:19.833 --> 00:02:24.148
-L'accès web s'active d'un interrupteur. La recherche demande en plus une
+00:04:33.944 --> 00:04:37.783
+L'accès au web s'active d'un simple interrupteur. Pour que les agents
 
-00:02:24.148 --> 00:02:25.167
-clé Brave Search.
+00:04:37.783 --> 00:04:41.678
+puissent en plus faire des recherches, il faut une clé du moteur Brave
 
-00:02:26.267 --> 00:02:30.222
-Quatre pipelines tournent en même temps au plus, les autres attendent. Ce
+00:04:41.678 --> 00:04:42.068
+Search.
 
-00:02:30.222 --> 00:02:32.389
-nombre s'applique au prochain démarrage.
+00:04:43.667 --> 00:04:48.283
+Cinquième réglage : les limites. Par défaut, quatre pipelines au plus
 
-00:02:32.709 --> 00:02:36.920
-Les jetons, les morceaux de texte comptés par les modèles, et le coût par
+00:04:48.283 --> 00:04:52.832
+tournent en même temps, et les suivants attendent leur tour. Si vous
 
-00:02:36.920 --> 00:02:38.939
-exécution sont illimités au départ.
+00:04:52.832 --> 00:04:56.646
+changez ce nombre, il s'appliquera au prochain démarrage.
 
-00:02:39.259 --> 00:02:43.355
-Si une limite est dépassée, l'exécution s'arrête, et peut être reprise.
+00:04:57.196 --> 00:05:01.793
+Les modèles comptent le texte en petits morceaux appelés jetons. Au départ,
 
-00:02:43.675 --> 00:02:47.540
-Après huit répétitions du même appel, la plateforme intervient. Les
+00:05:01.793 --> 00:05:05.348
+ni leur nombre ni le coût d'une exécution ne sont limités.
 
-00:02:47.540 --> 00:02:50.885
-sous-agents sont limités à deux niveaux, quatre à la fois.
+00:05:05.898 --> 00:05:11.109
+Si vous fixez une limite et qu'elle est dépassée, l'exécution s'arrête. Le
 
-00:02:52.000 --> 00:02:55.965
-Avant d'ouvrir la plateforme à d'autres, fixez un coût maximal par
+00:05:11.109 --> 00:05:14.701
+travail n'est pas perdu : vous pouvez la reprendre.
 
-00:02:55.965 --> 00:02:56.565
-exécution.
+00:05:15.251 --> 00:05:19.937
+Et pour éviter qu'un agent tourne en rond, la plateforme intervient après
 
-00:02:56.885 --> 00:03:00.661
-C'est le garde-fou le plus simple contre une exécution qui s'emballe.
+00:05:19.937 --> 00:05:24.431
+huit répétitions du même appel. Les sous-agents, ces aides qu'un agent
 
-00:03:00.981 --> 00:03:05.188
-Un pipeline peut aussi avoir son propre budget, dans sa fenêtre Mode
+00:05:24.431 --> 00:05:27.833
+appelle, vont jusqu'à deux niveaux, quatre à la fois.
 
-00:03:05.188 --> 00:03:05.931
-d'exécution.
+00:05:29.433 --> 00:05:34.955
+Un conseil à retenir : avant d'ouvrir la plateforme à d'autres, fixez un
 
-00:03:07.033 --> 00:03:11.544
-Configurez seulement ce que les agents doivent atteindre : Jira, GitLab,
+00:05:34.955 --> 00:05:37.946
+coût maximal par exécution, en dollars.
 
-00:03:11.544 --> 00:03:13.988
-GitHub, Confluence ou des serveurs MCP.
+00:05:38.496 --> 00:05:42.608
+C'est le garde-fou le plus simple. Une exécution qui s'emballe pendant que
 
-00:03:14.308 --> 00:03:18.432
-Par exemple, un accès à un dépôt GitHub, un dossier de brouillons, et un
+00:05:42.608 --> 00:05:46.052
+vous êtes ailleurs s'arrête quand elle atteint la somme fixée.
 
-00:03:18.432 --> 00:03:20.495
-cahier des charges en lecture seule.
+00:05:46.602 --> 00:05:51.373
+Un pipeline plus gourmand que les autres ? Il peut avoir son propre budget,
 
-00:03:20.815 --> 00:03:25.091
-Une carte annonce dans Slack, Teams ou un webhook les fins d'exécution et
+00:05:51.373 --> 00:05:53.472
+dans sa fenêtre Mode d'exécution.
 
-00:03:25.091 --> 00:03:28.196
-les validations en attente. Envoyer un essai vérifie.
+00:05:55.067 --> 00:05:59.866
+Sixième réglage : les connexions, c'est-à-dire les portes vers vos autres
 
-00:03:29.300 --> 00:03:33.190
-Enfin, lancez le bilan de santé. En une vingtaine de secondes, sans
+00:05:59.866 --> 00:06:04.533
+outils, comme Jira, GitLab, GitHub, Confluence ou des serveurs MCP, qui
 
-00:03:33.190 --> 00:03:35.977
-consommer de jetons, il contrôle l'installation.
+00:06:04.533 --> 00:06:09.135
+apportent d'autres outils. Ne configurez que ce que les agents doivent
 
-00:03:36.297 --> 00:03:39.327
-Ici, une clé refusée et un moteur absent apparaissent.
+00:06:09.135 --> 00:06:10.516
+réellement atteindre.
 
-00:03:39.647 --> 00:03:43.508
-Une réparation est proposée. Passez ensuite à la mise en service.
+00:06:11.066 --> 00:06:15.199
+Par exemple : un dépôt de code, un dossier de brouillons, et un cahier des
+
+00:06:15.199 --> 00:06:16.596
+charges en lecture seule.
+
+00:06:17.146 --> 00:06:21.883
+Les fins d'exécution et les validations en attente peuvent aussi être
+
+00:06:21.883 --> 00:06:26.620
+annoncées dans Slack, Teams ou un webhook. Un bouton envoie un essai.
+
+00:06:28.233 --> 00:06:33.325
+Avez-vous tout réglé correctement ? Inutile de le deviner : lancez le bilan
+
+00:06:33.325 --> 00:06:37.941
+de santé. En une vingtaine de secondes, sans consommer de jetons, il
+
+00:06:37.941 --> 00:06:42.829
+contrôle les modèles, Docker, les programmes, les connexions et la place
+
+00:06:42.829 --> 00:06:43.779
+sur le disque.
+
+00:06:44.329 --> 00:06:49.706
+Sur cet exemple, il a repéré deux problèmes : une clé refusée, et un moteur
+
+00:06:49.706 --> 00:06:50.709
+Docker absent.
+
+00:06:51.259 --> 00:06:55.361
+Pour ce qui ne va pas, une réparation est proposée. Quand tout est en
+
+00:06:55.361 --> 00:06:58.868
+ordre, passez à la liste de contrôle de la mise en service.
 

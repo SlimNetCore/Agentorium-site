@@ -1,665 +1,1088 @@
 WEBVTT
 
-00:00:01.100 --> 00:00:04.343
-Chapitre seize : les dix-huit tutoriels du guide, un par un.
+00:00:01.100 --> 00:00:05.536
+Chapitre seize : les dix-huit tutoriels du guide. C'est en construisant
 
-00:00:04.663 --> 00:00:08.588
-Pour chacun : ce que l'on construit, les étapes et ce qu'il faut observer.
+00:00:05.536 --> 00:00:07.035
+qu'on comprend vraiment.
 
-00:00:09.700 --> 00:00:13.849
-Dix tutoriels apprennent à construire, puis cinq à exploiter ce que vous
+00:00:07.585 --> 00:00:12.250
+Pour chacun : ce que vous allez construire, ce que vous apprendrez, et ce
 
-00:00:13.849 --> 00:00:14.713
-avez construit.
+00:00:12.250 --> 00:00:13.528
+qu'il faut observer.
 
-00:00:15.033 --> 00:00:18.990
-Les trois derniers apprennent à faire confiance, avec des preuves et un
+00:00:15.133 --> 00:00:19.164
+Le parcours avance en trois temps. Les dix premiers tutoriels vous
 
-00:00:18.990 --> 00:00:19.492
-registre.
+00:00:19.164 --> 00:00:23.562
+apprennent à construire. Les cinq suivants, à exploiter ce que vous avez
 
-00:00:19.812 --> 00:00:24.279
+00:00:23.562 --> 00:00:24.172
+construit.
+
+00:00:24.722 --> 00:00:29.048
+Les trois derniers posent une autre question : peut-on faire confiance au
+
+00:00:29.048 --> 00:00:32.129
+résultat ? Vous y verrez des preuves et un registre.
+
+00:00:32.679 --> 00:00:37.505
 Chacun dure de cinq à trente minutes, sans compétence technique, avec un
 
-00:00:24.279 --> 00:00:25.209
-petit exercice.
+00:00:37.505 --> 00:00:39.113
+petit exercice à la fin.
 
-00:00:26.300 --> 00:00:30.215
-Commencez par installer l'application, avec une clé de fournisseur ou
+00:00:40.700 --> 00:00:44.817
+Avant de commencer, installez l'application, avec la clé d'un fournisseur
 
-00:00:30.215 --> 00:00:31.633
-Ollama, gratuit et local.
+00:00:44.817 --> 00:00:48.200
+de modèles, ou avec Ollama, gratuit et sur votre ordinateur.
 
-00:00:31.953 --> 00:00:34.940
-Lisez les concepts, et gardez l'aide-mémoire sous la main.
+00:00:48.750 --> 00:00:51.809
+Prenez deux minutes pour lire la page des concepts, et gardez
 
-00:00:35.260 --> 00:00:38.652
-Pour choisir un lien entre deux agents, un questionnaire vous guide.
+00:00:51.809 --> 00:00:53.414
+l'aide-mémoire à portée de main.
 
-00:00:39.767 --> 00:00:43.756
-Premier tutoriel : un pipeline d'un seul agent, qui résume un texte.
+00:00:53.964 --> 00:00:57.947
+Vous hésitez sur la façon de relier deux agents ? La page du parcours
 
-00:00:44.076 --> 00:00:47.767
-Un agent reçoit un rôle et des consignes ; le pipeline est l'équipe.
+00:00:57.947 --> 00:01:00.602
+propose un petit questionnaire qui vous guide.
 
-00:00:48.087 --> 00:00:51.372
-Dans le Studio, on dessine au centre et on règle à droite.
+00:01:02.200 --> 00:01:07.090
+Premier tutoriel, cinq minutes : un seul agent, qui résume un texte. C'est
 
-00:00:51.692 --> 00:00:54.487
-Les autres commandes sont rangées dans le panneau Actions.
+00:01:07.090 --> 00:01:11.386
+le plus petit pipeline possible, idéal pour comprendre les bases.
 
-00:00:55.600 --> 00:00:59.312
-Créez le pipeline Résumeur, puis son agent : nom, rôle, consigne.
+00:01:11.936 --> 00:01:17.024
+Deux mots à retenir. Un agent est un assistant à qui l'on donne un rôle et
 
-00:00:59.632 --> 00:01:03.813
-Choisissez un modèle, par exemple un modèle local gratuit avec Ollama.
+00:01:17.024 --> 00:01:21.356
+des consignes. Le pipeline, c'est l'équipe qui traite la tâche.
 
-00:01:04.133 --> 00:01:08.109
-Lancez avec un article collé, puis lisez le résultat dans le Suivi des
+00:01:21.906 --> 00:01:26.188
+Vous découvrirez le Studio : au centre, vous dessinez l'équipe, et à
 
-00:01:08.109 --> 00:01:08.507
-agents.
+00:01:26.188 --> 00:01:27.637
+droite, vous la réglez.
 
-00:01:08.827 --> 00:01:12.688
-Les vérifications préalables signalent un modèle ou une clé manquante.
+00:01:28.187 --> 00:01:32.271
+Les autres commandes, moins fréquentes, sont rangées dans le panneau
 
-00:01:13.800 --> 00:01:17.938
-Deuxième tutoriel : relier des agents. Le type d'une flèche dit comment ils
+00:01:32.271 --> 00:01:32.752
+Actions.
 
-00:01:17.938 --> 00:01:18.600
-collaborent.
+00:01:34.367 --> 00:01:39.591
+Vous donnez à votre agent un nom, un rôle et quelques consignes : ce qu'il
 
-00:01:18.920 --> 00:01:23.369
-Avec la délégation, un Analyste extrait les faits, et un Rédacteur en fait
+00:01:39.591 --> 00:01:41.780
+doit faire, et ne pas inventer.
 
-00:01:23.369 --> 00:01:24.211
-un paragraphe.
+00:01:42.330 --> 00:01:47.638
+Vous choisissez son modèle, l'intelligence qui le fait répondre. Avec
 
-00:01:24.531 --> 00:01:28.414
-Avec le parallèle, un Cadreur envoie la même proposition à trois
+00:01:47.638 --> 00:01:49.562
+Ollama, il ne coûte rien.
 
-00:01:28.414 --> 00:01:29.203
-spécialistes.
+00:01:50.112 --> 00:01:56.202
+Puis vous collez un article, vous lancez, et le résumé arrive. Là, tout
 
-00:01:29.523 --> 00:01:33.192
+00:01:56.202 --> 00:01:57.575
+devient concret.
+
+00:01:58.125 --> 00:02:02.666
+Un modèle ou une clé manque ? La plateforme vous prévient avant le
+
+00:02:02.666 --> 00:02:07.689
+lancement. En exercice, demandez trois phrases au lieu de cinq points, et
+
+00:02:07.689 --> 00:02:08.309
+comparez.
+
+00:02:09.900 --> 00:02:14.726
+Deuxième tutoriel : une équipe fait mieux qu'un agent seul. Vous reliez des
+
+00:02:14.726 --> 00:02:18.587
+agents, et le type de la flèche dit comment ils collaborent.
+
+00:02:19.137 --> 00:02:24.254
+Avec la délégation, l'un passe le relais à l'autre : un Analyste extrait
+
+00:02:24.254 --> 00:02:27.878
+les faits, puis un Rédacteur en fait un paragraphe.
+
+00:02:28.428 --> 00:02:33.130
+Avec le parallèle, vous créez un comité : un Cadreur envoie la même
+
+00:02:33.130 --> 00:02:38.113
+proposition à un juriste, un technicien et un spécialiste du marketing.
+
+00:02:38.663 --> 00:02:42.534
 Ils travaillent en même temps, puis un agent Synthèse réunit leurs avis.
 
-00:01:34.300 --> 00:01:38.146
-Avec la condition, seule la branche urgente ou la branche normale
+00:02:44.133 --> 00:02:49.929
+Deux autres façons de relier. Avec la condition, vous aiguillez : selon la
 
-00:01:38.146 --> 00:01:38.737
-s'exécute.
+00:02:49.929 --> 00:02:55.254
+réponse, seule la branche urgente, ou la branche normale, s'exécute.
 
-00:01:39.057 --> 00:01:42.633
-Pour chaque élément d'une liste, l'Analyseur travaille en parallèle,
+00:02:55.804 --> 00:03:00.620
+Avec Pour chaque élément, une liste est traitée d'un coup. L'Analyseur
 
-00:01:42.633 --> 00:01:43.580
-cinquante au plus.
+00:03:00.620 --> 00:03:04.679
+travaille sur chaque ligne en parallèle, cinquante au plus.
 
-00:01:43.900 --> 00:01:48.058
-Un Rapport réunit tout. La variable sortie désigne le travail de l'agent
+00:03:05.229 --> 00:03:09.706
+Un agent Rapport réunit le tout. Et la variable appelée sortie, dans une
 
-00:01:48.058 --> 00:01:48.636
-précédent.
+00:03:09.706 --> 00:03:12.814
+consigne, désigne le travail de l'agent précédent.
 
-00:01:48.956 --> 00:01:52.177
-Sans relation de boucle, on ne peut pas revenir en arrière.
+00:03:13.364 --> 00:03:17.891
+Mais ces flèches ne reviennent jamais en arrière. Pour recommencer un
 
-00:01:53.267 --> 00:01:57.580
-Un agent ne connaît que votre texte. Une connexion ouvre un accès limité à
+00:03:17.891 --> 00:03:19.859
+travail, il faudra une boucle.
 
-00:01:57.580 --> 00:01:58.280
-vos données.
+00:03:21.467 --> 00:03:26.424
+Troisième tutoriel. Jusqu'ici, votre agent ne connaissait que le texte que
 
-00:01:58.600 --> 00:02:02.504
-Dossier local, fichier en lecture seule, dépôt GitHub ou GitLab.
+00:03:26.424 --> 00:03:31.113
+vous lui donniez. Une connexion lui ouvre une porte, limitée, vers vos
 
-00:02:02.824 --> 00:02:07.532
-Ou encore Jira, un serveur MCP pour des outils extérieurs, et une base de
+00:03:31.113 --> 00:03:31.649
+données.
 
-00:02:07.532 --> 00:02:08.371
+00:03:32.199 --> 00:03:36.657
+Cette porte peut être un dossier de votre ordinateur, un fichier seulement
+
+00:03:36.657 --> 00:03:39.610
+à lire, ou un dépôt de code sur GitHub ou GitLab.
+
+00:03:40.160 --> 00:03:44.857
+Ou encore à vos tickets Jira, à des outils extérieurs par un serveur MCP,
+
+00:03:44.857 --> 00:03:46.595
+ou à vos documents indexés.
+
+00:03:48.200 --> 00:03:52.644
+Vous déclarez la connexion une fois, et vous la testez. Son jeton reste
+
+00:03:52.644 --> 00:03:54.271
+dans le coffre du système.
+
+00:03:54.821 --> 00:03:59.418
+Puis vous la cochez sur le seul agent qui en a besoin. La règle d'or :
+
+00:03:59.418 --> 00:04:01.191
+donnez à chacun le minimum.
+
+00:04:01.741 --> 00:04:06.195
+Avec une base de connaissance, votre agent répond d'après vos documents, et
+
+00:04:06.195 --> 00:04:07.205
+cite ses sources.
+
+00:04:07.755 --> 00:04:12.152
+L'exercice est parlant : un Analyste classe les exigences d'un cahier des
+
+00:04:12.152 --> 00:04:12.634
+charges.
+
+00:04:13.184 --> 00:04:17.333
+Et s'il veut lire hors de son dossier ? Il doit vous le demander, et vous
+
+00:04:17.333 --> 00:04:18.129
+seul répondez.
+
+00:04:19.733 --> 00:04:25.098
+Quatrième tutoriel : la mémoire. Grâce à elle, vous ne répétez plus les
+
+00:04:25.098 --> 00:04:27.516
+mêmes choses à chaque exécution.
+
+00:04:28.066 --> 00:04:32.043
+Il en existe deux, celle d'un agent et celle commune au pipeline. Les
+
+00:04:32.043 --> 00:04:35.905
+quarante notes les plus récentes sont rappelées à chaque exécution.
+
+00:04:36.455 --> 00:04:41.003
+Vous pouvez écrire une note vous-même. L'agent peut aussi en retenir une,
+
+00:04:41.003 --> 00:04:43.058
+quand il apprend un fait durable.
+
+00:04:43.608 --> 00:04:47.797
+Dans la mémoire commune, chaque note dit qui l'a écrite, et quand.
+
+00:04:49.400 --> 00:04:53.571
+Essayez : notez dans la mémoire du Résumeur que vos lecteurs sont des
+
+00:04:53.571 --> 00:04:57.016
+collégiens. Le résumé change, sans toucher à la consigne.
+
+00:04:57.566 --> 00:05:01.914
+Écrivez des faits courts et durables, et relisez-les. Une note fausse
+
+00:05:01.914 --> 00:05:04.056
+serait répétée à chaque exécution.
+
+00:05:04.606 --> 00:05:09.385
+Autre point : la mémoire ne part pas dans les exports partagés d'un espace
+
+00:05:09.385 --> 00:05:11.516
+d'équipe. Chacun garde la sienne.
+
+00:05:12.066 --> 00:05:16.798
+Une méthode va plutôt dans un skill, un long document dans une base de
+
+00:05:16.798 --> 00:05:17.677
 connaissance.
 
-00:02:09.467 --> 00:02:13.600
-Déclarez la connexion et testez-la ; son jeton reste dans le trousseau du
+00:05:19.267 --> 00:05:24.530
+Cinquième tutoriel : les skills. Un skill est une fiche de savoir-faire,
 
-00:02:13.600 --> 00:02:14.053
-système.
+00:05:24.530 --> 00:05:29.136
+écrite une fois, et attachée à autant d'agents que vous voulez.
 
-00:02:14.373 --> 00:02:16.656
-Cochez-la sur le seul agent qui en a besoin.
+00:05:29.686 --> 00:05:34.808
+Vous écrirez par exemple un style maison : un nom, une description et des
 
-00:02:16.976 --> 00:02:20.933
-Pour vos documents, indexez une base de connaissance et demandez de citer
+00:05:34.808 --> 00:05:37.265
+instructions, comme le vouvoiement.
 
-00:02:20.933 --> 00:02:21.584
-les sources.
+00:05:37.815 --> 00:05:42.365
+Soignez la description : c'est elle qui dit à l'agent quand appliquer le
 
-00:02:21.904 --> 00:02:25.915
-Exemple : un Analyste classe les exigences d'un cahier des charges.
+00:05:42.365 --> 00:05:46.473
+skill. Le prompt dit qui est l'agent, le skill dit comment faire.
 
-00:02:26.235 --> 00:02:29.264
-Hors de son dossier, l'agent doit demander votre accord.
+00:05:48.067 --> 00:05:52.883
+Vous donnerez ensuite trois skills à un Rédacteur : le style, les mentions
 
-00:02:30.367 --> 00:02:34.455
-La mémoire évite de repartir de zéro : une par agent, une commune au
+00:05:52.883 --> 00:05:57.634
+légales et la relecture. Il applique chacun quand la situation s'y prête.
 
-00:02:34.455 --> 00:02:34.996
-pipeline.
+00:05:58.184 --> 00:06:02.488
+Si les skills deviennent trop longs, l'agent n'en reçoit que le nom et la
 
-00:02:35.316 --> 00:02:39.113
-Les quarante notes les plus récentes sont rappelées à chaque exécution.
+00:06:02.488 --> 00:06:04.788
+description, et lit le reste au besoin.
 
-00:02:39.433 --> 00:02:42.015
-Vous les écrivez, ou l'agent les retient lui-même.
+00:06:05.338 --> 00:06:09.809
+Le plus satisfaisant : modifiez un skill partagé, et tous les agents qui
 
-00:02:42.335 --> 00:02:45.663
-La mémoire commune indique l'auteur et la date de chaque note.
+00:06:09.809 --> 00:06:11.052
+l'utilisent suivent.
 
-00:02:46.767 --> 00:02:50.901
-Ajoutez au Résumeur : nos lecteurs sont des collégiens. Le résumé change
+00:06:11.602 --> 00:06:16.337
+La plateforme peut aussi proposer un skill, qui attend votre accord. Et un
 
-00:02:50.901 --> 00:02:51.417
-aussitôt.
+00:06:16.337 --> 00:06:18.257
+skill peut limiter les outils.
 
-00:02:51.737 --> 00:02:55.328
-Gardez des faits courts et durables : une note fausse se répète à chaque
+00:06:19.867 --> 00:06:25.155
+Sixième tutoriel : un Rédacteur écrit, un Relecteur critique, et l'on
 
-00:02:55.328 --> 00:02:55.577
-fois.
+00:06:25.155 --> 00:06:27.685
+recommence jusqu'à l'approbation.
 
-00:02:55.897 --> 00:02:59.161
-La mémoire ne part pas dans les exports d'un espace d'équipe.
+00:06:28.235 --> 00:06:33.403
+Comment le Relecteur signale-t-il que c'est prêt ? En commençant par le mot
 
-00:02:59.481 --> 00:03:03.535
-Une méthode va dans un skill, un document dans une base de connaissance.
+00:06:33.403 --> 00:06:37.745
+anglais APPROVED. Choisissez-lui de préférence un autre modèle.
 
-00:03:04.633 --> 00:03:08.687
-Un skill est un savoir-faire écrit une fois et attaché à plusieurs agents.
+00:06:38.295 --> 00:06:43.496
+Sinon, il numérote ses corrections, et le Rédacteur renvoie l'article
 
-00:03:09.007 --> 00:03:13.060
-Exemple : style maison, avec un nom, une description et des instructions.
+00:06:43.496 --> 00:06:44.702
+entier, corrigé.
 
-00:03:13.380 --> 00:03:16.665
-La description dit à l'agent quand l'utiliser : soyez précis.
+00:06:45.252 --> 00:06:49.648
+Vous reliez les deux par une flèche de type Revue, limitée à quatre tours.
 
-00:03:17.767 --> 00:03:21.480
-Un Rédacteur client porte trois skills, et applique chacun quand c'est
+00:06:51.233 --> 00:06:55.906
+Lancez un article sur le télétravail, et regardez les agents s'allumer tour
 
-00:03:21.480 --> 00:03:21.799
-utile.
+00:06:55.906 --> 00:06:58.772
+à tour. On voit vraiment le texte s'améliorer.
 
-00:03:22.119 --> 00:03:24.657
-S'ils sont trop longs, il les lit seulement au besoin.
+00:06:59.322 --> 00:07:02.650
+À la fin, la sortie est la dernière version approuvée.
 
-00:03:24.977 --> 00:03:28.625
-Modifiez un skill partagé : tous les agents qui l'utilisent suivent.
+00:07:03.200 --> 00:07:08.143
+Et si le Relecteur n'approuve jamais ? L'étape échoue au quatrième tour.
 
-00:03:28.945 --> 00:03:32.776
-Un skill proposé par la plateforme attend votre accord. Un skill peut
+00:07:08.143 --> 00:07:11.369
+C'est voulu, car la qualité n'est pas garantie.
 
-00:03:32.776 --> 00:03:33.831
-limiter les outils.
+00:07:11.919 --> 00:07:15.945
+Un Relecteur trop sévère tourne en rond : demandez-lui de ne signaler que
 
-00:03:34.933 --> 00:03:39.136
-Ici, un Rédacteur écrit, un Relecteur critique, jusqu'à l'approbation.
+00:07:15.945 --> 00:07:16.937
+les vrais défauts.
 
-00:03:39.456 --> 00:03:43.147
-Le Relecteur répond le mot anglais APPROVED quand l'article est prêt.
+00:07:18.533 --> 00:07:23.312
+Septième tutoriel : un Développeur écrit une petite fonction et ses tests,
 
-00:03:43.467 --> 00:03:47.398
-Sinon, il numérote les corrections, et le Rédacteur renvoie l'article
+00:07:23.312 --> 00:07:24.861
+et un Testeur les lance.
 
-00:03:47.398 --> 00:03:47.797
-entier.
+00:07:25.411 --> 00:07:29.426
+Pourquoi pas une revue ? Parce qu'ici le critère n'est pas un avis, c'est
 
-00:03:48.117 --> 00:03:50.805
-Reliez-les par une Revue, limitée à quatre tours.
+00:07:29.426 --> 00:07:31.405
+un fait : les tests passent, ou non.
 
-00:03:51.900 --> 00:03:56.270
-Demandez un article sur le télétravail, et regardez les agents s'allumer
+00:07:31.955 --> 00:07:37.076
+C'est la boucle jusqu'à condition. Elle s'arrête quand la réponse contient
 
-00:03:56.270 --> 00:03:56.999
-tour à tour.
+00:07:37.076 --> 00:07:39.429
+TESTS OK, avec cinq tours au plus.
 
-00:03:57.319 --> 00:03:59.793
-La sortie est la dernière version approuvée.
+00:07:39.979 --> 00:07:43.711
+Pour lancer les tests, le programme correspondant doit figurer dans la
 
-00:04:00.113 --> 00:04:02.673
-Sans approbation à la limite, l'étape échoue.
+00:07:43.711 --> 00:07:45.363
+liste des programmes autorisés.
 
-00:04:02.993 --> 00:04:06.151
-Demandez au relecteur de ne signaler que les vrais défauts.
+00:07:46.967 --> 00:07:52.562
+Voici ce que vous verrez. Au premier tour, deux tests échouent. L'erreur
 
-00:04:07.267 --> 00:04:11.149
-Un Développeur écrit une fonction et ses tests, un Testeur les lance.
+00:07:52.562 --> 00:07:55.283
+repart au Développeur, qui corrige.
 
-00:04:11.469 --> 00:04:14.968
-Le critère est un fait : on choisit la boucle jusqu'à condition.
+00:07:55.833 --> 00:08:00.512
+Au tour suivant, les tests passent, et la boucle s'arrête d'elle-même.
 
-00:04:15.288 --> 00:04:18.488
-La boucle s'arrête sur TESTS OK, avec cinq tours au plus.
+00:08:01.062 --> 00:08:06.175
+À la limite, ici, le pipeline continue avec le dernier code. Prévoyez donc
 
-00:04:18.808 --> 00:04:22.584
-Le programme de tests doit figurer parmi les programmes autorisés.
+00:08:06.175 --> 00:08:09.147
+un agent qui le signale, ou une validation.
 
-00:04:23.700 --> 00:04:27.049
-Deux tests échouent : l'erreur repart au Développeur, qui corrige.
+00:08:09.697 --> 00:08:13.447
+La même idée sert pour un traducteur et son vérificateur de vocabulaire.
 
-00:04:27.369 --> 00:04:30.292
-Au tour suivant, les tests passent et la boucle s'arrête.
+00:08:15.033 --> 00:08:20.035
+Huitième tutoriel : et si deux agents discutaient ? Chacun défend un point
 
-00:04:30.612 --> 00:04:34.685
-À la limite, le pipeline continue malgré tout : signalez le résultat
+00:08:20.035 --> 00:08:22.603
+de vue, et ils cherchent une décision.
 
-00:04:34.685 --> 00:04:35.284
-incomplet.
+00:08:23.153 --> 00:08:27.696
+C'est utile pour préparer une négociation, jouer l'avocat du diable, ou
 
-00:04:35.604 --> 00:04:39.188
-Même schéma pour un traducteur et son vérificateur de glossaire.
+00:08:27.696 --> 00:08:28.783
+concevoir à deux.
 
-00:04:40.300 --> 00:04:43.393
-Deux agents aux points de vue opposés discutent pour décider.
+00:08:29.333 --> 00:08:34.492
+Dans le tutoriel, un responsable produit défend l'usager et les délais, et
 
-00:04:43.713 --> 00:04:47.340
-Utile pour négocier, jouer l'avocat du diable ou concevoir à deux.
+00:08:34.492 --> 00:08:36.792
+un architecte défend la solidité.
 
-00:04:47.660 --> 00:04:50.689
-Exemple : un responsable produit et un architecte.
+00:08:37.342 --> 00:08:41.792
+Vous les reliez par un Dialogue, qui dure six tours au plus et s'arrête sur
 
-00:04:51.009 --> 00:04:54.081
-Le Dialogue dure six tours au plus et s'arrête sur ACCORD.
+00:08:41.792 --> 00:08:42.622
+le mot ACCORD.
 
-00:04:55.167 --> 00:04:59.220
-Toute la conversation sort, et un Greffier en tire une note de décision.
+00:08:44.233 --> 00:08:48.825
+Le résultat, c'est toute la conversation, tour par tour. Un agent Greffier
 
-00:04:59.540 --> 00:05:02.399
-Contrairement à la boucle, les deux parlent à égalité.
+00:08:48.825 --> 00:08:52.982
+la transforme en note de décision, avec les options et les risques.
 
-00:05:02.719 --> 00:05:05.172
-Essayez avec un optimiste et un sceptique.
+00:08:53.532 --> 00:08:57.923
+Comparé à la boucle, personne ne juge l'autre : les deux parlent à égalité.
 
-00:05:06.267 --> 00:05:08.848
-Ici, vous décrivez l'équipe au lieu de la dessiner.
+00:08:58.473 --> 00:09:02.474
+Essayez avec un optimiste et un sceptique sur l'un de vos projets. La
 
-00:05:09.168 --> 00:05:12.709
-Demandez par exemple une veille technologique avec quatre agents.
+00:09:02.474 --> 00:09:04.503
+discussion est souvent instructive.
 
-00:05:13.029 --> 00:05:16.357
-L'Assistant crée les agents, les relie et vérifie, sous vos yeux.
+00:09:06.100 --> 00:09:11.195
+Neuvième tutoriel, cinq minutes : au lieu de dessiner votre équipe, vous la
 
-00:05:16.677 --> 00:05:19.749
-Relisez ensuite les consignes dans le Studio, puis lancez.
+00:09:11.195 --> 00:09:13.709
+décrivez avec vos mots à l'Assistant.
 
-00:05:20.833 --> 00:05:25.036
-Affinez par la conversation : ajoutez un traducteur, changez un lien.
+00:09:14.259 --> 00:09:18.321
+Demandez par exemple une veille technologique, avec quelqu'un qui cherche,
 
-00:05:25.356 --> 00:05:28.769
-Vous pouvez aussi l'interroger sur vos pipelines ou vos fichiers.
+00:09:18.321 --> 00:09:21.835
+quelqu'un qui trie, quelqu'un qui rédige et quelqu'un qui relit.
 
-00:05:29.089 --> 00:05:32.481
-Précisez qui relit qui et quand s'arrêter, et joignez vos documents.
+00:09:22.385 --> 00:09:26.075
+Vous le regardez créer les agents, les relier et vérifier son travail.
 
-00:05:32.801 --> 00:05:36.300
-Avant de lancer un pipeline, il demande toujours votre accord.
+00:09:26.625 --> 00:09:31.183
+Relisez ensuite les consignes dans le Studio : le responsable, c'est vous.
 
-00:05:36.620 --> 00:05:39.073
-Le mode Plan seulement propose sans rien créer.
+00:09:32.767 --> 00:09:37.644
+La conversation continue : ajoutez un traducteur, changez un lien, sans
 
-00:05:40.167 --> 00:05:44.012
-Le dixième tutoriel combine tout : d'un ticket à un code testé et
+00:09:37.644 --> 00:09:38.744
+rien redessiner.
 
-00:05:44.012 --> 00:05:44.604
-documenté.
+00:09:39.294 --> 00:09:42.862
+Vous pouvez aussi l'interroger sur vos pipelines ou sur les fichiers de
 
-00:05:44.924 --> 00:05:49.007
-Un responsable produit clarifie, puis trois spécialistes donnent leur avis
+00:09:42.862 --> 00:09:44.069
+votre espace de travail.
 
-00:05:49.007 --> 00:05:49.724
-en parallèle.
+00:09:44.619 --> 00:09:49.468
+Le secret est d'être précis : qui relit qui, et quand s'arrêter. Vous
 
-00:05:50.044 --> 00:05:54.076
-Un Planificateur découpe, un Développeur code, un Testeur vérifie.
+00:09:49.468 --> 00:09:52.209
+pouvez aussi lui joindre des documents.
 
-00:05:54.396 --> 00:05:58.364
-Un senior assemble, un Relecteur relit, un Documentaliste écrit.
+00:09:52.759 --> 00:09:56.896
+Il sait lancer et réparer un pipeline, et demande toujours votre accord
 
-00:05:59.467 --> 00:06:03.137
-Tous les types de liens servent, avec une validation humaine avant la
+00:09:56.896 --> 00:09:57.829
+avant de lancer.
 
-00:06:03.137 --> 00:06:03.669
-livraison.
+00:09:58.379 --> 00:10:03.908
+Vous préférez voir avant d'agir ? Le mode Plan seulement propose sans rien
 
-00:06:03.989 --> 00:06:08.171
-Un dialogue facultatif concilie d'abord l'architecte et la sécurité.
+00:10:03.908 --> 00:10:04.357
+créer.
 
-00:06:08.491 --> 00:06:11.947
-Chacun n'a que ses accès : seul le testeur lance des commandes.
+00:10:05.967 --> 00:10:11.327
+Dixième tutoriel, le plus ambitieux jusqu'ici : partir d'une demande de
 
-00:06:12.267 --> 00:06:15.893
-Ajoutez la mémoire commune et des skills, à la main ou avec l'Assistant.
+00:10:11.327 --> 00:10:15.782
+fonctionnalité et obtenir un code testé, relu et documenté.
 
-00:06:17.000 --> 00:06:21.480
-Fixez un budget, consultez les Conseils, et commencez par un ticket simple.
+00:10:16.332 --> 00:10:21.565
+Un responsable produit clarifie la demande. Puis trois spécialistes,
 
-00:06:21.800 --> 00:06:24.531
-Une exécution complète appelle beaucoup de modèles.
+00:10:21.565 --> 00:10:27.260
+architecture, sécurité et confort d'usage, donnent leur avis en parallèle.
 
-00:06:24.851 --> 00:06:27.773
-À la validation, l'exécution s'arrête et vous attend.
+00:10:27.810 --> 00:10:32.706
+Un Planificateur découpe le travail, un Développeur code, et un Testeur
 
-00:06:28.093 --> 00:06:31.592
-Approuvez, ou rejetez avec des remarques pour que l'agent recommence.
+00:10:32.706 --> 00:10:33.258
+vérifie.
 
-00:06:31.912 --> 00:06:34.003
-Les garde-fous s'appliquent à toute l'équipe.
+00:10:33.808 --> 00:10:38.434
+Un développeur expérimenté assemble, un Relecteur relit et un
 
-00:06:35.100 --> 00:06:37.617
-La Cascade montre où partent le temps et l'argent.
+00:10:38.434 --> 00:10:41.468
+Documentaliste écrit. Chacun son métier.
 
-00:06:37.937 --> 00:06:42.088
-Comparez deux exécutions, évaluez un changement de modèle, exportez le
+00:10:43.067 --> 00:10:47.021
+Ici, presque tous les types de liens se retrouvent, et une validation
 
-00:06:42.088 --> 00:06:42.503
-paquet.
+00:10:47.021 --> 00:10:51.262
+humaine précède la livraison. Tout ce que vous avez appris sert d'un coup.
 
-00:06:42.823 --> 00:06:46.343
-Variantes : harnais autonome, déclencheur Jira ou modèles locaux.
+00:10:51.812 --> 00:10:55.081
+On peut ajouter un dialogue, pour que l'architecte et la sécurité se
 
-00:06:46.663 --> 00:06:50.492
-Une boucle trop longue ? Réduisez les tours et précisez la consigne du
+00:10:55.081 --> 00:10:56.572
+mettent d'accord avant le plan.
 
-00:06:50.492 --> 00:06:50.929
-testeur.
+00:10:57.122 --> 00:11:01.893
+Chaque agent n'a que les accès dont il a besoin : seul le Testeur peut
 
-00:06:52.033 --> 00:06:56.230
-Une instance réutilise un pipeline avec son dossier, sa mémoire et ses
+00:11:01.893 --> 00:11:03.325
+lancer des commandes.
 
-00:06:56.230 --> 00:06:56.769
+00:11:03.875 --> 00:11:08.446
+La mémoire commune et les skills complètent l'équipe. Construisez à la
+
+00:11:08.446 --> 00:11:10.536
+main, ou demandez à l'Assistant.
+
+00:11:12.133 --> 00:11:17.080
+Avant de lancer, fixez un budget et consultez les Conseils. Commencez par
+
+00:11:17.080 --> 00:11:18.774
+une demande toute simple.
+
+00:11:19.324 --> 00:11:23.474
+Car une équipe complète appelle beaucoup de modèles, et cela se paie.
+
+00:11:24.024 --> 00:11:28.713
+Arrivée à la validation, l'exécution s'arrête et vous attend. Rien ne
+
+00:11:28.713 --> 00:11:30.004
+continue sans vous.
+
+00:11:30.554 --> 00:11:34.977
+Approuvez, ou renvoyez avec vos remarques : l'agent retourne au travail.
+
+00:11:35.527 --> 00:11:38.648
+Et les garde-fous du pipeline s'appliquent à toute l'équipe, quoi que
+
+00:11:38.648 --> 00:11:39.597
+disent les consignes.
+
+00:11:41.200 --> 00:11:46.233
+Après coup, ouvrez la Cascade : vous voyez où passent le temps et l'argent,
+
+00:11:46.233 --> 00:11:48.381
+souvent dans la boucle de tests.
+
+00:11:48.931 --> 00:11:52.835
+Vous pouvez comparer deux exécutions, mesurer l'effet d'un changement de
+
+00:11:52.835 --> 00:11:54.353
+modèle, et exporter le tout.
+
+00:11:54.903 --> 00:11:59.879
+Des variantes vous attendent : un orchestrateur qui décide, un déclencheur
+
+00:11:59.879 --> 00:12:01.762
+Jira, ou des modèles locaux.
+
+00:12:02.312 --> 00:12:06.769
+Votre équipe tourne en rond ? Réduisez le nombre de tours, et vérifiez la
+
+00:12:06.769 --> 00:12:07.990
+consigne du Testeur.
+
+00:12:09.600 --> 00:12:15.327
+Onzième tutoriel : la même équipe doit servir deux clients. Au lieu de la
+
+00:12:15.327 --> 00:12:20.898
+copier, on crée des instances, avec leur dossier, leur mémoire et leurs
+
+00:12:20.898 --> 00:12:21.604
 réglages.
 
-00:06:57.089 --> 00:06:59.863
-La rédaction sert ici deux clients, Alpha et Bêta.
+00:12:22.154 --> 00:12:26.289
+Vous reprenez votre rédaction en boucle, pour un client Alpha et un client
 
-00:07:00.183 --> 00:07:03.532
-Créez une instance pour chacun, avec un nom de dossier simple.
+00:12:26.289 --> 00:12:28.077
+Bêta, qui n'ont pas le même ton.
 
-00:07:03.852 --> 00:07:07.820
-Donnez à chacune sa note : tutoiement pour Alpha, vouvoiement pour Bêta.
+00:12:28.627 --> 00:12:32.694
+Vous créez une instance pour chacun, avec un nom de dossier court et
 
-00:07:08.933 --> 00:07:11.792
-Pour Bêta seulement, changez le modèle du Rédacteur.
+00:12:32.694 --> 00:12:33.113
+simple.
 
-00:07:12.112 --> 00:07:14.245
-Lancez les deux : elles tournent en même temps.
+00:12:33.663 --> 00:12:38.679
+Puis une note de mémoire pour chacun : tutoiement pour Alpha, vouvoiement
 
-00:07:14.565 --> 00:07:17.851
-Évitez deux lancements de la même instance sur les mêmes fichiers.
+00:12:38.679 --> 00:12:39.366
+pour Bêta.
 
-00:07:18.171 --> 00:07:21.264
-Les garde-fous d'une instance remplacent ceux du pipeline.
+00:12:40.967 --> 00:12:45.452
+Vous pouvez même changer le modèle du Rédacteur pour Bêta seulement. Alpha
 
-00:07:22.367 --> 00:07:25.776
-Un sous-agent est une copie temporaire qui traite une partie, puis
+00:12:45.452 --> 00:12:46.907
+garde celui du pipeline.
 
-00:07:25.776 --> 00:07:26.292
-disparaît.
+00:12:47.457 --> 00:12:51.996
+Puis lancez les deux avec la même demande. Elles tournent en même temps, et
 
-00:07:26.612 --> 00:07:29.897
-Un Auditeur relit quatre documents avec quatre sous-agents.
+00:12:51.996 --> 00:12:54.417
+comparer les deux textes vaut le détour.
 
-00:07:30.217 --> 00:07:33.737
-Ce réglage est éteint au départ, et indisponible avec Ollama.
+00:12:54.967 --> 00:12:58.989
+Une précaution : évitez deux lancements de la même instance qui écriraient
 
-00:07:34.057 --> 00:07:38.025
-Nommez les parties indépendantes : c'est le modèle qui décide de découper.
+00:12:58.989 --> 00:13:00.022
+les mêmes fichiers.
 
-00:07:39.133 --> 00:07:42.788
-Sur le canevas et dans la Cascade, les sous-agents travaillent en même
+00:13:00.572 --> 00:13:04.605
+Les garde-fous d'une instance, eux, remplacent ceux du pipeline.
 
-00:07:42.788 --> 00:07:43.101
-temps.
+00:13:06.200 --> 00:13:11.311
+Douzième tutoriel : un sous-agent est une copie temporaire d'un agent, qui
 
-00:07:43.421 --> 00:07:47.155
-Limitez leur nombre et fixez un coût maximal par exécution.
+00:13:11.311 --> 00:13:14.419
+traite une partie du travail, puis disparaît.
 
-00:07:47.475 --> 00:07:51.315
-Ils ne voient pas la conversation du parent, et leur échec ne l'arrête pas.
+00:13:14.969 --> 00:13:19.349
+Votre Auditeur doit relire quatre documents. Plutôt que l'un après l'autre,
 
-00:07:51.635 --> 00:07:55.048
-Donnez-leur des fichiers différents, car ils partagent le même dossier.
+00:13:19.349 --> 00:13:21.626
+quatre copies les lisent en même temps.
 
-00:07:56.133 --> 00:08:00.485
-Un agent résume des entretiens RH, sans avoir besoin des coordonnées.
+00:13:22.176 --> 00:13:26.687
+Il faut l'autoriser, car ce réglage est éteint au départ. Et il n'existe
 
-00:08:00.805 --> 00:08:04.709
-Avec un document fictif, vérifiez que les secrets sont déjà masqués.
+00:13:26.687 --> 00:13:28.566
+pas avec les modèles d'Ollama.
 
-00:08:05.029 --> 00:08:08.507
-Ajoutez les données personnelles et un motif pour vos matricules.
+00:13:29.116 --> 00:13:33.636
+Nommez bien les parties indépendantes dans votre demande : c'est le modèle
 
-00:08:08.827 --> 00:08:11.237
-Au lancement, un message signale le masquage.
+00:13:33.636 --> 00:13:36.201
+qui décide de découper, pas la plateforme.
 
-00:08:12.333 --> 00:08:15.789
-L'onglet Sorties montre ce qui est parti et ce qui a été masqué.
+00:13:37.800 --> 00:13:42.203
+Le plaisir est de les voir travailler : de petites pastilles apparaissent
 
-00:08:16.109 --> 00:08:18.477
-Une donnée est passée ? Masquez-la désormais.
+00:13:42.203 --> 00:13:46.002
+sous l'Auditeur, et la Cascade montre qu'ils avancent ensemble.
 
-00:08:18.797 --> 00:08:22.595
-Le mode strict bloque au lieu de masquer, si un masquage est actif.
+00:13:46.552 --> 00:13:51.804
+Cela consomme vite. Limitez leur nombre, et fixez un coût maximal par
 
-00:08:22.915 --> 00:08:26.925
-Le masquage se règle au niveau général, au pipeline ou à l'instance.
+00:13:51.804 --> 00:13:52.565
+exécution.
 
-00:08:27.245 --> 00:08:31.192
-Pour que rien ne sorte, prenez un modèle local et une base sensible.
+00:13:53.115 --> 00:13:56.786
+Sachez qu'un sous-agent ne voit pas la conversation de son parent, et que
 
-00:08:32.300 --> 00:08:36.332
-Le texte est masqué en partant, mais le fichier sur disque reste intact.
+00:13:56.786 --> 00:13:58.093
+son échec ne l'arrête pas.
 
-00:08:36.652 --> 00:08:39.809
-Images, audio et vidéo sont refusés en mode strict.
+00:13:58.643 --> 00:14:02.133
+Ils partagent le même dossier : donnez-leur des fichiers différents.
 
-00:08:40.129 --> 00:08:43.009
-Une donnée écrite de façon inhabituelle peut échapper.
+00:14:03.733 --> 00:14:08.909
+Treizième tutoriel : vos documents contiennent des noms et des adresses. Le
 
-00:08:43.329 --> 00:08:46.359
-En mode autonome, seul Interdit bloque vraiment un outil.
+00:14:08.909 --> 00:14:12.842
+modèle a-t-il besoin de les connaître pour résumer ? Non.
 
-00:08:47.467 --> 00:08:50.005
-Partez d'un signalement, sur une copie du dépôt.
+00:14:13.392 --> 00:14:17.583
+Utilisez un document inventé. Les mots de passe et autres secrets sont déjà
 
-00:08:50.325 --> 00:08:53.504
-Connectez le projet et autorisez le programme de tests.
+00:14:17.583 --> 00:14:18.588
+masqués au départ.
 
-00:08:53.824 --> 00:08:58.560
-L'Analyste reproduit le bug, le Correcteur répare, le Vérificateur teste.
+00:14:19.138 --> 00:14:23.024
+Activez aussi le masquage des données personnelles, et décrivez vos
 
-00:08:58.880 --> 00:09:02.784
-Un Relecteur sur un autre modèle contrôle, un Rapporteur raconte.
+00:14:23.024 --> 00:14:25.924
+identifiants maison, comme un numéro de matricule.
 
-00:09:03.900 --> 00:09:06.887
-Boucle de tests, puis revue, puis validation humaine.
+00:14:26.474 --> 00:14:31.039
+Lancez : un message annonce que des données sensibles ont été masquées
 
-00:09:07.207 --> 00:09:11.473
-Interdisez l'envoi au dépôt distant, activez l'audit et fixez un budget.
+00:14:31.039 --> 00:14:32.604
+avant l'envoi au modèle.
 
-00:09:11.793 --> 00:09:13.884
-Lancez avec le signalement tel quel.
+00:14:34.200 --> 00:14:38.924
+Et comment être sûr ? Ouvrez l'onglet Sorties de l'exécution : vous voyez
 
-00:09:14.204 --> 00:09:17.489
-Relisez les modifications, puis approuvez ou faites corriger.
+00:14:38.924 --> 00:14:43.777
+ce qui a été masqué, et l'administrateur voit le texte tel qu'il est parti.
 
-00:09:18.600 --> 00:09:22.333
-Le suivi montre le temps, les échanges, les fichiers et les envois.
+00:14:44.327 --> 00:14:48.737
+Une donnée est passée ? Sélectionnez-la, et demandez à la masquer
 
-00:09:22.653 --> 00:09:25.725
-En cas d'échec, reprenez sans refaire les étapes réussies.
+00:14:48.737 --> 00:14:49.416
+désormais.
 
-00:09:26.045 --> 00:09:29.587
-Après cinq tours ratés, le relecteur doit refuser le code.
+00:14:49.966 --> 00:14:54.646
+Vous préférez bloquer que masquer ? C'est le mode strict, qui demande qu'au
 
-00:09:29.907 --> 00:09:33.704
-Aller plus loin : instances, déclencheur, sous-agents et mémoire commune.
+00:14:54.646 --> 00:14:56.456
+moins un masquage soit actif.
 
-00:09:34.024 --> 00:09:37.971
-Un programme refusé ? Autorisez-le, et lancez une commande à la fois.
+00:14:57.006 --> 00:15:02.215
+Le réglage existe à trois niveaux : toute la plateforme, un pipeline, ou
 
-00:09:39.067 --> 00:09:42.416
-Un client veut votre pipeline sans installer Agentorium.
+00:15:02.215 --> 00:15:03.156
+une instance.
 
-00:09:42.736 --> 00:09:46.192
-Personne n'y validera : ce qui doit être bloqué doit être Interdit.
+00:15:03.706 --> 00:15:07.409
+Et pour que rien ne sorte jamais, prenez un modèle local, et marquez la
 
-00:09:46.512 --> 00:09:50.318
-Exportez en application autonome ; les entrées déclarées deviennent des
+00:15:07.409 --> 00:15:09.130
+base de documents comme sensible.
 
-00:09:50.318 --> 00:09:50.693
-champs.
+00:15:10.733 --> 00:15:15.441
+Ce tutoriel apprend aussi les limites. Le texte est masqué au moment de
 
-00:09:51.013 --> 00:09:53.872
-Le dossier contient tout le nécessaire, mais aucune clé.
+00:15:15.441 --> 00:15:19.153
+partir, mais le fichier sur votre disque reste tel quel.
 
-00:09:54.967 --> 00:09:58.785
-Saisissez la clé, puis démarrez l'application avec le second script.
+00:15:19.703 --> 00:15:25.061
+Les images, le son et la vidéo ne peuvent pas être analysés : le mode
 
-00:09:59.105 --> 00:10:02.753
-La page permet de demander, suivre et télécharger le rapport.
+00:15:25.061 --> 00:15:26.458
+strict les refuse.
 
-00:10:03.073 --> 00:10:05.740
-Un autre programme peut faire de même par l'API.
+00:15:27.008 --> 00:15:32.364
+La détection reconnaît des formes connues : une écriture inhabituelle peut
 
-00:10:06.060 --> 00:10:09.239
-Avant de livrer, supprimez vos clés, puis compressez le dossier.
+00:15:32.364 --> 00:15:34.752
+passer. Relisez l'onglet Sorties.
 
-00:10:09.559 --> 00:10:12.716
-Un nouvel export au même endroit conserve données et clés.
+00:15:35.302 --> 00:15:40.500
+Et en mode autonome, un outil soumis à accord est accordé tout seul. Pour
 
-00:10:13.800 --> 00:10:17.363
-Un agent peut dire c'est fait sans rien écrire, ou calculer de tête.
+00:15:40.500 --> 00:15:43.420
+l'empêcher vraiment, choisissez Interdit.
 
-00:10:17.683 --> 00:10:21.139
-Un Analyste doit résumer des ventes fictives dans un fichier.
+00:15:45.033 --> 00:15:50.327
+Quatorzième tutoriel, trente minutes : partir d'un bug qu'on vous décrit,
 
-00:10:21.459 --> 00:10:24.701
-Le contrat exige ce fichier, huit lignes et le mot Total.
+00:15:50.327 --> 00:15:55.403
+et arriver à un correctif testé et validé. Travaillez sur une copie du
 
-00:10:25.021 --> 00:10:28.548
-Les chiffres prouvés doivent venir d'un outil, de la demande ou des
+00:15:55.403 --> 00:15:55.910
+projet.
 
-00:10:28.548 --> 00:10:29.075
-consignes.
+00:15:56.460 --> 00:16:00.275
+Vous connectez ce dossier, et vous autorisez le programme qui lance les
 
-00:10:30.167 --> 00:10:33.004
-Sans le fichier, deux renvois au travail, puis l'échec.
+00:16:00.275 --> 00:16:00.597
+tests.
 
-00:10:33.324 --> 00:10:36.183
-Le bouton Chiffres distingue le prouvé du non prouvé.
+00:16:01.147 --> 00:16:05.907
+L'Analyste cherche la cause et écrit un test qui la reproduit, le
 
-00:10:36.503 --> 00:10:40.193
-Le bouton Preuve garde les faits de l'exécution, sans aucun contenu.
+00:16:05.907 --> 00:16:08.910
+Correcteur répare, le Vérificateur teste.
 
-00:10:40.513 --> 00:10:44.588
-Un administrateur peut vérifier que le registre n'a pas été modifié.
+00:16:09.460 --> 00:16:15.068
+Un Relecteur, sur un autre modèle, contrôle, puis un Rapporteur raconte ce
 
-00:10:45.700 --> 00:10:49.433
-Prouvé veut dire présent dans une source, pas forcément bien attribué.
+00:16:15.068 --> 00:16:16.205
+qui a été fait.
 
-00:10:49.753 --> 00:10:53.231
-Seuls les fichiers écrits pendant l'exécution remplissent le contrat.
+00:16:17.800 --> 00:16:22.639
+Les liens assemblent ce que vous connaissez : une boucle de tests, une
 
-00:10:53.551 --> 00:10:55.833
-Les petits décomptes ne sont pas contrôlés.
+00:16:22.639 --> 00:16:25.058
+revue, puis une validation humaine.
 
-00:10:56.153 --> 00:10:58.884
-Essayez de demander un fichier qui n'existera pas.
+00:16:25.608 --> 00:16:30.802
+Vous interdisez l'envoi vers le dépôt distant, gardez un journal, et fixez
 
-00:11:00.000 --> 00:11:03.733
-Une table de demandes, avec deux cents lignes au statut connu, suffit.
+00:16:30.802 --> 00:16:33.189
+un budget. Rien ne part sans vous.
 
-00:11:04.053 --> 00:11:08.085
-Tout est calculé sur votre poste ; aucun modèle d'IA n'écrit un chiffre.
+00:16:33.739 --> 00:16:37.730
+Puis vous lancez en collant la description du bug telle qu'elle vous est
 
-00:11:08.405 --> 00:11:11.947
-Pour le jeu d'essai fictif, corrigez la nature des colonnes devinées.
+00:16:37.730 --> 00:16:40.501
+parvenue, avec le message d'erreur si vous l'avez.
 
-00:11:12.267 --> 00:11:15.701
-Il sert à montrer ; le vrai modèle s'apprend sur la vraie table.
+00:16:41.051 --> 00:16:45.785
+L'exécution s'arrête avant la fin : à vous de regarder les modifications,
 
-00:11:16.800 --> 00:11:20.704
-Demandez si le statut sera refusée, sans les colonnes connues trop tard.
+00:16:45.785 --> 00:16:48.250
+puis d'approuver ou de faire corriger.
 
-00:11:21.024 --> 00:11:24.480
-Identifiants et données personnelles ne servent jamais à prédire.
+00:16:49.833 --> 00:16:55.071
+Ensuite, relisez l'exécution : le temps, les échanges, les fichiers écrits
 
-00:11:24.800 --> 00:11:26.976
-Un cinquième des lignes sert à l'examen.
+00:16:55.071 --> 00:16:56.486
+et ce qui est parti.
 
-00:11:27.296 --> 00:11:30.475
-Le modèle répond oui, non, ou à examiner par une personne.
+00:16:57.036 --> 00:17:01.525
+En cas d'échec, vous reprenez à l'étape fautive, sans refaire celles qui
 
-00:11:30.795 --> 00:11:33.653
-S'il ne fait pas mieux que la moyenne, il n'est pas publié.
+00:17:01.525 --> 00:17:02.211
+ont réussi.
 
-00:11:34.767 --> 00:11:38.500
-Essayez une ligne : probabilité, preuve, raisons et cas semblables.
+00:17:02.761 --> 00:17:07.142
+Si la boucle s'arrête au cinquième tour sans succès, le pipeline continue :
 
-00:11:38.820 --> 00:11:42.383
-Un agent peut ensuite appeler le modèle et rédiger la réponse.
+00:17:07.142 --> 00:17:09.654
+vérifiez que le Relecteur refusera ce code.
 
-00:11:42.703 --> 00:11:45.967
-Avec peu de lignes, retenez la borne basse de la justesse.
+00:17:10.204 --> 00:17:14.543
+Pour aller plus loin : une instance par projet, un déclencheur, des
 
-00:11:46.287 --> 00:11:50.255
-Les cas semblables suivent le modèle à l'export, sauf réglage contraire.
+00:17:14.543 --> 00:17:16.745
+sous-agents ou la mémoire commune.
 
-00:11:50.575 --> 00:11:53.412
-La prédiction aide une personne, elle ne décide pas.
+00:17:17.295 --> 00:17:21.537
+Un programme refusé ? Ajoutez-le à la liste autorisée, et demandez une
 
-00:11:54.500 --> 00:11:58.544
-Le registre note à quoi sert chaque pipeline, au titre du règlement
+00:17:21.537 --> 00:17:22.688
+commande à la fois.
 
-00:11:58.544 --> 00:11:59.087
-européen.
+00:17:24.300 --> 00:17:29.012
+Quinzième tutoriel : un client veut utiliser votre pipeline chez lui, sans
 
-00:11:59.407 --> 00:12:03.377
-Un administrateur décrit l'usage, les personnes concernées et le
+00:17:29.012 --> 00:17:33.533
+installer Agentorium. Vous allez lui préparer un dossier qui fonctionne
 
-00:12:03.377 --> 00:12:04.121
+00:17:33.533 --> 00:17:33.851
+seul.
+
+00:17:34.401 --> 00:17:39.811
+Attention : par défaut, personne n'y validera rien. Ce qui doit être bloqué
+
+00:17:39.811 --> 00:17:41.903
+doit être réglé sur Interdit.
+
+00:17:42.453 --> 00:17:46.343
+L'export en application autonome transforme vos entrées déclarées en champs
+
+00:17:46.343 --> 00:17:47.173
+d'un formulaire.
+
+00:17:47.723 --> 00:17:51.720
+Le dossier contient tout le nécessaire, sauf les clés : le client mettra
+
+00:17:51.720 --> 00:17:52.386
+les siennes.
+
+00:17:54.000 --> 00:17:59.061
+Essayez-le comme si vous étiez le client : saisissez la clé, démarrez, et
+
+00:17:59.061 --> 00:18:00.101
+ouvrez la page.
+
+00:18:00.651 --> 00:18:04.926
+Vous y faites une demande, vous suivez les agents, et vous téléchargez le
+
+00:18:04.926 --> 00:18:05.395
+rapport.
+
+00:18:05.945 --> 00:18:08.485
+Un autre programme peut faire la même chose par l'API.
+
+00:18:09.035 --> 00:18:13.170
+Avant de livrer, retirez les clés de votre essai, puis compressez le
+
+00:18:13.170 --> 00:18:13.656
+dossier.
+
+00:18:14.206 --> 00:18:18.395
+Pour une mise à jour, réexportez au même endroit : les données sont
+
+00:18:18.395 --> 00:18:20.271
+conservées, et les clés aussi.
+
+00:18:21.867 --> 00:18:26.515
+Seizième tutoriel : un agent peut répondre c'est fait sans avoir rien
+
+00:18:26.515 --> 00:18:30.558
+écrit, ou inventer un total de tête. Comment l'en empêcher ?
+
+00:18:31.108 --> 00:18:34.895
+Vous demandez à un Analyste de résumer des ventes inventées, dans un
+
+00:18:34.895 --> 00:18:35.341
+fichier.
+
+00:18:35.891 --> 00:18:41.081
+Le contrat de livraison exige ce fichier, huit lignes au moins, et le mot
+
+00:18:41.081 --> 00:18:45.063
+Total. C'est le programme qui vérifie, jamais un modèle.
+
+00:18:45.613 --> 00:18:50.504
+Avec les chiffres prouvés, un chiffre doit venir d'un outil, de la demande
+
+00:18:50.504 --> 00:18:51.628
+ou des consignes.
+
+00:18:53.233 --> 00:18:58.226
+Si le fichier manque, l'agent est renvoyé au travail, deux fois au plus.
+
+00:18:58.226 --> 00:19:01.277
+Ensuite, il échoue, et la raison est écrite.
+
+00:19:01.827 --> 00:19:06.634
+Le bouton Chiffres montre, pour chaque chiffre, s'il est prouvé, et d'où il
+
+00:19:06.634 --> 00:19:07.018
+vient.
+
+00:19:07.568 --> 00:19:12.674
+Le bouton Preuve donne le dossier de l'exécution : qui l'a lancée, avec
+
+00:19:12.674 --> 00:19:16.342
+quels outils, et quels accords, sans aucun contenu.
+
+00:19:16.892 --> 00:19:21.539
+Enfin, un administrateur peut vérifier que ce registre n'a pas été modifié.
+
+00:19:23.133 --> 00:19:27.894
+Soyons précis sur les limites. Prouvé veut dire que le chiffre figure dans
+
+00:19:27.894 --> 00:19:30.725
+une source, pas qu'il concerne le bon sujet.
+
+00:19:31.275 --> 00:19:35.600
+Seuls les fichiers écrits pendant cette exécution comptent : un ancien
+
+00:19:35.600 --> 00:19:37.515
+fichier resté là ne suffit pas.
+
+00:19:38.065 --> 00:19:41.505
+Les petits décomptes, jusqu'à dix au départ, ne sont pas contrôlés.
+
+00:19:42.055 --> 00:19:46.996
+En exercice, demandez un fichier qui n'existera pas, puis lisez la raison
+
+00:19:46.996 --> 00:19:47.740
+de l'échec.
+
+00:19:49.333 --> 00:19:53.675
+Dix-septième tutoriel : une demande risque-t-elle d'être refusée ? Il faut
+
+00:19:53.675 --> 00:19:57.781
+une table, avec au moins deux cents lignes dont le résultat est connu.
+
+00:19:58.331 --> 00:20:03.006
+Tout est calculé sur votre ordinateur, par le programme. Aucun modèle de
+
+00:20:03.006 --> 00:20:05.863
+langage n'écrit un chiffre, et rien ne sort.
+
+00:20:06.413 --> 00:20:10.545
+Vous fabriquez d'abord un jeu d'essai fictif. Corrigez la nature des
+
+00:20:10.545 --> 00:20:12.733
+colonnes que le programme a devinée.
+
+00:20:13.283 --> 00:20:18.531
+Ce fichier sert à essayer et à montrer. Pour un usage réel, on apprend sur
+
+00:20:18.531 --> 00:20:19.595
+la vraie table.
+
+00:20:21.200 --> 00:20:25.559
+Vous posez la question : la demande sera-t-elle refusée ? Écartez les
+
+00:20:25.559 --> 00:20:28.971
+colonnes remplies après coup, comme un motif de refus.
+
+00:20:29.521 --> 00:20:32.901
+Les identifiants et les données personnelles ne servent jamais à prédire.
+
+00:20:33.451 --> 00:20:37.832
+Le programme garde un cinquième des lignes de côté, pour se mesurer sur des
+
+00:20:37.832 --> 00:20:39.292
+cas qu'il n'a jamais vus.
+
+00:20:39.842 --> 00:20:45.115
+Il répond oui, non, ou à examiner, quand il n'est pas assez sûr. Alors une
+
+00:20:45.115 --> 00:20:46.255
+personne décide.
+
+00:20:46.805 --> 00:20:51.046
+Et s'il ne fait pas mieux que la moyenne, il n'est pas publié. Cette
+
+00:20:51.046 --> 00:20:52.543
+honnêteté est précieuse.
+
+00:20:54.133 --> 00:20:59.192
+Essayez une ligne : vous obtenez la probabilité, sa preuve, les raisons et
+
+00:20:59.192 --> 00:21:00.490
+les cas semblables.
+
+00:21:01.040 --> 00:21:05.671
+Vous pouvez ensuite créer un pipeline : un agent appelle le modèle, et
+
+00:21:05.671 --> 00:21:06.862
+rédige la réponse.
+
+00:21:07.412 --> 00:21:12.560
+Avec peu de lignes, la justesse affichée est trop belle : retenez la valeur
+
+00:21:12.560 --> 00:21:12.971
+basse.
+
+00:21:13.521 --> 00:21:17.955
+Si vous exportez le modèle, les cas semblables le suivent, sauf si vous les
+
+00:21:17.955 --> 00:21:18.605
+désactivez.
+
+00:21:19.155 --> 00:21:24.272
+Gardez surtout ceci : la prédiction aide une personne à décider, elle ne
+
+00:21:24.272 --> 00:21:25.054
+décide pas.
+
+00:21:26.667 --> 00:21:31.365
+Dernier tutoriel : le règlement européen sur l'intelligence artificielle
+
+00:21:31.365 --> 00:21:35.802
+demande de savoir à quoi sert chaque système. La plateforme tient ce
+
+00:21:35.802 --> 00:21:36.390
+registre.
+
+00:21:36.940 --> 00:21:42.008
+Pour un pipeline, vous décrivez son usage, les personnes concernées et le
+
+00:21:42.008 --> 00:21:42.842
 responsable.
 
-00:12:04.441 --> 00:12:08.068
-Il répond au questionnaire, et des règles écrites en tirent un niveau.
+00:21:43.392 --> 00:21:48.111
+Puis vous répondez à un questionnaire par oui ou non. Des règles écrites,
 
-00:12:08.388 --> 00:12:11.183
-Interdit, haut risque, risque limité ou minimal.
+00:21:48.111 --> 00:21:50.504
+et aucun modèle, en tirent un niveau.
 
-00:12:12.267 --> 00:12:15.616
-La plateforme sépare ce qu'elle a relevé de ce qui vous reste.
+00:21:51.054 --> 00:21:55.694
+Ce niveau va de la pratique interdite au risque minimal, en passant par le
 
-00:12:15.936 --> 00:12:20.096
-Téléchargez le dossier ; après une modification, la fiche est à revoir.
+00:21:55.694 --> 00:21:57.701
+haut risque et le risque limité.
 
-00:12:20.416 --> 00:12:23.253
-Ce niveau indicatif n'est pas un avis juridique.
+00:21:59.300 --> 00:22:03.071
+La plateforme distingue ce qu'elle a relevé elle-même, et ce qui reste à
 
-00:12:23.573 --> 00:12:26.624
-Vérifiez les dates d'application à une source officielle.
+00:22:03.071 --> 00:22:03.752
+votre charge.
 
-00:12:27.733 --> 00:12:31.019
-Un accord toujours donné finit par être approuvé sans lecture.
+00:22:04.302 --> 00:22:09.481
+Vous téléchargez un dossier. Si le pipeline change ensuite, la fiche passe
 
-00:12:31.339 --> 00:12:35.541
-Après quarante accords de suite, la plateforme propose de lever la demande.
+00:22:09.481 --> 00:22:10.111
+à revoir.
 
-00:12:35.861 --> 00:12:39.509
-C'est vous qui décidez, et certains outils restent toujours à confirmer.
+00:22:10.661 --> 00:22:14.358
+Gardez en tête que ce niveau est indicatif : ce n'est pas un avis
 
-00:12:39.829 --> 00:12:42.645
-Un refus ou un avis négatif ramène la prudence.
+00:22:14.358 --> 00:22:14.927
+juridique.
 
-00:12:42.965 --> 00:12:45.312
-L'Assistant ne peut pas remplir le registre.
+00:22:15.477 --> 00:22:19.169
+Les dates d'application du règlement, vérifiez-les auprès d'une source
+
+00:22:19.169 --> 00:22:19.749
+officielle.
+
+00:22:21.333 --> 00:22:25.678
+Dernière étape, une idée toute simple. Quand vous dites toujours oui à la
+
+00:22:25.678 --> 00:22:28.534
+même demande, vous finissez par ne plus la lire.
+
+00:22:29.084 --> 00:22:33.459
+Après quarante accords de suite, donnés par une personne, la plateforme
+
+00:22:33.459 --> 00:22:35.184
+propose de lever la demande.
+
+00:22:35.734 --> 00:22:40.049
+Elle propose, vous décidez. Et certains outils peuvent rester confirmés
+
+00:22:40.049 --> 00:22:40.899
+pour toujours.
+
+00:22:41.449 --> 00:22:45.775
+Un refus remet le compte à zéro, et un avis négatif ramène la demande
+
+00:22:45.775 --> 00:22:46.339
+d'accord.
+
+00:22:46.889 --> 00:22:51.991
+Le registre, lui, est rempli par une personne, pas par l'Assistant. À vous
+
+00:22:51.991 --> 00:22:52.749
+d'essayer !
 

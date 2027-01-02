@@ -1,260 +1,386 @@
 WEBVTT
 
-00:00:01.100 --> 00:00:04.890
-Chapitre deux : ce qu'il faut réunir avant d'installer, et la façon
+00:00:01.100 --> 00:00:05.414
+Chapitre deux. Avant d'installer, mieux vaut savoir ce qu'il faut avoir
 
-00:00:04.890 --> 00:00:06.135
-d'installer à choisir.
+00:00:05.414 --> 00:00:09.667
+sous la main, pour ne pas s'arrêter au milieu faute d'une clé ou d'une
 
-00:00:06.455 --> 00:00:10.109
+00:00:09.667 --> 00:00:10.457
+autorisation.
+
+00:00:11.007 --> 00:00:14.645
 Nous verrons la machine, le réseau, les modèles, puis les trois formes
 
-00:00:10.109 --> 00:00:10.892
+00:00:14.645 --> 00:00:15.425
 d'installation.
 
-00:00:12.000 --> 00:00:16.996
-Il faut Windows soixante-quatre bits, Linux ou macOS. Rien n'existe pour
+00:00:17.033 --> 00:00:22.846
+Commençons par la machine. Il faut Windows en soixante-quatre bits, Linux
 
-00:00:16.996 --> 00:00:18.869
-Windows sur processeur ARM.
+00:00:22.846 --> 00:00:28.819
+ou macOS. Un cas est exclu : aucun paquet n'est produit pour Windows sur un
 
-00:00:19.189 --> 00:00:23.414
-Windows utilise le composant WebView deux. Sans Internet, installez-le
+00:00:28.819 --> 00:00:30.013
+processeur ARM.
 
-00:00:23.414 --> 00:00:23.776
-avant.
+00:00:30.563 --> 00:00:35.786
+Sous Windows, l'affichage repose sur un composant appelé WebView deux. Les
 
-00:00:24.096 --> 00:00:28.240
-Sous trois gigaoctets libres, aucune exécution ne démarre. L'installation
+00:00:35.786 --> 00:00:40.937
+versions récentes l'ont déjà. Sinon, l'installateur le télécharge. Sur un
 
-00:00:28.240 --> 00:00:30.795
-normale se fait sans droits d'administrateur.
+00:00:40.937 --> 00:00:44.113
+poste sans Internet, installez-le donc avant.
 
-00:00:31.115 --> 00:00:35.290
-La version minimale de Windows et la mémoire ne sont pas fixées : essayez
+00:00:44.663 --> 00:00:49.265
+Pensez aussi à la place sur le disque. Sous trois gigaoctets libres, la
 
-00:00:35.290 --> 00:00:36.320
-sur un poste type.
+00:00:49.265 --> 00:00:53.802
+plateforme refuse de lancer une exécution. Côté droits, l'installation
 
-00:00:37.433 --> 00:00:41.463
-Les paquets ne sont pas signés. Windows et macOS peuvent donc afficher un
+00:00:53.802 --> 00:00:56.654
+habituelle se fait sans être administrateur.
 
-00:00:41.463 --> 00:00:44.388
-avertissement au premier lancement de l'installateur.
+00:00:57.204 --> 00:01:01.158
+La version minimale de Windows et la mémoire ne sont pas fixées par le
 
-00:00:44.708 --> 00:00:48.381
-Prévenez les utilisateurs, ou faites valider le paquet par l'équipe
+00:01:01.158 --> 00:01:05.224
+produit. Essayez d'abord sur un poste semblable à ceux des utilisateurs.
 
-00:00:48.381 --> 00:00:49.423
-sécurité du client.
+00:01:06.833 --> 00:01:10.889
+Les paquets ne sont pas signés : le système ne peut pas reconnaître leur
 
-00:00:50.533 --> 00:00:54.225
-Sur le réseau, seuls les services que vous utilisez sont contactés.
+00:01:10.889 --> 00:01:15.114
+éditeur. Windows ou macOS peuvent donc afficher un avertissement au premier
 
-00:00:54.225 --> 00:00:57.531
-Autorisez l'adresse de chaque fournisseur de modèles retenu.
+00:01:15.114 --> 00:01:16.691
+lancement de l'installateur.
 
-00:00:57.851 --> 00:01:02.470
-Avec Ollama, un modèle local, rien ne sort de la machine. Avec Claude Code,
+00:01:17.241 --> 00:01:20.953
+Mieux vaut le dire d'avance aux utilisateurs, pour qu'ils ne s'inquiètent
 
-00:01:02.470 --> 00:01:04.933
-le trafic est celui de l'outil lui-même.
+00:01:20.953 --> 00:01:24.511
+pas. Ou bien faites d'abord valider le paquet par l'équipe sécurité du
 
-00:01:05.253 --> 00:01:09.627
-L'installation de Docker et vos connecteurs, comme Jira ou Slack, ont aussi
+00:01:24.511 --> 00:01:24.867
+client.
 
-00:01:09.627 --> 00:01:10.501
-leurs adresses.
+00:01:26.467 --> 00:01:30.700
+Passons au réseau. Beaucoup d'entreprises filtrent ce qui sort. Bonne
 
-00:01:11.600 --> 00:01:15.166
-En entrée, rien n'est ouvert au réseau par défaut : chaque programme
+00:01:30.700 --> 00:01:35.179
+nouvelle : seuls les services que vous utilisez sont contactés. Autorisez
 
-00:01:15.166 --> 00:01:16.635
-n'écoute que sur sa machine.
+00:01:35.179 --> 00:01:38.247
+l'adresse de chaque fournisseur de modèles retenu.
 
-00:01:16.955 --> 00:01:21.193
-L'application de bureau reçoit les appels entrants sur le port quatre mille
+00:01:38.797 --> 00:01:43.349
+Avec Ollama, le modèle tourne sur votre machine, et rien n'en sort. Avec
 
-00:01:21.193 --> 00:01:22.267
-cinq cent dix-sept.
+00:01:43.349 --> 00:01:46.891
+Claude Code, les échanges sont ceux de l'outil lui-même.
 
-00:01:22.587 --> 00:01:26.473
-Si ce port est pris, ces appels ne marchent pas, et seul le journal le
+00:01:47.441 --> 00:01:51.852
+L'installation de Docker et vos connexions, comme Jira, Slack ou la
 
-00:01:26.473 --> 00:01:26.917
-signale.
+00:01:51.852 --> 00:01:56.594
+recherche web, ont aussi leurs adresses. Le tableau vous donne la liste.
 
-00:01:28.033 --> 00:01:32.133
-Chaque fournisseur a un champ URL du proxy : c'est l'adresse d'une
+00:01:58.200 --> 00:02:02.625
+Et dans l'autre sens, qui peut frapper à la porte ? Par défaut, personne
 
-00:01:32.133 --> 00:01:36.481
-passerelle qui remplace la sienne. En HTTP simple, seulement en local.
+00:02:02.625 --> 00:02:06.804
+depuis le réseau. Chaque programme n'écoute que sur la machine où il
 
-00:01:36.801 --> 00:01:41.360
-La plateforme suit aussi le proxy et les certificats du système. Cela n'a
+00:02:06.804 --> 00:02:09.816
+tourne, tant que vous n'en décidez pas autrement.
 
-00:01:41.360 --> 00:01:44.545
-pas été essayé derrière un vrai proxy d'entreprise.
+00:02:10.366 --> 00:02:14.752
+L'application de bureau, par exemple, peut recevoir des appels automatiques
 
-00:01:44.865 --> 00:01:49.264
-Faites donc un essai sur un poste du client, avec le bilan de santé, avant
+00:02:14.752 --> 00:02:18.962
+envoyés par un autre programme. Elle les attend sur le port quatre mille
 
-00:01:49.264 --> 00:01:50.156
-de généraliser.
+00:02:18.962 --> 00:02:22.705
+cinq cent dix-sept, une sorte de numéro de porte sur la machine.
 
-00:01:51.267 --> 00:01:54.970
-Docker exécute des programmes dans des boîtes isolées. Il n'est pas
+00:02:23.255 --> 00:02:27.725
+Si un autre logiciel occupe déjà ce port, ces appels ne fonctionnent pas,
 
-00:01:54.970 --> 00:01:57.347
-nécessaire pour créer et lancer des agents.
+00:02:27.725 --> 00:02:30.236
+et seule une ligne du journal le signale.
 
-00:01:57.667 --> 00:02:01.242
-Il l'est pour vos propres scripts, les tests en bac à sable et les
+00:02:31.833 --> 00:02:36.103
+Votre entreprise fait peut-être passer les appels par une passerelle à
 
-00:02:01.242 --> 00:02:02.488
-commandes en conteneur.
+00:02:36.103 --> 00:02:40.556
+elle. Chaque fournisseur a pour cela un champ URL du proxy : l'adresse de
 
-00:02:02.808 --> 00:02:08.057
-Sous Windows, Agentorium installe son propre moteur dans WSL, sans Docker
+00:02:40.556 --> 00:02:44.704
+cette passerelle remplace celle du fournisseur. En HTTP simple, sans
 
-00:02:08.057 --> 00:02:08.632
-Desktop.
+00:02:44.704 --> 00:02:48.912
+chiffrement, elle n'est admise que sur la machine ou le réseau local.
 
-00:02:08.952 --> 00:02:14.040
-WSL deux doit être autorisé, par un administrateur la première fois. Sous
+00:02:49.462 --> 00:02:53.628
+La plateforme suit aussi le proxy et les certificats réglés dans le
 
-00:02:14.040 --> 00:02:17.037
-Linux et macOS, installez Docker vous-même.
+00:02:53.628 --> 00:02:58.290
+système. Soyons honnêtes : ce fonctionnement n'a pas été essayé derrière un
 
-00:02:18.133 --> 00:02:21.742
-Il vous faut au moins un moyen d'appeler un modèle d'intelligence
+00:02:58.290 --> 00:02:59.782
+vrai proxy d'entreprise.
 
-00:02:21.742 --> 00:02:22.464
-artificielle.
+00:03:00.332 --> 00:03:05.145
+Faites donc un essai sur un poste du client, avec le bilan de santé, le
 
-00:02:22.784 --> 00:02:27.507
-Anthropic, OpenAI ou Gemini demandent une clé. Azure, Amazon et Vertex
+00:03:05.145 --> 00:03:07.788
+contrôle intégré, avant de généraliser.
 
-00:02:27.507 --> 00:02:28.992
-demandent un peu plus.
+00:03:09.400 --> 00:03:13.299
+Vous avez peut-être entendu parler de Docker. C'est un logiciel qui fait
 
-00:02:29.312 --> 00:02:33.749
-Ollama tourne sur votre machine, sans clé. Claude Code utilise l'abonnement
+00:03:13.299 --> 00:03:17.089
+tourner des programmes dans des boîtes isolées du reste de la machine.
 
-00:02:33.749 --> 00:02:35.051
-de chaque utilisateur.
+00:03:17.089 --> 00:03:20.934
+Bonne nouvelle : vous n'en avez pas besoin pour créer des agents et les
 
-00:02:36.167 --> 00:02:41.200
-Pour un serveur d'équipe, ajoutez une machine, Linux de préférence, un nom
+00:03:20.934 --> 00:03:21.313
+lancer.
 
-00:02:41.200 --> 00:02:44.124
-de domaine, et un moyen de servir en HTTPS.
+00:03:21.863 --> 00:03:26.342
+Il devient nécessaire dans trois cas : pour vos propres scripts, appelés
 
-00:02:44.444 --> 00:02:48.839
-Choisissez la base, SQLite ou PostgreSQL, et préparez trois secrets.
+00:03:26.342 --> 00:03:30.758
+outils maison, pour les tests que les agents lancent à l'écart, et pour
 
-00:02:49.159 --> 00:02:53.729
-Puis cochez la liste : poste validé, adresses autorisées, proxy essayé,
+00:03:30.758 --> 00:03:33.744
+enfermer leurs commandes dans une de ces boîtes.
 
-00:02:53.729 --> 00:02:56.689
-Docker décidé, clés disponibles, serveur prêt.
+00:03:34.294 --> 00:03:39.474
+Sous Windows, Agentorium installe son propre moteur Docker, à l'intérieur
 
-00:02:57.800 --> 00:03:01.555
-Agentorium se met en place de trois façons, qui peuvent se combiner.
+00:03:39.474 --> 00:03:44.441
+de WSL, la fonction de Windows qui fait tourner Linux. Vous n'avez pas
 
-00:03:01.875 --> 00:03:06.019
-Le poste seul, pour une personne. Le serveur d'équipe, pour partager des
+00:03:44.441 --> 00:03:46.215
+besoin de Docker Desktop.
 
-00:03:06.019 --> 00:03:07.400
-agents et des pipelines.
+00:03:46.765 --> 00:03:50.457
+Il faut seulement que WSL deux soit autorisé sur le poste, et un
 
-00:03:07.720 --> 00:03:11.728
-L'application exportée, pour des utilisateurs qui n'ont pas à connaître
+00:03:50.457 --> 00:03:54.726
+administrateur pour l'activer la première fois. Sous Linux et macOS, c'est
 
-00:03:11.728 --> 00:03:12.349
-Agentorium.
+00:03:54.726 --> 00:03:56.226
+à vous d'installer Docker.
 
-00:03:12.669 --> 00:03:16.258
-Elles diffèrent par le lieu des exécutions et des données, la garde des
+00:03:57.833 --> 00:04:01.632
+Dernier point à préparer, et c'est le plus important. Les agents ne
 
-00:03:16.258 --> 00:03:17.320
-clés, et les comptes.
+00:04:01.632 --> 00:04:05.204
+réfléchissent pas seuls : il leur faut un modèle d'intelligence
 
-00:03:18.433 --> 00:03:22.188
-Sur un poste seul, tout reste chez vous, et aucun serveur n'est ouvert.
+00:04:05.204 --> 00:04:08.889
+artificielle. Vous devez avoir au moins un moyen d'en appeler un.
 
-00:03:22.508 --> 00:03:26.683
-Les planifications ne tournent que si l'application est ouverte, ou gardée
+00:04:09.439 --> 00:04:14.701
+Avec Anthropic, OpenAI ou Gemini, il vous faut une clé d'API : une sorte de
 
-00:03:26.683 --> 00:03:27.585
-en arrière-plan.
+00:04:14.701 --> 00:04:19.542
+mot de passe qui vous donne accès au service. Azure, Amazon et Vertex
 
-00:03:27.905 --> 00:03:31.832
-Les clés appartiennent à votre compte Windows. C'est le point de départ
+00:04:19.542 --> 00:04:24.242
+demandent quelques informations de plus, affichées dans le tableau.
 
-00:03:31.832 --> 00:03:32.385
-conseillé.
+00:04:24.792 --> 00:04:29.735
+Vous préférez rester sur votre machine ? Ollama y fait tourner un modèle,
 
-00:03:33.500 --> 00:03:37.700
-Avec un serveur d'équipe, chacun se connecte sous son compte, avec l'un des
+00:04:29.735 --> 00:04:34.542
+sans aucune clé. Et avec Claude Code, chaque utilisateur se sert de son
 
-00:03:37.700 --> 00:03:38.428
-quatre rôles.
+00:04:34.542 --> 00:04:39.214
+propre abonnement, avec cet outil installé et connecté sur son poste.
 
-00:03:38.748 --> 00:03:41.372
-Pour partager un pipeline local, on le publie.
+00:04:40.800 --> 00:04:45.830
+Vous préparez un serveur pour toute une équipe ? Ajoutez une machine, sous
 
-00:03:41.692 --> 00:03:45.700
-L'abonnement Claude Code d'un membre passe par son application, qui doit
+00:04:45.830 --> 00:04:50.791
+Linux de préférence. Si on la joint depuis d'autres postes, il faut aussi
 
-00:03:45.700 --> 00:03:46.535
-rester ouverte.
+00:04:50.791 --> 00:04:55.277
+un nom de domaine, et un moyen de chiffrer les échanges, en HTTPS.
 
-00:03:46.855 --> 00:03:51.263
-Avec PostgreSQL, plusieurs serveurs se relaient en cas de panne. SQLite
+00:04:55.827 --> 00:05:00.230
+Choisissez la base des données : SQLite, qui ne demande rien, ou
 
-00:03:51.263 --> 00:03:52.380
+00:05:00.230 --> 00:05:04.496
+PostgreSQL. Et préparez trois secrets, dont nous reparlerons à
+
+00:05:04.496 --> 00:05:05.528
+l'installation.
+
+00:05:06.078 --> 00:05:11.387
+Avant de commencer, parcourez la liste. Le poste est validé, les adresses
+
+00:05:11.387 --> 00:05:16.260
+autorisées, le proxy essayé, la question de Docker réglée, les clés
+
+00:05:16.260 --> 00:05:18.587
+disponibles, et le serveur prêt.
+
+00:05:20.200 --> 00:05:25.198
+Tout est réuni. Comment installer ? Il y a trois façons, qui peuvent se
+
+00:05:25.198 --> 00:05:25.832
+combiner.
+
+00:05:26.382 --> 00:05:29.904
+La première est le poste seul, pour une personne. La deuxième est le
+
+00:05:29.904 --> 00:05:33.685
+serveur d'équipe, pour que plusieurs personnes partagent les mêmes agents
+
+00:05:33.685 --> 00:05:37.000
+et les mêmes pipelines, c'est-à-dire les mêmes chaînes d'agents.
+
+00:05:37.550 --> 00:05:41.562
+La troisième est l'application exportée. Elle s'adresse à des utilisateurs
+
+00:05:41.562 --> 00:05:45.248
+qui n'ont pas à connaître Agentorium : on leur remet un outil prêt à
+
+00:05:45.248 --> 00:05:45.628
+servir.
+
+00:05:46.178 --> 00:05:50.714
+Qu'est-ce qui les distingue vraiment ? L'endroit où le travail s'exécute,
+
+00:05:50.714 --> 00:05:54.877
+l'endroit où vivent les données, la façon de garder les clés, et la
+
+00:05:54.877 --> 00:05:56.555
+présence ou non de comptes.
+
+00:05:58.167 --> 00:06:02.409
+Prenons le poste seul. Vous installez l'application de bureau, et c'est
+
+00:06:02.409 --> 00:06:06.592
+tout. Vos données restent sur votre ordinateur, et aucun serveur n'est
+
+00:06:06.592 --> 00:06:08.027
+ouvert vers l'extérieur.
+
+00:06:08.577 --> 00:06:12.982
+Une conséquence à connaître. Si vous programmez un travail chaque matin, il
+
+00:06:12.982 --> 00:06:16.742
+ne partira que si l'application est ouverte, ou gardée active en
+
+00:06:16.742 --> 00:06:17.506
+arrière-plan.
+
+00:06:18.056 --> 00:06:22.353
+Les clés sont liées à votre compte Windows : un collègue qui ouvre sa
+
+00:06:22.353 --> 00:06:26.900
+session sur le même ordinateur ne les voit pas. Pour débuter ou faire une
+
+00:06:26.900 --> 00:06:29.579
+démonstration, c'est la formule conseillée.
+
+00:06:31.167 --> 00:06:35.910
+Et à plusieurs ? Le serveur d'équipe réunit tout au même endroit. Chacun se
+
+00:06:35.910 --> 00:06:40.210
+connecte sous son compte, avec l'un des quatre rôles, qui fixent ses
+
+00:06:40.210 --> 00:06:40.653
+droits.
+
+00:06:41.203 --> 00:06:45.054
+Attention, ce qui est sur votre poste ne part pas tout seul vers le
+
+00:06:45.054 --> 00:06:49.020
+serveur. Quand vous voulez partager un pipeline, vous le publiez vers
+
+00:06:49.020 --> 00:06:50.227
+l'espace de l'équipe.
+
+00:06:50.777 --> 00:06:54.808
+Et l'abonnement Claude Code d'un membre ? Il passe par son application de
+
+00:06:54.808 --> 00:06:57.957
+bureau, qui doit alors rester ouverte pendant le travail.
+
+00:06:58.507 --> 00:07:03.710
+Enfin, avec la base PostgreSQL, plusieurs serveurs peuvent se partager le
+
+00:07:03.710 --> 00:07:08.984
+travail, et l'un reprend si un autre tombe en panne. La base SQLite, elle,
+
+00:07:08.984 --> 00:07:10.267
 n'en permet qu'un.
 
-00:03:53.467 --> 00:03:57.748
-Un pipeline ou un chat de connaissance devient un dossier autonome. Par
+00:07:11.867 --> 00:07:16.062
+Reste l'application exportée. Un pipeline ou un chat de connaissance
 
-00:03:57.748 --> 00:04:00.763
-exemple, un chat à mettre sur le site d'un client.
+00:07:16.062 --> 00:07:20.628
+devient un dossier autonome, sans Agentorium à installer. Pensez à un chat
 
-00:04:01.083 --> 00:04:05.315
-Sous Windows, on saisit les clés une fois, puis on démarre. Ouvrir au
+00:07:20.628 --> 00:07:24.886
+qui répond aux questions sur des documents, à mettre sur le site d'un
 
-00:04:05.315 --> 00:04:06.971
-réseau exige une clé d'API.
+00:07:24.886 --> 00:07:25.318
+client.
 
-00:04:07.291 --> 00:04:11.644
-Attention : un pipeline exporté travaille sans validation humaine, confiné
+00:07:25.868 --> 00:07:31.035
+Sous Windows, on saisit les clés une fois, puis on démarre. Si vous voulez
 
-00:04:11.644 --> 00:04:13.115
-à son dossier de travail.
+00:07:31.035 --> 00:07:36.133
+l'ouvrir au réseau, une clé d'API devient obligatoire, pour que n'importe
 
-00:04:13.435 --> 00:04:18.019
-Et le programme est celui du système d'export : pour Linux ou macOS depuis
+00:07:36.133 --> 00:07:38.228
+qui ne puisse pas s'en servir.
 
-00:04:18.019 --> 00:04:19.877
-Windows, il faut reconstruire.
+00:07:38.778 --> 00:07:42.851
+Un point demande votre attention : un pipeline exporté travaille sans
 
-00:04:20.967 --> 00:04:24.990
-Pour une personne ou une démonstration : le poste seul. Pour plusieurs
+00:07:42.851 --> 00:07:47.220
+demander de validation à une personne. Ses agents restent enfermés dans le
 
-00:04:24.990 --> 00:04:27.921
-personnes avec droits et suivi commun : le serveur.
+00:07:47.220 --> 00:07:49.346
+dossier de travail de l'application.
 
-00:04:28.241 --> 00:04:32.230
-Pour un traitement chez un client, ou un chat sur un site : l'application
+00:07:49.896 --> 00:07:55.280
+Dernière précaution : le programme livré est celui du système où vous avez
 
-00:04:32.230 --> 00:04:32.721
-exportée.
+00:07:55.280 --> 00:08:00.374
+fait l'export. Depuis Windows, il faudra le reconstruire pour Linux ou
 
-00:04:33.041 --> 00:04:36.804
-Les données ne doivent pas quitter le réseau ? Les trois conviennent, avec
+00:08:00.374 --> 00:08:00.810
+macOS.
 
-00:04:36.804 --> 00:04:38.481
-Ollama ou une passerelle interne.
+00:08:02.400 --> 00:08:08.385
+Alors, laquelle choisir ? Seul, ou pour une démonstration : le poste seul.
+
+00:08:08.385 --> 00:08:14.047
+À plusieurs, avec des droits et un suivi commun : le serveur d'équipe.
+
+00:08:14.597 --> 00:08:18.429
+Vous devez faire tourner un traitement chez un client, ou mettre un chat
+
+00:08:18.429 --> 00:08:21.303
+sur un site ? C'est le rôle de l'application exportée.
+
+00:08:21.853 --> 00:08:26.286
+Et si les données ne doivent pas quitter le réseau ? Les trois formules
+
+00:08:26.286 --> 00:08:30.970
+conviennent, à condition d'utiliser Ollama, sur place, ou une passerelle de
+
+00:08:30.970 --> 00:08:31.969
+modèles interne.
 

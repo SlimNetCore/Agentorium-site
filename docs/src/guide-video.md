@@ -1,6 +1,6 @@
 # Le guide en vidéo
 
-Tout le guide, page par page, en 17 chapitres : **2 h 13** en français, avec des sous-titres. Chaque page du guide affiche aussi son passage, en haut.
+Tout le guide, page par page, en 18 chapitres : **4 h 27** en français, avec des sous-titres. Chaque page du guide affiche aussi son passage, en haut.
 
 Les vidéos demandent une connexion : elles sont lues depuis le site d'Agentorium. En cas de différence, le texte du guide fait foi.
 
@@ -22,4 +22,5 @@ Les vidéos demandent une connexion : elles sont lues depuis le site d'Agentoriu
 <p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-15.mp4">15. Serveur, applications et équipe</a></p>
 <p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-16.mp4">16. Les 18 tutoriels</a></p>
 <p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-17.mp4">17. Exemples et aide-mémoire</a></p>
+<p><a href="https://slimnetcore.github.io/Agentorium-site/video/guide/guide-18.mp4">18. Déployer une application</a></p>
 </div>

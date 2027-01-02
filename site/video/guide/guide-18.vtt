@@ -1,0 +1,509 @@
+WEBVTT
+
+00:00:01.100 --> 00:00:06.314
+Chapitre dix-huit. Vos agents savent écrire une application, la tester, la
+
+00:00:06.314 --> 00:00:11.457
+construire. Il reste une étape, celle qui fait un peu peur : la mettre en
+
+00:00:11.457 --> 00:00:15.050
+service, là où de vraies personnes vont l'utiliser.
+
+00:00:15.600 --> 00:00:20.240
+Nous allons voir comment un agent peut s'en charger… sans jamais tenir la
+
+00:00:20.240 --> 00:00:21.320
+clé de la maison.
+
+00:00:22.933 --> 00:00:27.772
+Commençons par l'idée la plus importante. L'agent ne se connecte jamais à
+
+00:00:27.772 --> 00:00:32.411
+votre machine. Il demande. Et c'est la plateforme qui agit à sa place.
+
+00:00:32.961 --> 00:00:37.696
+Prenons une boutique en ligne. L'agent dit : je voudrais mettre cette
+
+00:00:37.696 --> 00:00:42.705
+version en recette. La recette, c'est la répétition générale : un endroit
+
+00:00:42.705 --> 00:00:46.753
+qui ressemble au vrai, mais où une erreur ne gêne personne.
+
+00:00:47.303 --> 00:00:51.779
+La plateforme envoie l'application, la lance, et vérifie qu'elle répond. Si
+
+00:00:51.779 --> 00:00:55.717
+la nouvelle version ne tient pas debout, elle remet celle d'avant.
+
+00:00:56.267 --> 00:01:01.088
+Et la clé de la machine, dans tout cela ? L'agent ne la voit jamais. Il ne
+
+00:01:01.088 --> 00:01:03.564
+peut donc ni la perdre, ni la répéter.
+
+00:01:05.167 --> 00:01:10.692
+Que faut-il préparer ? Une machine Linux, que l'on peut joindre à distance.
+
+00:01:10.692 --> 00:01:14.597
+Elle peut être chez vous, ou louée chez un hébergeur.
+
+00:01:15.147 --> 00:01:19.385
+Sur cette machine, Docker et Docker Compose. Docker range chaque
+
+00:01:19.385 --> 00:01:23.823
+application dans une boîte fermée, avec tout ce dont elle a besoin.
+
+00:01:24.373 --> 00:01:28.717
+Il faut aussi un utilisateur qui a le droit de lancer Docker. Et là, soyez
+
+00:01:28.717 --> 00:01:32.769
+prudents : en pratique, celui qui lance Docker peut tout faire sur la
+
+00:01:32.769 --> 00:01:37.173
+machine. Donnez-lui donc une machine à part, ou au moins un compte réservé.
+
+00:01:37.723 --> 00:01:41.819
+Enfin, dans le dossier de l'application, un petit fichier qui dit comment
+
+00:01:41.819 --> 00:01:45.802
+la construire et la lancer. Les développeurs le connaissent bien, et un
+
+00:01:45.802 --> 00:01:46.925
+agent sait l'écrire.
+
+00:01:48.533 --> 00:01:53.437
+Un environnement, c'est une application, à un endroit. Vous en créez un
+
+00:01:53.437 --> 00:01:58.409
+pour la recette, un autre pour la production. Cela se passe dans le menu
+
+00:01:58.409 --> 00:02:01.379
+Environnements, réservé à l'administrateur.
+
+00:02:01.929 --> 00:02:06.456
+D'abord, la machine : un nom court, son adresse, l'utilisateur et le
+
+00:02:06.456 --> 00:02:11.049
+dossier. Ensuite, la clé. Le plus simple est de la faire créer par la
+
+00:02:11.049 --> 00:02:15.841
+plateforme : elle vous donne une ligne, que vous ajoutez sur la machine.
+
+00:02:16.391 --> 00:02:21.498
+Puis vient une étape que l'on a tendance à sauter : reconnaître la machine.
+
+00:02:21.498 --> 00:02:26.536
+Chaque machine a une empreinte, comme une carte d'identité. Comparez celle
+
+00:02:26.536 --> 00:02:31.303
+qui s'affiche avec celle de la machine, puis acceptez. Si un jour elle
+
+00:02:31.303 --> 00:02:33.073
+change, plus rien ne part.
+
+00:02:33.623 --> 00:02:38.253
+Enfin, l'adresse qui doit répondre, le temps laissé pour démarrer, et les
+
+00:02:38.253 --> 00:02:43.011
+variables avec leurs mots de passe. Ces mots de passe restent au trousseau,
+
+00:02:43.011 --> 00:02:45.231
+et ne sont envoyés qu'à la machine.
+
+00:02:46.833 --> 00:02:51.486
+L'environnement est prêt. Mais aucun agent ne peut encore s'en servir.
+
+00:02:51.486 --> 00:02:56.337
+Ouvrez dans le Studio l'agent qui doit déployer, et cochez ses outils, un
+
+00:02:56.337 --> 00:02:56.802
+par un.
+
+00:02:57.352 --> 00:03:01.508
+Il y en a quatre. Dire quelle version est en service. Mettre en service.
+
+00:03:01.508 --> 00:03:05.490
+Revenir à la version précédente. Et lire le journal de l'application,
+
+00:03:05.490 --> 00:03:08.549
+c'est-à-dire ce qu'elle écrit pendant qu'elle tourne.
+
+00:03:09.099 --> 00:03:13.899
+Ces outils ne sont jamais donnés d'office. Même si vous choisissez tous les
+
+00:03:13.899 --> 00:03:18.570
+outils disponibles, ils n'y sont pas. L'Assistant ne peut pas les donner,
+
+00:03:18.570 --> 00:03:23.369
+et un pipeline importé les perd. C'est toujours une personne qui les coche.
+
+00:03:24.967 --> 00:03:29.352
+Voyons maintenant les règles, parce que ce sont elles qui vous laissent
+
+00:03:29.352 --> 00:03:33.798
+dormir. La première : une personne accorde chaque mise en service. C'est
+
+00:03:33.798 --> 00:03:34.787
+allumé d'office.
+
+00:03:35.337 --> 00:03:40.166
+La demande arrive avec vos autres validations. Elle dit ce qui part, où
+
+00:03:40.166 --> 00:03:44.790
+cela va, et ce qui sera remplacé. Elle arrive même si votre pipeline
+
+00:03:44.790 --> 00:03:49.687
+travaille tout seul. Et il n'existe pas, pour elle, de bouton « oui pour
+
+00:03:49.687 --> 00:03:50.980
+toute la session ».
+
+00:03:51.530 --> 00:03:56.213
+En équipe, l'accord vient d'un membre connecté, qui a le droit de répondre
+
+00:03:56.213 --> 00:04:00.834
+aux validations. Un programme qui appelle Agentorium avec une clé ne peut
+
+00:04:00.834 --> 00:04:02.353
+pas dire oui à sa place.
+
+00:04:03.967 --> 00:04:08.200
+Deuxième règle, que vous réglez sur la production : n'accepter qu'une
+
+00:04:08.200 --> 00:04:12.555
+version déjà passée par la recette. Et ce n'est pas une version qui lui
+
+00:04:12.555 --> 00:04:15.562
+ressemble. C'est la même archive, à l'octet près.
+
+00:04:16.112 --> 00:04:21.393
+Troisième règle : avant le départ, chaque fichier est lu. Un mot de passe
+
+00:04:21.393 --> 00:04:26.457
+oublié dans le code ? Tout s'arrête, et le fichier est nommé. Certains
+
+00:04:26.457 --> 00:04:30.219
+fichiers, comme les clés privées, ne partent jamais.
+
+00:04:30.769 --> 00:04:34.482
+Le fichier qui décrit l'application est relu, lui aussi. Il ne peut pas
+
+00:04:34.482 --> 00:04:38.353
+réclamer tous les droits sur la machine, ni fouiller dans ses dossiers, ni
+
+00:04:38.353 --> 00:04:40.026
+toucher à une autre application.
+
+00:04:40.576 --> 00:04:45.798
+Enfin, un seul déploiement à la fois par environnement. Et pendant un essai
+
+00:04:45.798 --> 00:04:50.531
+à blanc, rien ne part : l'outil dit simplement ce qu'il aurait fait.
+
+00:04:52.133 --> 00:04:56.537
+Supposons que la nouvelle version démarre mal. La plateforme attend que
+
+00:04:56.537 --> 00:05:00.940
+l'application soit en marche, puis elle appelle l'adresse que vous avez
+
+00:05:00.940 --> 00:05:03.172
+réglée, comme le ferait un visiteur.
+
+00:05:03.722 --> 00:05:08.502
+Si rien ne répond dans le délai, elle remet la version d'avant. Et elle
+
+00:05:08.502 --> 00:05:13.416
+rend les dernières lignes du journal à l'agent. Il peut alors comprendre,
+
+00:05:13.416 --> 00:05:15.031
+corriger, et redemander.
+
+00:05:15.581 --> 00:05:19.383
+Et si vous découvrez un défaut trois jours plus tard ? Un bouton vous
+
+00:05:19.383 --> 00:05:23.405
+ramène à la version précédente. Elle est relancée telle quelle, sans être
+
+00:05:23.405 --> 00:05:27.317
+reconstruite. Notez que l'adresse est appelée depuis le poste où tourne
+
+00:05:27.317 --> 00:05:29.741
+Agentorium : elle doit être joignable de là.
+
+00:05:31.333 --> 00:05:36.142
+Quelques points à retenir. Le plus important concerne les bases de données.
+
+00:05:36.142 --> 00:05:40.694
+Une base ne revient pas en arrière. Si la nouvelle version a changé ses
+
+00:05:40.694 --> 00:05:43.643
+tables, l'ancienne retrouvera la base changée.
+
+00:05:44.193 --> 00:05:48.913
+Rangez les données durables dans ce que Docker appelle un volume nommé : il
+
+00:05:48.913 --> 00:05:53.632
+reste en place quand la version change. Un simple dossier de l'application,
+
+00:05:53.632 --> 00:05:55.897
+lui, appartient à une seule version.
+
+00:05:56.447 --> 00:06:00.610
+Fixez aussi les versions de ce que vous utilisez. La recette et la
+
+00:06:00.610 --> 00:06:05.088
+production construisent chacune leur exemplaire : sans version précise,
+
+00:06:05.088 --> 00:06:06.728
+elles pourraient différer.
+
+00:06:07.278 --> 00:06:11.214
+Et si vous changez une variable, remettez la même version en service : elle
+
+00:06:11.214 --> 00:06:12.998
+repartira avec la nouvelle valeur.
+
+00:06:14.600 --> 00:06:19.465
+Jusqu'ici, nous avons parlé d'une machine. Mais peut-être que votre équipe
+
+00:06:19.465 --> 00:06:24.330
+passe déjà par GitHub, ou que votre application vit chez Google, Microsoft
+
+00:06:24.330 --> 00:06:27.551
+ou Amazon. Un environnement peut aussi être cela.
+
+00:06:28.101 --> 00:06:32.940
+Il y a deux familles. Dans la première, GitHub et GitLab : la plateforme
+
+00:06:32.940 --> 00:06:37.779
+lance la chaîne que vous avez déjà, et suit ce qui se passe. La version,
+
+00:06:37.779 --> 00:06:41.946
+c'est alors un commit, c'est-à-dire une photo précise du code.
+
+00:06:42.496 --> 00:06:48.068
+Dans la seconde, Kubernetes et les trois clouds : la plateforme remplace
+
+00:06:48.068 --> 00:06:53.872
+l'image du service. Une image, c'est l'application toute prête, emballée et
+
+00:06:53.872 --> 00:06:54.491
+publiée.
+
+00:06:55.041 --> 00:07:00.337
+Les règles, elles, ne changent pas. Et l'administrateur fixe tout, sauf la
+
+00:07:00.337 --> 00:07:05.562
+version : l'agent ne peut choisir ni un autre dépôt, ni un autre service.
+
+00:07:05.562 --> 00:07:09.499
+Il ne crée rien non plus. Le service doit déjà exister.
+
+00:07:11.100 --> 00:07:15.212
+Le réglage ressemble à celui d'une machine. Vous ajoutez un environnement,
+
+00:07:15.212 --> 00:07:19.046
+et vous choisissez où va l'application. Vous remplissez les champs du
+
+00:07:19.046 --> 00:07:21.102
+service, puis vous collez son secret.
+
+00:07:21.652 --> 00:07:26.321
+Ce secret rejoint le trousseau, et ne se relit plus. Si quelqu'un change
+
+00:07:26.321 --> 00:07:30.990
+l'adresse du service, il est même effacé : on ne peut donc pas l'envoyer
+
+00:07:30.990 --> 00:07:32.158
+ailleurs par ruse.
+
+00:07:32.708 --> 00:07:37.345
+Un bouton teste l'accès. Il lit le service, dit s'il est prêt, et ne change
+
+00:07:37.345 --> 00:07:37.654
+rien.
+
+00:07:38.204 --> 00:07:43.086
+Ensuite, vous demandez simplement : déploie la branche principale en
+
+00:07:43.086 --> 00:07:48.040
+recette. À cet instant, la branche devient un commit précis, avec son
+
+00:07:48.040 --> 00:07:51.917
+titre. C'est celui-là que la personne lit, et accorde.
+
+00:07:53.533 --> 00:07:58.376
+Avec GitHub, votre chaîne doit accepter deux informations : la version, et
+
+00:07:58.376 --> 00:08:03.283
+le nom de l'environnement. La même chaîne peut ainsi servir à la recette et
+
+00:08:03.283 --> 00:08:04.330
+à la production.
+
+00:08:04.880 --> 00:08:10.659
+Donnez un jeton limité à ce seul dépôt. Il doit pouvoir lancer la chaîne,
+
+00:08:10.659 --> 00:08:13.033
+et lire le code. Rien de plus.
+
+00:08:13.583 --> 00:08:17.694
+Avec GitLab, c'est le même principe : deux variables, et un jeton du
+
+00:08:17.694 --> 00:08:22.107
+projet. Un piège à connaître : dans les projets récents, sur GitLab point
+
+00:08:22.107 --> 00:08:26.641
+com, ces variables sont interdites d'office. Il faut les permettre dans les
+
+00:08:26.641 --> 00:08:27.789
+réglages du projet.
+
+00:08:29.400 --> 00:08:34.348
+Pour Kubernetes et les clouds, une même idée revient : créez un compte
+
+00:08:34.348 --> 00:08:37.811
+réservé à cela, avec le moins de droits possible.
+
+00:08:38.361 --> 00:08:43.164
+Sur Kubernetes, ce compte ne touche qu'à un seul déploiement, dans un seul
+
+00:08:43.164 --> 00:08:47.968
+espace. Le guide vous donne le fichier à appliquer. Seuls les déploiements
+
+00:08:47.968 --> 00:08:49.980
+classiques sont pris en charge.
+
+00:08:50.530 --> 00:08:55.409
+Chez Google, c'est un compte de service, avec trois rôles. Chez Microsoft,
+
+00:08:55.409 --> 00:09:00.222
+une application inscrite, limitée à cette seule ressource. Son journal se
+
+00:09:00.222 --> 00:09:02.596
+lira dans le portail Azure, pas ici.
+
+00:09:03.146 --> 00:09:08.319
+Chez Amazon, un utilisateur réservé, avec une courte liste de droits. Les
+
+00:09:08.319 --> 00:09:13.633
+services déployés par l'outil CodeDeploy ne sont pas pris en charge. Gardez
+
+00:09:13.633 --> 00:09:17.743
+le guide ouvert à côté de vous : chaque droit y est écrit.
+
+00:09:19.333 --> 00:09:24.865
+Un détail qui a son importance. Une image porte une étiquette, par exemple
+
+00:09:24.865 --> 00:09:30.322
+un, quatre, deux. Mais une étiquette, cela se décolle : quelqu'un peut la
+
+00:09:30.322 --> 00:09:34.134
+poser demain sur une autre image, sous le même nom.
+
+00:09:34.684 --> 00:09:38.183
+Après la recette, la plateforme garde donc l'empreinte de ce qui a
+
+00:09:38.183 --> 00:09:41.735
+réellement tourné. Et c'est cette empreinte qui part en production.
+
+00:09:42.285 --> 00:09:46.320
+Azure ne donne pas cette empreinte. Dans ce cas, c'est l'étiquette qui
+
+00:09:46.320 --> 00:09:50.182
+sert… et la demande d'accord vous le dit, pour que vous décidiez en
+
+00:09:50.182 --> 00:09:51.450
+connaissance de cause.
+
+00:09:53.067 --> 00:09:58.613
+Et quand cela se passe mal ? Il y a trois cas. Le plus simple : le service
+
+00:09:58.613 --> 00:10:04.084
+refuse d'emblée, parce qu'il manque un droit, ou qu'un nom est faux. Rien
+
+00:10:04.084 --> 00:10:07.157
+n'a changé, et la plateforme vous le dit.
+
+00:10:07.707 --> 00:10:12.814
+Deuxième cas : la nouvelle version ne démarre pas. L'image d'avant est
+
+00:10:12.814 --> 00:10:17.776
+remise. Pour GitHub et GitLab, la chaîne est relancée avec le commit
+
+00:10:17.776 --> 00:10:18.360
+d'avant.
+
+00:10:18.910 --> 00:10:23.462
+Troisième cas, le plus délicat : la chaîne n'a pas fini à temps. La
+
+00:10:23.462 --> 00:10:28.558
+plateforme ne sait pas si elle va réussir. Alors elle ne fait pas semblant.
+
+00:10:28.558 --> 00:10:33.178
+Elle écrit « issue inconnue », et ne lance rien d'autre, pour ne pas
+
+00:10:33.178 --> 00:10:34.944
+croiser deux déploiements.
+
+00:10:35.494 --> 00:10:40.207
+À la demande suivante, elle ira demander à la chaîne comment cela s'est
+
+00:10:40.207 --> 00:10:44.655
+terminé. Et si la chaîne ne répond plus, une personne regarde, puis
+
+00:10:44.655 --> 00:10:45.252
+débloque.
+
+00:10:46.867 --> 00:10:51.483
+Avant de vous lancer, vérifiez ceci. L'image doit déjà être publiée, et
+
+00:10:51.483 --> 00:10:55.905
+votre cloud doit pouvoir la lire. Les mots de passe de l'application
+
+00:10:55.905 --> 00:10:59.482
+restent dans le service : la plateforme n'y touche pas.
+
+00:11:00.032 --> 00:11:04.384
+Une chaîne qui se dit réussie ne prouve que sa propre réussite. Une étape a
+
+00:11:04.384 --> 00:11:08.561
+pu être sautée. Réglez donc toujours l'adresse qui doit répondre : c'est
+
+00:11:08.561 --> 00:11:11.231
+elle qui montre que l'application est vivante.
+
+00:11:11.781 --> 00:11:16.821
+Deux situations sont refusées : un service réglé sur zéro copie, où rien ne
+
+00:11:16.821 --> 00:11:21.860
+tournerait. Et un trafic partagé à la main entre plusieurs versions, car la
+
+00:11:21.860 --> 00:11:23.944
+nouvelle n'y serait pas servie.
+
+00:11:25.533 --> 00:11:29.916
+Un dernier mot, en toute franchise. Cette fonction est nouvelle. Le
+
+00:11:29.916 --> 00:11:34.561
+déploiement sur une machine a été vérifié avec un vrai Docker, mais pas
+
+00:11:34.561 --> 00:11:37.701
+encore à travers une vraie connexion à distance.
+
+00:11:38.251 --> 00:11:42.312
+Et les services ont été vérifiés avec des imitations, faites d'après leur
+
+00:11:42.312 --> 00:11:45.148
+documentation, pas avec un vrai compte chez chacun.
+
+00:11:45.698 --> 00:11:50.480
+Alors faites comme les professionnels : commencez par une recette.
+
+00:11:50.480 --> 00:11:55.696
+Regardez-la réussir, essayez un retour en arrière. Et seulement ensuite,
+
+00:11:55.696 --> 00:11:58.087
+ouvrez la porte de la production.
+
